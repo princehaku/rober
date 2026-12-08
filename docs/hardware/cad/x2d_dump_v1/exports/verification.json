@@ -1,0 +1,356 @@
+{
+  "source_sha256": "97991094019b4482b5331ea3589f16482169170ab89804ccc839432c43c2f64c",
+  "drive_source_sha256": "c3f1515925d173ae8c4e5c7d58f357633630ce44d4c96b70e0a2d10b01e9e07f",
+  "math_dependencies_sha256": {
+    "docs\\hardware\\cad\\compact_dump_v2\\verify.py": "71fda06fbe2afee2629659e94e59be53bc9b1d5d29875d6529d6065dbdcc8c08",
+    "docs\\hardware\\cad\\dump_kinematics_v1\\verify.py": "129ecac27d54da754758a7e62026d57ec6512fdbb4c6ceeb8045e6a80f6ab05a",
+    "docs\\hardware\\cad\\n20_printed_drive_v0\\verify.py": "535bf3b028105169fd9c1affaad452eed1f06e48f4d2153136a8c4156b4ddbed"
+  },
+  "material": "PETG",
+  "printer": "Bambu Lab X2D",
+  "main_build_mm": [
+    256,
+    256,
+    260
+  ],
+  "dual_intersection_mm": [
+    235.5,
+    256,
+    256
+  ],
+  "parameters": {
+    "dump_angle": 0.0,
+    "max_angle": 40.0,
+    "bucket_length": 180.0,
+    "bucket_width": 200.0,
+    "bucket_height": 70.0,
+    "bucket_center_x": -15.0,
+    "wall": 3.0,
+    "pillar_height": 60.0,
+    "board_thickness": 0.0,
+    "deck_thickness": 10.0,
+    "frame_rear": -115.0,
+    "frame_front": 87.0,
+    "frame_half_width": 78.0,
+    "frame_rail_width": 16.0,
+    "pivot_x": -105.0,
+    "pivot_above_deck": 27.0,
+    "ramp_run": 45.0,
+    "ramp_rise": 25.0,
+    "axle_end_clearance": 14.0,
+    "fixed_pin_u": 65.0,
+    "fixed_pin_above_deck": 13.0,
+    "moving_pin_u": 145.0,
+    "moving_pin_z": -12.0,
+    "actuator_closed": 80.02499609497,
+    "actuator_stroke": 31.77679431348,
+    "lidar_mount_x": 81.0,
+    "lidar_center_x": 115.0,
+    "lidar_diameter": 65.0,
+    "lidar_height": 40.0,
+    "lidar_scan_z": 190.0,
+    "camera_x": 103.0,
+    "camera_z": 40.0,
+    "camera_width": 64.0,
+    "camera_depth": 30.0,
+    "camera_height": 40.0,
+    "camera_hfov": 70.0,
+    "camera_vfov": 50.0,
+    "camera_bracket_z": 17.0,
+    "allowed_load_height": 70.0,
+    "electronics_center_x": -20.0,
+    "electronics_length": 100.0,
+    "electronics_width": 72.0,
+    "electronics_bottom_z": 13.0,
+    "electronics_height": 40.0,
+    "base_mass_kg": 0.7,
+    "base_cg_x": 0.0,
+    "payload_kg": 0.5,
+    "bag_width": 50.0,
+    "bag_height": 50.0,
+    "body_offset_x": -22.641541,
+    "vendor_top_z": 52.7359,
+    "ground_z": -88.52225,
+    "mount_floor": 1.6,
+    "stud_length": 5.0,
+    "post_bore": 8.2,
+    "hinge_bore": 3.4,
+    "base_cg_x_actual": null
+  },
+  "vendor_bounds": [
+    [
+      -114.1952519375,
+      -86.24939727783203,
+      -88.52225025024414
+    ],
+    [
+      79.83492231787109,
+      86.14939880371094,
+      11.416947290039062
+    ]
+  ],
+  "geometry": {
+    "samples": 82,
+    "start": {
+      "angle": 0,
+      "length": 80.02499609497022,
+      "arm": 15.62011947512692,
+      "scan_margin": 23.0
+    },
+    "end": {
+      "angle": 40,
+      "length": 111.8017904084529,
+      "arm": 63.71827380935296,
+      "scan_margin": -76.32488076190555
+    },
+    "stroke": 31.776794313482682,
+    "minimum_moment_arm": 15.62011947512692,
+    "minimum_scan_margin": -76.32488076190555,
+    "scan_occluded_sample_angles": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "minimum_clearances": {
+      "body": 85.58305270996094,
+      "deck": 27.0,
+      "sensors": 2.0,
+      "actuator": 1.1345999516809684,
+      "ramp_body": 87.88118603931787,
+      "electronics": 44.0
+    }
+  },
+  "variation": {
+    "samples": 82,
+    "start": {
+      "angle": 0,
+      "length": 80.02499609497022,
+      "arm": 15.62011947512692,
+      "scan_margin": 28.0
+    },
+    "end": {
+      "angle": 40,
+      "length": 111.8017904084529,
+      "arm": 63.71827380935296,
+      "scan_margin": -71.32488076190555
+    },
+    "stroke": 31.776794313482682,
+    "minimum_moment_arm": 15.62011947512692,
+    "minimum_scan_margin": -71.32488076190555,
+    "scan_occluded_sample_angles": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "minimum_clearances": {
+      "body": 90.58305270996094,
+      "deck": 27.0,
+      "support_rods": 1000000000.0,
+      "sensors": 2.0,
+      "actuator": 1.1345999516809684,
+      "ramp_body": 92.88118603931787,
+      "electronics": 49.0
+    }
+  },
+  "mounting": {
+    "replaces_existing_upper_board": true,
+    "mount_floor_mm": 1.6,
+    "stud_required_mm": 4.6000000000000005,
+    "user_stud_nominal_mm": 5.0,
+    "nominal_reserve_mm": 0.39999999999999947,
+    "tool_well_diameter_mm": 12,
+    "hinge_side_gap_mm": 1,
+    "hinge_bore_mm": 3.4,
+    "hinge_bolt": "左右M3x16+0.5垫片+1.8最大厚薄螺母",
+    "hinge_nut_tip_protrusion_mm": 0.7000000000000028,
+    "lidar_bolt_tip_z": 58.0,
+    "mounting_status": "nominal_fit_only"
+  },
+  "rejected_invalid": [
+    "短螺杆",
+    "叠装旧板",
+    "后轴无间隙",
+    "低雷达",
+    "行程不足",
+    "后坡不能下行"
+  ],
+  "camera": {
+    "lens_world": [
+      122.0,
+      0,
+      40.0
+    ],
+    "assumed_hfov": 70.0,
+    "assumed_vfov": 50.0,
+    "assumed_pitch_degrees": 0,
+    "body_chassis_gap_mm": 8.583052709960938,
+    "camera_bottom_ground_gap_mm": 108.52225025024414,
+    "nearest_ground_distance_from_lens_mm": 275.61685510110993,
+    "forward_obstacle_conservative_gap_mm": 111.94338557166004,
+    "boundary": "水平光轴和占位FOV；真实俯仰/FOV/畸变待测，近地交点之前存在盲区"
+  },
+  "legacy_sensor_budget": {
+    "electronics_minimum_fixed_clearance_mm": 0.5,
+    "electronics_dimensions_mm": [
+      100.0,
+      72.0,
+      40.0
+    ],
+    "second_level_stack_mm": [
+      60.0,
+      0.0,
+      10.0
+    ],
+    "second_level_top_z": 70.0,
+    "lower_mount_bolt_tip_above_board_mm": 3.0,
+    "nut_pocket_af_mm": 5.8,
+    "nut_pocket_load_path": "M3×10沉头→下座→框顶→框内窝顶→螺母；原板无新增孔",
+    "interfaces_not_proven": [
+      "一层前孔相机套脚夹持",
+      "板框叠层公母牙/紧固件长度",
+      "真实电子和线圈能否收入预算盒"
+    ],
+    "local_contact_exclusions": "原四柱与底盘孔邻域、前两柱同轴相机套脚、柱顶/板/框及设备托板安装面；无整块电子盒豁免"
+  },
+  "materials": {
+    "vertical_corridors": {
+      "50": {
+        "wheel_envelope_gap_mm": -16.197198866276906,
+        "clear": false
+      },
+      "70": {
+        "wheel_envelope_gap_mm": -26.197198866276906,
+        "clear": false
+      }
+    },
+    "rigid_paths": {
+      "50": {
+        "test_cube_mm": 50,
+        "samples": 100,
+        "clear": true,
+        "minimum_chassis_gap_mm": 9.568845576842065,
+        "first_collisions": []
+      },
+      "70": {
+        "test_cube_mm": 70,
+        "samples": 100,
+        "clear": true,
+        "minimum_chassis_gap_mm": 9.568845576842065,
+        "first_collisions": []
+      }
+    },
+    "tip_world": [
+      -122.9980530712231,
+      0.0,
+      118.44924440733138
+    ],
+    "path_assumption": "物块与斗底同姿态，底面取脚印覆盖截面的最高值，完全离开后缘才竖落",
+    "boundary": "几何可行路径；未模拟真实驱动力、转动、摩擦、柔性袋或行驶保持"
+  },
+  "loads": {
+    "base_mass_user_measured_kg": 0.7,
+    "payload_target_kg": 0.5,
+    "base_cg_x_actual": null,
+    "new_attachment_mass_cg": "unknown",
+    "status": "not_certified",
+    "screening_tip_edge_x": -75.0,
+    "scenario_scope": "局部固定偏载点全角包络，非垃圾袋动力学轨迹",
+    "restoring_moment_formula": "0.7*(base_cg_x+75)+0.5*(cargo_cg_x+75)+sum(attachment_mass*(attachment_cg_x+75))",
+    "cases": {
+      "centered_shallow_assumption": {
+        "end_cg_x": -46.01920806943334,
+        "minimum_cg_x": -46.01920806943334,
+        "required_base_cg_x_gt": -95.70056566469047,
+        "end_required_base_cg_x_gt": -95.70056566469047,
+        "hypothetical_margin_if_base_cg_x_zero_kg_mm": 66.99039596528333
+      },
+      "rim_surface": {
+        "end_cg_x": -122.9980530712231,
+        "minimum_cg_x": -122.9980530712231,
+        "required_base_cg_x_gt": -40.71567637769778,
+        "end_required_base_cg_x_gt": -40.71567637769778,
+        "hypothetical_margin_if_base_cg_x_zero_kg_mm": 28.50097346438845
+      },
+      "rim_high35": {
+        "end_cg_x": -145.49561941025198,
+        "minimum_cg_x": -145.49561941025198,
+        "required_base_cg_x_gt": -24.6459861355343,
+        "end_required_base_cg_x_gt": -24.6459861355343,
+        "hypothetical_margin_if_base_cg_x_zero_kg_mm": 17.252190294874012
+      },
+      "rim_high70": {
+        "end_cg_x": -167.99318574928085,
+        "minimum_cg_x": -167.99318574928085,
+        "required_base_cg_x_gt": -8.576295893370812,
+        "end_required_base_cg_x_gt": -8.576295893370812,
+        "hypothetical_margin_if_base_cg_x_zero_kg_mm": 6.003407125359573
+      }
+    }
+  },
+  "additional_geometry_scope": "82姿态覆盖公共斗包络、真实驱动包络和新版外翼/雷达底脚；新版真实后轴与运动耳另由0/10/20/30/40度实际CGAL检查",
+  "not_proven": [
+    "实际PETG配合及耐久",
+    "电机带载扭矩与限位",
+    "整车CG/防翻/0.5kg承载",
+    "实际切片及打印",
+    "柔性垃圾摩擦和倒净"
+  ]
+}

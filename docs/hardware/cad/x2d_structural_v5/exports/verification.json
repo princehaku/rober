@@ -1,0 +1,2058 @@
+{
+  "source_sha256": "63115118c92649ee1b44012c0d74fc3602ec36fff3f2f1d9788771219d46b541",
+  "drive_source_sha256": "a136554397ec2a1404b829014f197065912e9e4b365c4927fcc307aec1377d8b",
+  "joints_sha256": "7f0ab0f1f607e2b4afb7af0d21d7774de7245bc05f836ddef0116b9d9e342b5d",
+  "script_sha256": "6613e093ca0af3fffc4f9db76ee74f0c48a6f9e7ac76fcbfc2f3a824e32231fb",
+  "parameters": {
+    "dump_angle": 0.0,
+    "max_angle": 40.0,
+    "bucket_length": 160.0,
+    "bucket_width": 150.0,
+    "bucket_height": 50.0,
+    "bucket_center_x": -20.0,
+    "wall": 3.0,
+    "pillar_height": 50.0,
+    "board_thickness": 0.0,
+    "deck_thickness": 10.0,
+    "frame_rear": -115.0,
+    "frame_front": 87.0,
+    "frame_half_width": 78.0,
+    "frame_rail_width": 16.0,
+    "pivot_x": -107.0,
+    "pivot_above_deck": 27.0,
+    "ramp_run": 45.0,
+    "ramp_rise": 25.0,
+    "axle_end_clearance": 14.0,
+    "fixed_pin_u": 57.0,
+    "fixed_pin_above_deck": 12.0,
+    "moving_pin_u": 142.0,
+    "moving_pin_z": -10.0,
+    "actuator_closed": 85.146931829632,
+    "actuator_stroke": 29.364886617532,
+    "lidar_mount_x": 81.0,
+    "lidar_center_x": 115.0,
+    "lidar_diameter": 65.0,
+    "lidar_height": 40.0,
+    "lidar_scan_z": 165.0,
+    "camera_x": 103.0,
+    "camera_z": 40.0,
+    "camera_width": 64.0,
+    "camera_depth": 30.0,
+    "camera_height": 40.0,
+    "camera_hfov": 70.0,
+    "camera_vfov": 50.0,
+    "camera_bracket_z": 17.0,
+    "allowed_load_height": 50.0,
+    "electronics_center_x": -25.0,
+    "electronics_length": 50.0,
+    "electronics_width": 55.0,
+    "electronics_bottom_z": 26.0,
+    "electronics_height": 1.6,
+    "base_mass_kg": 0.7,
+    "base_cg_x": 0.0,
+    "payload_kg": 0.5,
+    "bag_width": 50.0,
+    "bag_height": 50.0,
+    "body_offset_x": -22.641541,
+    "vendor_top_z": 52.7359,
+    "ground_z": -88.52225,
+    "mount_floor": 1.6,
+    "mount_tool_d": 8.6,
+    "chute_run": 20.0,
+    "yz_web_thickness": 4.0,
+    "xz_leg_width": 18.0,
+    "bearing_d": 8.0,
+    "stud_length": 5.0,
+    "post_bore": 8.2,
+    "hinge_bore": 8.4,
+    "clamp_seat_d": 10.0,
+    "insert_size": 7.0,
+    "insert_clearance": 0.08,
+    "clamp_gap": 0.6,
+    "brace_bottom": 22.0,
+    "brace_top": 50.0,
+    "wing_outer": 94.0,
+    "pcb_thickness": 1.6,
+    "pcb_bottom": 26.0,
+    "clip_top": 33.0,
+    "bottom_service": 3.5,
+    "thermal_top": 44.0,
+    "plug_front": 35.0,
+    "tray_clearance": 0.3,
+    "tray_slide": 0.0,
+    "joint_gap": 13.0,
+    "joint_axis_height": 12.0,
+    "joint_eye_width": 11.6,
+    "tray_locked": true,
+    "tray_supported": true
+  },
+  "fasteners": {
+    "new_SKUs": 4,
+    "installed": {
+      "M3x16": 25,
+      "M3x30": 4,
+      "M3_nut": 33,
+      "M3_washer": 32
+    },
+    "spares": {
+      "M3x16": 3,
+      "M3x30": 3,
+      "M3_nut": 6,
+      "M3_washer": 10
+    },
+    "suggested_purchase": {
+      "M3x16": 28,
+      "M3x30": 7,
+      "M3_nut": 39,
+      "M3_washer": 42
+    },
+    "model_entity_count_and_length_extremes": {
+      "-1": {
+        "rear_axles": 29.58,
+        "drive_clamp": 15.65,
+        "drive_shell": 15.65,
+        "lower_hinge": 29.58,
+        "upper_hinge": 29.58,
+        "lidar_feet": 15.65,
+        "post_clamps": 15.65,
+        "brace_top": 15.65,
+        "board_clips": 15.65,
+        "tray_locks": 15.65
+      },
+      "0": {
+        "rear_axles": 30.0,
+        "drive_clamp": 16.0,
+        "drive_shell": 16.0,
+        "lower_hinge": 30.0,
+        "upper_hinge": 30.0,
+        "lidar_feet": 16.0,
+        "post_clamps": 16.0,
+        "brace_top": 16.0,
+        "board_clips": 16.0,
+        "tray_locks": 16.0
+      },
+      "1": {
+        "rear_axles": 30.42,
+        "drive_clamp": 16.35,
+        "drive_shell": 16.35,
+        "lower_hinge": 30.42,
+        "upper_hinge": 30.42,
+        "lidar_feet": 16.35,
+        "post_clamps": 16.35,
+        "brace_top": 16.35,
+        "board_clips": 16.35,
+        "tray_locks": 16.35
+      }
+    },
+    "minimum_tip_beyond_full_nuts_mm": {
+      "board_clips": 0.7999999999999996,
+      "tray_locks": 2.1000000000000005,
+      "post_clamps": 0.6000000000000003,
+      "brace_top": 2.1000000000000005,
+      "lidar_feet": 1.6000000000000003,
+      "drive_shell": 1.7,
+      "drive_clamp": 3.8499999999999996,
+      "rear_axles": 4.129999999999998,
+      "lower_hinge": 2.679999999999999,
+      "upper_hinge": 0.6799999999999988
+    },
+    "short_M2p5_stud_required_mm": 4.6,
+    "actual_locking_preload_creep": "unknown"
+  },
+  "default": {
+    "pose_count": 161,
+    "poses": [
+      {
+        "angle_deg": 0.0,
+        "length_mm": 85.14693182963201,
+        "extension_mm": 1.4210854715202004e-14
+      },
+      {
+        "angle_deg": 0.25,
+        "length_mm": 85.2277565048203,
+        "extension_mm": 0.08082467518831038
+      },
+      {
+        "angle_deg": 0.5,
+        "length_mm": 85.3103428856834,
+        "extension_mm": 0.16341105605140172
+      },
+      {
+        "angle_deg": 0.75,
+        "length_mm": 85.39468429089932,
+        "extension_mm": 0.24775246126732497
+      },
+      {
+        "angle_deg": 1.0,
+        "length_mm": 85.48077392224376,
+        "extension_mm": 0.3338420926117607
+      },
+      {
+        "angle_deg": 1.25,
+        "length_mm": 85.56860486658815,
+        "extension_mm": 0.4216730369561503
+      },
+      {
+        "angle_deg": 1.5,
+        "length_mm": 85.65817009791637,
+        "extension_mm": 0.511238268284373
+      },
+      {
+        "angle_deg": 1.75,
+        "length_mm": 85.74946247935857,
+        "extension_mm": 0.6025306497265746
+      },
+      {
+        "angle_deg": 2.0,
+        "length_mm": 85.84247476524051,
+        "extension_mm": 0.6955429356085148
+      },
+      {
+        "angle_deg": 2.25,
+        "length_mm": 85.93719960314775,
+        "extension_mm": 0.7902677735157511
+      },
+      {
+        "angle_deg": 2.5,
+        "length_mm": 86.03362953600283,
+        "extension_mm": 0.886697706370839
+      },
+      {
+        "angle_deg": 2.75,
+        "length_mm": 86.13175700415457,
+        "extension_mm": 0.9848251745225696
+      },
+      {
+        "angle_deg": 3.0,
+        "length_mm": 86.23157434747769,
+        "extension_mm": 1.084642517845694
+      },
+      {
+        "angle_deg": 3.25,
+        "length_mm": 86.33307380748222,
+        "extension_mm": 1.1861419778502267
+      },
+      {
+        "angle_deg": 3.5,
+        "length_mm": 86.43624752943067,
+        "extension_mm": 1.2893156997986779
+      },
+      {
+        "angle_deg": 3.75,
+        "length_mm": 86.54108756446242,
+        "extension_mm": 1.39415573483042
+      },
+      {
+        "angle_deg": 4.0,
+        "length_mm": 86.64758587172341,
+        "extension_mm": 1.500654042091412
+      },
+      {
+        "angle_deg": 4.25,
+        "length_mm": 86.75573432050084,
+        "extension_mm": 1.6088024908688396
+      },
+      {
+        "angle_deg": 4.5,
+        "length_mm": 86.86552469236032,
+        "extension_mm": 1.718592862728329
+      },
+      {
+        "angle_deg": 4.75,
+        "length_mm": 86.97694868328614,
+        "extension_mm": 1.8300168536541435
+      },
+      {
+        "angle_deg": 5.0,
+        "length_mm": 87.0899979058215,
+        "extension_mm": 1.9430660761895098
+      },
+      {
+        "angle_deg": 5.25,
+        "length_mm": 87.20466389120938,
+        "extension_mm": 2.057732061577383
+      },
+      {
+        "angle_deg": 5.5,
+        "length_mm": 87.32093809153139,
+        "extension_mm": 2.174006261899393
+      },
+      {
+        "angle_deg": 5.75,
+        "length_mm": 87.4388118818448,
+        "extension_mm": 2.2918800522128038
+      },
+      {
+        "angle_deg": 6.0,
+        "length_mm": 87.55827656231584,
+        "extension_mm": 2.411344732683844
+      },
+      {
+        "angle_deg": 6.25,
+        "length_mm": 87.6793233603483,
+        "extension_mm": 2.5323915307163105
+      },
+      {
+        "angle_deg": 6.5,
+        "length_mm": 87.80194343270706,
+        "extension_mm": 2.6550116030750672
+      },
+      {
+        "angle_deg": 6.75,
+        "length_mm": 87.9261278676346,
+        "extension_mm": 2.7791960380026097
+      },
+      {
+        "angle_deg": 7.0,
+        "length_mm": 88.05186768696018,
+        "extension_mm": 2.9049358573281836
+      },
+      {
+        "angle_deg": 7.25,
+        "length_mm": 88.1791538482007,
+        "extension_mm": 3.032222018568703
+      },
+      {
+        "angle_deg": 7.5,
+        "length_mm": 88.30797724665182,
+        "extension_mm": 3.161045417019821
+      },
+      {
+        "angle_deg": 7.75,
+        "length_mm": 88.43832871746899,
+        "extension_mm": 3.2913968878369957
+      },
+      {
+        "angle_deg": 8.0,
+        "length_mm": 88.57019903773727,
+        "extension_mm": 3.4232672081052726
+      },
+      {
+        "angle_deg": 8.25,
+        "length_mm": 88.70357892852891,
+        "extension_mm": 3.556647098896917
+      },
+      {
+        "angle_deg": 8.5,
+        "length_mm": 88.83845905694844,
+        "extension_mm": 3.691527227316442
+      },
+      {
+        "angle_deg": 8.75,
+        "length_mm": 88.97483003816362,
+        "extension_mm": 3.8278982085316215
+      },
+      {
+        "angle_deg": 9.0,
+        "length_mm": 89.11268243742241,
+        "extension_mm": 3.9657506077904117
+      },
+      {
+        "angle_deg": 9.25,
+        "length_mm": 89.25200677205434,
+        "extension_mm": 4.105074942422348
+      },
+      {
+        "angle_deg": 9.5,
+        "length_mm": 89.39279351345635,
+        "extension_mm": 4.245861683824359
+      },
+      {
+        "angle_deg": 9.75,
+        "length_mm": 89.53503308906171,
+        "extension_mm": 4.3881012594297175
+      },
+      {
+        "angle_deg": 10.0,
+        "length_mm": 89.67871588429183,
+        "extension_mm": 4.531784054659838
+      },
+      {
+        "angle_deg": 10.25,
+        "length_mm": 89.82383224449032,
+        "extension_mm": 4.6769004148583235
+      },
+      {
+        "angle_deg": 10.5,
+        "length_mm": 89.97037247683826,
+        "extension_mm": 4.823440647206269
+      },
+      {
+        "angle_deg": 10.75,
+        "length_mm": 90.11832685225043,
+        "extension_mm": 4.971395022618438
+      },
+      {
+        "angle_deg": 11.0,
+        "length_mm": 90.26768560725228,
+        "extension_mm": 5.12075377762028
+      },
+      {
+        "angle_deg": 11.25,
+        "length_mm": 90.41843894583592,
+        "extension_mm": 5.271507116203921
+      },
+      {
+        "angle_deg": 11.5,
+        "length_mm": 90.57057704129643,
+        "extension_mm": 5.423645211664436
+      },
+      {
+        "angle_deg": 11.75,
+        "length_mm": 90.72409003804631,
+        "extension_mm": 5.577158208414318
+      },
+      {
+        "angle_deg": 12.0,
+        "length_mm": 90.87896805340837,
+        "extension_mm": 5.732036223776376
+      },
+      {
+        "angle_deg": 12.25,
+        "length_mm": 91.03520117938697,
+        "extension_mm": 5.888269349754978
+      },
+      {
+        "angle_deg": 12.5,
+        "length_mm": 91.19277948441653,
+        "extension_mm": 6.045847654784538
+      },
+      {
+        "angle_deg": 12.75,
+        "length_mm": 91.35169301508715,
+        "extension_mm": 6.204761185455155
+      },
+      {
+        "angle_deg": 13.0,
+        "length_mm": 91.51193179784752,
+        "extension_mm": 6.364999968215528
+      },
+      {
+        "angle_deg": 13.25,
+        "length_mm": 91.67348584068384,
+        "extension_mm": 6.526554011051843
+      },
+      {
+        "angle_deg": 13.5,
+        "length_mm": 91.8363451347751,
+        "extension_mm": 6.6894133051431055
+      },
+      {
+        "angle_deg": 13.75,
+        "length_mm": 92.00049965612472,
+        "extension_mm": 6.853567826492721
+      },
+      {
+        "angle_deg": 14.0,
+        "length_mm": 92.16593936716717,
+        "extension_mm": 7.019007537535174
+      },
+      {
+        "angle_deg": 14.25,
+        "length_mm": 92.33265421835057,
+        "extension_mm": 7.185722388718574
+      },
+      {
+        "angle_deg": 14.5,
+        "length_mm": 92.50063414969443,
+        "extension_mm": 7.353702320062439
+      },
+      {
+        "angle_deg": 14.75,
+        "length_mm": 92.6698690923223,
+        "extension_mm": 7.522937262690306
+      },
+      {
+        "angle_deg": 15.0,
+        "length_mm": 92.84034896996945,
+        "extension_mm": 7.693417140337459
+      },
+      {
+        "angle_deg": 15.25,
+        "length_mm": 93.0120637004653,
+        "extension_mm": 7.865131870833309
+      },
+      {
+        "angle_deg": 15.5,
+        "length_mm": 93.18500319719041,
+        "extension_mm": 8.038071367558416
+      },
+      {
+        "angle_deg": 15.75,
+        "length_mm": 93.35915737050807,
+        "extension_mm": 8.212225540876076
+      },
+      {
+        "angle_deg": 16.0,
+        "length_mm": 93.5345161291704,
+        "extension_mm": 8.387584299538403
+      },
+      {
+        "angle_deg": 16.25,
+        "length_mm": 93.71106938169845,
+        "extension_mm": 8.564137552066455
+      },
+      {
+        "angle_deg": 16.5,
+        "length_mm": 93.8888070377373,
+        "extension_mm": 8.741875208105299
+      },
+      {
+        "angle_deg": 16.75,
+        "length_mm": 94.06771900938482,
+        "extension_mm": 8.920787179752821
+      },
+      {
+        "angle_deg": 17.0,
+        "length_mm": 94.24779521249506,
+        "extension_mm": 9.100863382863068
+      },
+      {
+        "angle_deg": 17.25,
+        "length_mm": 94.42902556795602,
+        "extension_mm": 9.282093738324022
+      },
+      {
+        "angle_deg": 17.5,
+        "length_mm": 94.61140000294135,
+        "extension_mm": 9.464468173309356
+      },
+      {
+        "angle_deg": 17.75,
+        "length_mm": 94.79490845213692,
+        "extension_mm": 9.647976622504927
+      },
+      {
+        "angle_deg": 18.0,
+        "length_mm": 94.97954085894153,
+        "extension_mm": 9.832609029309538
+      },
+      {
+        "angle_deg": 18.25,
+        "length_mm": 95.16528717664202,
+        "extension_mm": 10.01835534701003
+      },
+      {
+        "angle_deg": 18.5,
+        "length_mm": 95.35213736956332,
+        "extension_mm": 10.205205539931328
+      },
+      {
+        "angle_deg": 18.75,
+        "length_mm": 95.54008141419264,
+        "extension_mm": 10.393149584560646
+      },
+      {
+        "angle_deg": 19.0,
+        "length_mm": 95.72910930027916,
+        "extension_mm": 10.582177470647167
+      },
+      {
+        "angle_deg": 19.25,
+        "length_mm": 95.91921103190782,
+        "extension_mm": 10.772279202275826
+      },
+      {
+        "angle_deg": 19.5,
+        "length_mm": 96.11037662854896,
+        "extension_mm": 10.963444798916967
+      },
+      {
+        "angle_deg": 19.75,
+        "length_mm": 96.30259612608239,
+        "extension_mm": 11.155664296450396
+      },
+      {
+        "angle_deg": 20.0,
+        "length_mm": 96.4958595777976,
+        "extension_mm": 11.348927748165607
+      },
+      {
+        "angle_deg": 20.25,
+        "length_mm": 96.69015705536866,
+        "extension_mm": 11.543225225736663
+      },
+      {
+        "angle_deg": 20.5,
+        "length_mm": 96.88547864980572,
+        "extension_mm": 11.738546820173724
+      },
+      {
+        "angle_deg": 20.75,
+        "length_mm": 97.08181447238157,
+        "extension_mm": 11.934882642749571
+      },
+      {
+        "angle_deg": 21.0,
+        "length_mm": 97.2791546555349,
+        "extension_mm": 12.1322228259029
+      },
+      {
+        "angle_deg": 21.25,
+        "length_mm": 97.47748935374962,
+        "extension_mm": 12.330557524117623
+      },
+      {
+        "angle_deg": 21.5,
+        "length_mm": 97.67680874441074,
+        "extension_mm": 12.52987691477874
+      },
+      {
+        "angle_deg": 21.75,
+        "length_mm": 97.87710302863688,
+        "extension_mm": 12.730171199004886
+      },
+      {
+        "angle_deg": 22.0,
+        "length_mm": 98.07836243209027,
+        "extension_mm": 12.931430602458278
+      },
+      {
+        "angle_deg": 22.25,
+        "length_mm": 98.28057720576308,
+        "extension_mm": 13.133645376131085
+      },
+      {
+        "angle_deg": 22.5,
+        "length_mm": 98.48373762674214,
+        "extension_mm": 13.336805797110145
+      },
+      {
+        "angle_deg": 22.75,
+        "length_mm": 98.68783399895078,
+        "extension_mm": 13.540902169318784
+      },
+      {
+        "angle_deg": 23.0,
+        "length_mm": 98.89285665386909,
+        "extension_mm": 13.745924824237093
+      },
+      {
+        "angle_deg": 23.25,
+        "length_mm": 99.09879595123182,
+        "extension_mm": 13.951864121599826
+      },
+      {
+        "angle_deg": 23.5,
+        "length_mm": 99.30564227970555,
+        "extension_mm": 14.158710450073556
+      },
+      {
+        "angle_deg": 23.75,
+        "length_mm": 99.51338605754411,
+        "extension_mm": 14.366454227912115
+      },
+      {
+        "angle_deg": 24.0,
+        "length_mm": 99.72201773322325,
+        "extension_mm": 14.575085903591258
+      },
+      {
+        "angle_deg": 24.25,
+        "length_mm": 99.93152778605463,
+        "extension_mm": 14.784595956422635
+      },
+      {
+        "angle_deg": 24.5,
+        "length_mm": 100.14190672677957,
+        "extension_mm": 14.994974897147571
+      },
+      {
+        "angle_deg": 24.75,
+        "length_mm": 100.35314509814243,
+        "extension_mm": 15.206213268510439
+      },
+      {
+        "angle_deg": 25.0,
+        "length_mm": 100.56523347544467,
+        "extension_mm": 15.418301645812676
+      },
+      {
+        "angle_deg": 25.25,
+        "length_mm": 100.77816246707881,
+        "extension_mm": 15.63123063744682
+      },
+      {
+        "angle_deg": 25.5,
+        "length_mm": 100.99192271504381,
+        "extension_mm": 15.844990885411818
+      },
+      {
+        "angle_deg": 25.75,
+        "length_mm": 101.20650489544116,
+        "extension_mm": 16.05957306580916
+      },
+      {
+        "angle_deg": 26.0,
+        "length_mm": 101.42189971895249,
+        "extension_mm": 16.274967889320493
+      },
+      {
+        "angle_deg": 26.25,
+        "length_mm": 101.63809793129896,
+        "extension_mm": 16.491166101666963
+      },
+      {
+        "angle_deg": 26.5,
+        "length_mm": 101.85509031368248,
+        "extension_mm": 16.708158484050486
+      },
+      {
+        "angle_deg": 26.75,
+        "length_mm": 102.07286768320938,
+        "extension_mm": 16.925935853577386
+      },
+      {
+        "angle_deg": 27.0,
+        "length_mm": 102.2914208932967,
+        "extension_mm": 17.144489063664707
+      },
+      {
+        "angle_deg": 27.25,
+        "length_mm": 102.5107408340613,
+        "extension_mm": 17.3638090044293
+      },
+      {
+        "angle_deg": 27.5,
+        "length_mm": 102.73081843269227,
+        "extension_mm": 17.58388660306028
+      },
+      {
+        "angle_deg": 27.75,
+        "length_mm": 102.95164465380684,
+        "extension_mm": 17.804712824174842
+      },
+      {
+        "angle_deg": 28.0,
+        "length_mm": 103.17321049979007,
+        "extension_mm": 18.026278670158078
+      },
+      {
+        "angle_deg": 28.25,
+        "length_mm": 103.3955070111188,
+        "extension_mm": 18.2485751814868
+      },
+      {
+        "angle_deg": 28.5,
+        "length_mm": 103.61852526666982,
+        "extension_mm": 18.471593437037825
+      },
+      {
+        "angle_deg": 28.75,
+        "length_mm": 103.84225638401307,
+        "extension_mm": 18.695324554381074
+      },
+      {
+        "angle_deg": 29.0,
+        "length_mm": 104.0666915196895,
+        "extension_mm": 18.919759690057504
+      },
+      {
+        "angle_deg": 29.25,
+        "length_mm": 104.2918218694746,
+        "extension_mm": 19.144890039842608
+      },
+      {
+        "angle_deg": 29.5,
+        "length_mm": 104.51763866862737,
+        "extension_mm": 19.370706838995375
+      },
+      {
+        "angle_deg": 29.75,
+        "length_mm": 104.74413319212523,
+        "extension_mm": 19.597201362493237
+      },
+      {
+        "angle_deg": 30.0,
+        "length_mm": 104.97129675488522,
+        "extension_mm": 19.82436492525322
+      },
+      {
+        "angle_deg": 30.25,
+        "length_mm": 105.19912071197157,
+        "extension_mm": 20.05218888233958
+      },
+      {
+        "angle_deg": 30.5,
+        "length_mm": 105.42759645879023,
+        "extension_mm": 20.280664629158238
+      },
+      {
+        "angle_deg": 30.75,
+        "length_mm": 105.65671543127038,
+        "extension_mm": 20.50978360163839
+      },
+      {
+        "angle_deg": 31.0,
+        "length_mm": 105.88646910603327,
+        "extension_mm": 20.73953727640128
+      },
+      {
+        "angle_deg": 31.25,
+        "length_mm": 106.11684900054885,
+        "extension_mm": 20.969917170916858
+      },
+      {
+        "angle_deg": 31.5,
+        "length_mm": 106.34784667328007,
+        "extension_mm": 21.20091484364808
+      },
+      {
+        "angle_deg": 31.75,
+        "length_mm": 106.57945372381579,
+        "extension_mm": 21.432521894183793
+      },
+      {
+        "angle_deg": 32.0,
+        "length_mm": 106.81166179299173,
+        "extension_mm": 21.664729963359733
+      },
+      {
+        "angle_deg": 32.25,
+        "length_mm": 107.04446256300042,
+        "extension_mm": 21.897530733368427
+      },
+      {
+        "angle_deg": 32.5,
+        "length_mm": 107.27784775749012,
+        "extension_mm": 22.130915927858126
+      },
+      {
+        "angle_deg": 32.75,
+        "length_mm": 107.51180914165307,
+        "extension_mm": 22.36487731202108
+      },
+      {
+        "angle_deg": 33.0,
+        "length_mm": 107.74633852230309,
+        "extension_mm": 22.599406692671096
+      },
+      {
+        "angle_deg": 33.25,
+        "length_mm": 107.98142774794317,
+        "extension_mm": 22.834495918311177
+      },
+      {
+        "angle_deg": 33.5,
+        "length_mm": 108.21706870882315,
+        "extension_mm": 23.070136879191153
+      },
+      {
+        "angle_deg": 33.75,
+        "length_mm": 108.4532533369875,
+        "extension_mm": 23.306321507355506
+      },
+      {
+        "angle_deg": 34.0,
+        "length_mm": 108.68997360631387,
+        "extension_mm": 23.543041776681875
+      },
+      {
+        "angle_deg": 34.25,
+        "length_mm": 108.9272215325422,
+        "extension_mm": 23.78028970291021
+      },
+      {
+        "angle_deg": 34.5,
+        "length_mm": 109.16498917329533,
+        "extension_mm": 24.01805734366333
+      },
+      {
+        "angle_deg": 34.75,
+        "length_mm": 109.40326862809025,
+        "extension_mm": 24.25633679845825
+      },
+      {
+        "angle_deg": 35.0,
+        "length_mm": 109.64205203834142,
+        "extension_mm": 24.495120208709423
+      },
+      {
+        "angle_deg": 35.25,
+        "length_mm": 109.88133158735567,
+        "extension_mm": 24.73439975772368
+      },
+      {
+        "angle_deg": 35.5,
+        "length_mm": 110.12109950031893,
+        "extension_mm": 24.97416767068694
+      },
+      {
+        "angle_deg": 35.75,
+        "length_mm": 110.36134804427535,
+        "extension_mm": 25.21441621464335
+      },
+      {
+        "angle_deg": 36.0,
+        "length_mm": 110.60206952809872,
+        "extension_mm": 25.45513769846673
+      },
+      {
+        "angle_deg": 36.25,
+        "length_mm": 110.84325630245677,
+        "extension_mm": 25.69632447282477
+      },
+      {
+        "angle_deg": 36.5,
+        "length_mm": 111.08490075976798,
+        "extension_mm": 25.93796893013598
+      },
+      {
+        "angle_deg": 36.75,
+        "length_mm": 111.32699533415175,
+        "extension_mm": 26.18006350451975
+      },
+      {
+        "angle_deg": 37.0,
+        "length_mm": 111.56953250137165,
+        "extension_mm": 26.42260067173966
+      },
+      {
+        "angle_deg": 37.25,
+        "length_mm": 111.81250477877231,
+        "extension_mm": 26.665572949140312
+      },
+      {
+        "angle_deg": 37.5,
+        "length_mm": 112.05590472520991,
+        "extension_mm": 26.908972895577918
+      },
+      {
+        "angle_deg": 37.75,
+        "length_mm": 112.29972494097656,
+        "extension_mm": 27.152793111344565
+      },
+      {
+        "angle_deg": 38.0,
+        "length_mm": 112.54395806771869,
+        "extension_mm": 27.397026238086696
+      },
+      {
+        "angle_deg": 38.25,
+        "length_mm": 112.78859678834984,
+        "extension_mm": 27.64166495871784
+      },
+      {
+        "angle_deg": 38.5,
+        "length_mm": 113.03363382695778,
+        "extension_mm": 27.886701997325787
+      },
+      {
+        "angle_deg": 38.75,
+        "length_mm": 113.27906194870624,
+        "extension_mm": 28.132130119074247
+      },
+      {
+        "angle_deg": 39.0,
+        "length_mm": 113.52487395973166,
+        "extension_mm": 28.37794213009967
+      },
+      {
+        "angle_deg": 39.25,
+        "length_mm": 113.77106270703449,
+        "extension_mm": 28.624130877402493
+      },
+      {
+        "angle_deg": 39.5,
+        "length_mm": 114.01762107836622,
+        "extension_mm": 28.870689248734223
+      },
+      {
+        "angle_deg": 39.75,
+        "length_mm": 114.26454200211114,
+        "extension_mm": 29.117610172479147
+      },
+      {
+        "angle_deg": 40.0,
+        "length_mm": 114.51181844716419,
+        "extension_mm": 29.364886617532193
+      }
+    ],
+    "minimum_noninterface_gaps_mm": {
+      "bucket__chassis": 75.58305270996094,
+      "bucket__camera": 28.0,
+      "bucket__lidar": 19.0,
+      "chute__chassis": 86.37792486201037,
+      "chute__camera": 188.0,
+      "chute__lidar": 179.0,
+      "轨道前挡__chassis": 51.52224472284907,
+      "轨道前挡__camera": 63.286627010910465,
+      "轨道前挡__lidar": 54.286627010910465,
+      "独立止推座__chassis": 51.92155447211906,
+      "独立止推座__camera": 122.1886691537072,
+      "独立止推座__lidar": 113.1886691537072,
+      "后桥左__chassis": 51.950915483094796,
+      "后桥左__camera": 112.367989431255,
+      "后桥左__lidar": 103.367989431255,
+      "后桥右__chassis": 52.9491898562698,
+      "后桥右__camera": 89.23929820656426,
+      "后桥右__lidar": 80.23929820656426,
+      "电机夹持及电极预算__chassis": 53.91223101627391,
+      "电机夹持及电极预算__camera": 89.27174517409378,
+      "电机夹持及电极预算__lidar": 80.27174517409378,
+      "延长输入轴承__chassis": 55.2099877014014,
+      "延长输入轴承__camera": 128.29175617391547,
+      "延长输入轴承__lidar": 119.29175617391547,
+      "M3夹轴全圈预算__chassis": 49.17336384479025,
+      "M3夹轴全圈预算__camera": 119.47299319125489,
+      "M3夹轴全圈预算__lidar": 110.47299319125489,
+      "滑块螺母__chassis": 53.94746422944479,
+      "滑块螺母__camera": 93.17655340322762,
+      "滑块螺母__lidar": 84.17655340322762,
+      "空心推杆__chassis": 54.76957253676538,
+      "空心推杆__camera": 50.72914275961074,
+      "空心推杆__lidar": 41.72914275961074,
+      "上铰耳__chassis": 56.59858335138597,
+      "上铰耳__camera": 42.44427620858944,
+      "上铰耳__lidar": 33.44427620858944,
+      "螺杆齿轮__chassis": 50.42414291235657,
+      "螺杆齿轮__camera": 116.90501654419734,
+      "螺杆齿轮__lidar": 107.90501654419734,
+      "输入齿轮__chassis": 50.42414291235657,
+      "输入齿轮__camera": 116.90501654419734,
+      "输入齿轮__lidar": 107.90501654419734,
+      "检修螺栓耳__chassis": 70.33678055610017,
+      "检修螺栓耳__camera": 78.22667343230074,
+      "检修螺栓耳__lidar": 69.22667343230074,
+      "限位预留耳__chassis": 57.76439565629036,
+      "限位预留耳__camera": 65.88935704359442,
+      "限位预留耳__lidar": 56.889357043594416,
+      "M3壳紧固耳__chassis": 50.38890969918569,
+      "M3壳紧固耳__camera": 61.48994132470078,
+      "M3壳紧固耳__lidar": 52.48994132470078,
+      "下铰接口__chassis": 48.56225339297535,
+      "下铰接口__camera": 125.97920068301441,
+      "下铰接口__lidar": 116.97920068301441
+    },
+    "board_service_budget_count": 22,
+    "chute_lip_world_40_mm": [
+      -142.0987153838425,
+      0.0,
+      108.60461040495058
+    ],
+    "finite_50_block_vertical_drop_x_margin_mm": 1.0987153838424888,
+    "flow_boundary": "geometric vertical clearance only; friction/bag snag/sliding trajectory unknown"
+  },
+  "variation": {
+    "pose_count": 161,
+    "poses": [
+      {
+        "angle_deg": 0.0,
+        "length_mm": 85.14693182963201,
+        "extension_mm": 1.4210854715202004e-14
+      },
+      {
+        "angle_deg": 0.25,
+        "length_mm": 85.2277565048203,
+        "extension_mm": 0.08082467518831038
+      },
+      {
+        "angle_deg": 0.5,
+        "length_mm": 85.3103428856834,
+        "extension_mm": 0.16341105605140172
+      },
+      {
+        "angle_deg": 0.75,
+        "length_mm": 85.39468429089932,
+        "extension_mm": 0.24775246126732497
+      },
+      {
+        "angle_deg": 1.0,
+        "length_mm": 85.48077392224376,
+        "extension_mm": 0.3338420926117607
+      },
+      {
+        "angle_deg": 1.25,
+        "length_mm": 85.56860486658815,
+        "extension_mm": 0.4216730369561503
+      },
+      {
+        "angle_deg": 1.5,
+        "length_mm": 85.65817009791637,
+        "extension_mm": 0.511238268284373
+      },
+      {
+        "angle_deg": 1.75,
+        "length_mm": 85.74946247935857,
+        "extension_mm": 0.6025306497265746
+      },
+      {
+        "angle_deg": 2.0,
+        "length_mm": 85.84247476524051,
+        "extension_mm": 0.6955429356085148
+      },
+      {
+        "angle_deg": 2.25,
+        "length_mm": 85.93719960314775,
+        "extension_mm": 0.7902677735157511
+      },
+      {
+        "angle_deg": 2.5,
+        "length_mm": 86.03362953600283,
+        "extension_mm": 0.886697706370839
+      },
+      {
+        "angle_deg": 2.75,
+        "length_mm": 86.13175700415457,
+        "extension_mm": 0.9848251745225696
+      },
+      {
+        "angle_deg": 3.0,
+        "length_mm": 86.23157434747769,
+        "extension_mm": 1.084642517845694
+      },
+      {
+        "angle_deg": 3.25,
+        "length_mm": 86.33307380748222,
+        "extension_mm": 1.1861419778502267
+      },
+      {
+        "angle_deg": 3.5,
+        "length_mm": 86.43624752943067,
+        "extension_mm": 1.2893156997986779
+      },
+      {
+        "angle_deg": 3.75,
+        "length_mm": 86.54108756446242,
+        "extension_mm": 1.39415573483042
+      },
+      {
+        "angle_deg": 4.0,
+        "length_mm": 86.64758587172341,
+        "extension_mm": 1.500654042091412
+      },
+      {
+        "angle_deg": 4.25,
+        "length_mm": 86.75573432050084,
+        "extension_mm": 1.6088024908688396
+      },
+      {
+        "angle_deg": 4.5,
+        "length_mm": 86.86552469236032,
+        "extension_mm": 1.718592862728329
+      },
+      {
+        "angle_deg": 4.75,
+        "length_mm": 86.97694868328614,
+        "extension_mm": 1.8300168536541435
+      },
+      {
+        "angle_deg": 5.0,
+        "length_mm": 87.0899979058215,
+        "extension_mm": 1.9430660761895098
+      },
+      {
+        "angle_deg": 5.25,
+        "length_mm": 87.20466389120938,
+        "extension_mm": 2.057732061577383
+      },
+      {
+        "angle_deg": 5.5,
+        "length_mm": 87.32093809153139,
+        "extension_mm": 2.174006261899393
+      },
+      {
+        "angle_deg": 5.75,
+        "length_mm": 87.4388118818448,
+        "extension_mm": 2.2918800522128038
+      },
+      {
+        "angle_deg": 6.0,
+        "length_mm": 87.55827656231584,
+        "extension_mm": 2.411344732683844
+      },
+      {
+        "angle_deg": 6.25,
+        "length_mm": 87.6793233603483,
+        "extension_mm": 2.5323915307163105
+      },
+      {
+        "angle_deg": 6.5,
+        "length_mm": 87.80194343270706,
+        "extension_mm": 2.6550116030750672
+      },
+      {
+        "angle_deg": 6.75,
+        "length_mm": 87.9261278676346,
+        "extension_mm": 2.7791960380026097
+      },
+      {
+        "angle_deg": 7.0,
+        "length_mm": 88.05186768696018,
+        "extension_mm": 2.9049358573281836
+      },
+      {
+        "angle_deg": 7.25,
+        "length_mm": 88.1791538482007,
+        "extension_mm": 3.032222018568703
+      },
+      {
+        "angle_deg": 7.5,
+        "length_mm": 88.30797724665182,
+        "extension_mm": 3.161045417019821
+      },
+      {
+        "angle_deg": 7.75,
+        "length_mm": 88.43832871746899,
+        "extension_mm": 3.2913968878369957
+      },
+      {
+        "angle_deg": 8.0,
+        "length_mm": 88.57019903773727,
+        "extension_mm": 3.4232672081052726
+      },
+      {
+        "angle_deg": 8.25,
+        "length_mm": 88.70357892852891,
+        "extension_mm": 3.556647098896917
+      },
+      {
+        "angle_deg": 8.5,
+        "length_mm": 88.83845905694844,
+        "extension_mm": 3.691527227316442
+      },
+      {
+        "angle_deg": 8.75,
+        "length_mm": 88.97483003816362,
+        "extension_mm": 3.8278982085316215
+      },
+      {
+        "angle_deg": 9.0,
+        "length_mm": 89.11268243742241,
+        "extension_mm": 3.9657506077904117
+      },
+      {
+        "angle_deg": 9.25,
+        "length_mm": 89.25200677205434,
+        "extension_mm": 4.105074942422348
+      },
+      {
+        "angle_deg": 9.5,
+        "length_mm": 89.39279351345635,
+        "extension_mm": 4.245861683824359
+      },
+      {
+        "angle_deg": 9.75,
+        "length_mm": 89.53503308906171,
+        "extension_mm": 4.3881012594297175
+      },
+      {
+        "angle_deg": 10.0,
+        "length_mm": 89.67871588429183,
+        "extension_mm": 4.531784054659838
+      },
+      {
+        "angle_deg": 10.25,
+        "length_mm": 89.82383224449032,
+        "extension_mm": 4.6769004148583235
+      },
+      {
+        "angle_deg": 10.5,
+        "length_mm": 89.97037247683826,
+        "extension_mm": 4.823440647206269
+      },
+      {
+        "angle_deg": 10.75,
+        "length_mm": 90.11832685225043,
+        "extension_mm": 4.971395022618438
+      },
+      {
+        "angle_deg": 11.0,
+        "length_mm": 90.26768560725228,
+        "extension_mm": 5.12075377762028
+      },
+      {
+        "angle_deg": 11.25,
+        "length_mm": 90.41843894583592,
+        "extension_mm": 5.271507116203921
+      },
+      {
+        "angle_deg": 11.5,
+        "length_mm": 90.57057704129643,
+        "extension_mm": 5.423645211664436
+      },
+      {
+        "angle_deg": 11.75,
+        "length_mm": 90.72409003804631,
+        "extension_mm": 5.577158208414318
+      },
+      {
+        "angle_deg": 12.0,
+        "length_mm": 90.87896805340837,
+        "extension_mm": 5.732036223776376
+      },
+      {
+        "angle_deg": 12.25,
+        "length_mm": 91.03520117938697,
+        "extension_mm": 5.888269349754978
+      },
+      {
+        "angle_deg": 12.5,
+        "length_mm": 91.19277948441653,
+        "extension_mm": 6.045847654784538
+      },
+      {
+        "angle_deg": 12.75,
+        "length_mm": 91.35169301508715,
+        "extension_mm": 6.204761185455155
+      },
+      {
+        "angle_deg": 13.0,
+        "length_mm": 91.51193179784752,
+        "extension_mm": 6.364999968215528
+      },
+      {
+        "angle_deg": 13.25,
+        "length_mm": 91.67348584068384,
+        "extension_mm": 6.526554011051843
+      },
+      {
+        "angle_deg": 13.5,
+        "length_mm": 91.8363451347751,
+        "extension_mm": 6.6894133051431055
+      },
+      {
+        "angle_deg": 13.75,
+        "length_mm": 92.00049965612472,
+        "extension_mm": 6.853567826492721
+      },
+      {
+        "angle_deg": 14.0,
+        "length_mm": 92.16593936716717,
+        "extension_mm": 7.019007537535174
+      },
+      {
+        "angle_deg": 14.25,
+        "length_mm": 92.33265421835057,
+        "extension_mm": 7.185722388718574
+      },
+      {
+        "angle_deg": 14.5,
+        "length_mm": 92.50063414969443,
+        "extension_mm": 7.353702320062439
+      },
+      {
+        "angle_deg": 14.75,
+        "length_mm": 92.6698690923223,
+        "extension_mm": 7.522937262690306
+      },
+      {
+        "angle_deg": 15.0,
+        "length_mm": 92.84034896996945,
+        "extension_mm": 7.693417140337459
+      },
+      {
+        "angle_deg": 15.25,
+        "length_mm": 93.0120637004653,
+        "extension_mm": 7.865131870833309
+      },
+      {
+        "angle_deg": 15.5,
+        "length_mm": 93.18500319719041,
+        "extension_mm": 8.038071367558416
+      },
+      {
+        "angle_deg": 15.75,
+        "length_mm": 93.35915737050807,
+        "extension_mm": 8.212225540876076
+      },
+      {
+        "angle_deg": 16.0,
+        "length_mm": 93.5345161291704,
+        "extension_mm": 8.387584299538403
+      },
+      {
+        "angle_deg": 16.25,
+        "length_mm": 93.71106938169845,
+        "extension_mm": 8.564137552066455
+      },
+      {
+        "angle_deg": 16.5,
+        "length_mm": 93.8888070377373,
+        "extension_mm": 8.741875208105299
+      },
+      {
+        "angle_deg": 16.75,
+        "length_mm": 94.06771900938482,
+        "extension_mm": 8.920787179752821
+      },
+      {
+        "angle_deg": 17.0,
+        "length_mm": 94.24779521249506,
+        "extension_mm": 9.100863382863068
+      },
+      {
+        "angle_deg": 17.25,
+        "length_mm": 94.42902556795602,
+        "extension_mm": 9.282093738324022
+      },
+      {
+        "angle_deg": 17.5,
+        "length_mm": 94.61140000294135,
+        "extension_mm": 9.464468173309356
+      },
+      {
+        "angle_deg": 17.75,
+        "length_mm": 94.79490845213692,
+        "extension_mm": 9.647976622504927
+      },
+      {
+        "angle_deg": 18.0,
+        "length_mm": 94.97954085894153,
+        "extension_mm": 9.832609029309538
+      },
+      {
+        "angle_deg": 18.25,
+        "length_mm": 95.16528717664202,
+        "extension_mm": 10.01835534701003
+      },
+      {
+        "angle_deg": 18.5,
+        "length_mm": 95.35213736956332,
+        "extension_mm": 10.205205539931328
+      },
+      {
+        "angle_deg": 18.75,
+        "length_mm": 95.54008141419264,
+        "extension_mm": 10.393149584560646
+      },
+      {
+        "angle_deg": 19.0,
+        "length_mm": 95.72910930027916,
+        "extension_mm": 10.582177470647167
+      },
+      {
+        "angle_deg": 19.25,
+        "length_mm": 95.91921103190782,
+        "extension_mm": 10.772279202275826
+      },
+      {
+        "angle_deg": 19.5,
+        "length_mm": 96.11037662854896,
+        "extension_mm": 10.963444798916967
+      },
+      {
+        "angle_deg": 19.75,
+        "length_mm": 96.30259612608239,
+        "extension_mm": 11.155664296450396
+      },
+      {
+        "angle_deg": 20.0,
+        "length_mm": 96.4958595777976,
+        "extension_mm": 11.348927748165607
+      },
+      {
+        "angle_deg": 20.25,
+        "length_mm": 96.69015705536866,
+        "extension_mm": 11.543225225736663
+      },
+      {
+        "angle_deg": 20.5,
+        "length_mm": 96.88547864980572,
+        "extension_mm": 11.738546820173724
+      },
+      {
+        "angle_deg": 20.75,
+        "length_mm": 97.08181447238157,
+        "extension_mm": 11.934882642749571
+      },
+      {
+        "angle_deg": 21.0,
+        "length_mm": 97.2791546555349,
+        "extension_mm": 12.1322228259029
+      },
+      {
+        "angle_deg": 21.25,
+        "length_mm": 97.47748935374962,
+        "extension_mm": 12.330557524117623
+      },
+      {
+        "angle_deg": 21.5,
+        "length_mm": 97.67680874441074,
+        "extension_mm": 12.52987691477874
+      },
+      {
+        "angle_deg": 21.75,
+        "length_mm": 97.87710302863688,
+        "extension_mm": 12.730171199004886
+      },
+      {
+        "angle_deg": 22.0,
+        "length_mm": 98.07836243209027,
+        "extension_mm": 12.931430602458278
+      },
+      {
+        "angle_deg": 22.25,
+        "length_mm": 98.28057720576308,
+        "extension_mm": 13.133645376131085
+      },
+      {
+        "angle_deg": 22.5,
+        "length_mm": 98.48373762674214,
+        "extension_mm": 13.336805797110145
+      },
+      {
+        "angle_deg": 22.75,
+        "length_mm": 98.68783399895078,
+        "extension_mm": 13.540902169318784
+      },
+      {
+        "angle_deg": 23.0,
+        "length_mm": 98.89285665386909,
+        "extension_mm": 13.745924824237093
+      },
+      {
+        "angle_deg": 23.25,
+        "length_mm": 99.09879595123182,
+        "extension_mm": 13.951864121599826
+      },
+      {
+        "angle_deg": 23.5,
+        "length_mm": 99.30564227970555,
+        "extension_mm": 14.158710450073556
+      },
+      {
+        "angle_deg": 23.75,
+        "length_mm": 99.51338605754411,
+        "extension_mm": 14.366454227912115
+      },
+      {
+        "angle_deg": 24.0,
+        "length_mm": 99.72201773322325,
+        "extension_mm": 14.575085903591258
+      },
+      {
+        "angle_deg": 24.25,
+        "length_mm": 99.93152778605463,
+        "extension_mm": 14.784595956422635
+      },
+      {
+        "angle_deg": 24.5,
+        "length_mm": 100.14190672677957,
+        "extension_mm": 14.994974897147571
+      },
+      {
+        "angle_deg": 24.75,
+        "length_mm": 100.35314509814243,
+        "extension_mm": 15.206213268510439
+      },
+      {
+        "angle_deg": 25.0,
+        "length_mm": 100.56523347544467,
+        "extension_mm": 15.418301645812676
+      },
+      {
+        "angle_deg": 25.25,
+        "length_mm": 100.77816246707881,
+        "extension_mm": 15.63123063744682
+      },
+      {
+        "angle_deg": 25.5,
+        "length_mm": 100.99192271504381,
+        "extension_mm": 15.844990885411818
+      },
+      {
+        "angle_deg": 25.75,
+        "length_mm": 101.20650489544116,
+        "extension_mm": 16.05957306580916
+      },
+      {
+        "angle_deg": 26.0,
+        "length_mm": 101.42189971895249,
+        "extension_mm": 16.274967889320493
+      },
+      {
+        "angle_deg": 26.25,
+        "length_mm": 101.63809793129896,
+        "extension_mm": 16.491166101666963
+      },
+      {
+        "angle_deg": 26.5,
+        "length_mm": 101.85509031368248,
+        "extension_mm": 16.708158484050486
+      },
+      {
+        "angle_deg": 26.75,
+        "length_mm": 102.07286768320938,
+        "extension_mm": 16.925935853577386
+      },
+      {
+        "angle_deg": 27.0,
+        "length_mm": 102.2914208932967,
+        "extension_mm": 17.144489063664707
+      },
+      {
+        "angle_deg": 27.25,
+        "length_mm": 102.5107408340613,
+        "extension_mm": 17.3638090044293
+      },
+      {
+        "angle_deg": 27.5,
+        "length_mm": 102.73081843269227,
+        "extension_mm": 17.58388660306028
+      },
+      {
+        "angle_deg": 27.75,
+        "length_mm": 102.95164465380684,
+        "extension_mm": 17.804712824174842
+      },
+      {
+        "angle_deg": 28.0,
+        "length_mm": 103.17321049979007,
+        "extension_mm": 18.026278670158078
+      },
+      {
+        "angle_deg": 28.25,
+        "length_mm": 103.3955070111188,
+        "extension_mm": 18.2485751814868
+      },
+      {
+        "angle_deg": 28.5,
+        "length_mm": 103.61852526666982,
+        "extension_mm": 18.471593437037825
+      },
+      {
+        "angle_deg": 28.75,
+        "length_mm": 103.84225638401307,
+        "extension_mm": 18.695324554381074
+      },
+      {
+        "angle_deg": 29.0,
+        "length_mm": 104.0666915196895,
+        "extension_mm": 18.919759690057504
+      },
+      {
+        "angle_deg": 29.25,
+        "length_mm": 104.2918218694746,
+        "extension_mm": 19.144890039842608
+      },
+      {
+        "angle_deg": 29.5,
+        "length_mm": 104.51763866862737,
+        "extension_mm": 19.370706838995375
+      },
+      {
+        "angle_deg": 29.75,
+        "length_mm": 104.74413319212523,
+        "extension_mm": 19.597201362493237
+      },
+      {
+        "angle_deg": 30.0,
+        "length_mm": 104.97129675488522,
+        "extension_mm": 19.82436492525322
+      },
+      {
+        "angle_deg": 30.25,
+        "length_mm": 105.19912071197157,
+        "extension_mm": 20.05218888233958
+      },
+      {
+        "angle_deg": 30.5,
+        "length_mm": 105.42759645879023,
+        "extension_mm": 20.280664629158238
+      },
+      {
+        "angle_deg": 30.75,
+        "length_mm": 105.65671543127038,
+        "extension_mm": 20.50978360163839
+      },
+      {
+        "angle_deg": 31.0,
+        "length_mm": 105.88646910603327,
+        "extension_mm": 20.73953727640128
+      },
+      {
+        "angle_deg": 31.25,
+        "length_mm": 106.11684900054885,
+        "extension_mm": 20.969917170916858
+      },
+      {
+        "angle_deg": 31.5,
+        "length_mm": 106.34784667328007,
+        "extension_mm": 21.20091484364808
+      },
+      {
+        "angle_deg": 31.75,
+        "length_mm": 106.57945372381579,
+        "extension_mm": 21.432521894183793
+      },
+      {
+        "angle_deg": 32.0,
+        "length_mm": 106.81166179299173,
+        "extension_mm": 21.664729963359733
+      },
+      {
+        "angle_deg": 32.25,
+        "length_mm": 107.04446256300042,
+        "extension_mm": 21.897530733368427
+      },
+      {
+        "angle_deg": 32.5,
+        "length_mm": 107.27784775749012,
+        "extension_mm": 22.130915927858126
+      },
+      {
+        "angle_deg": 32.75,
+        "length_mm": 107.51180914165307,
+        "extension_mm": 22.36487731202108
+      },
+      {
+        "angle_deg": 33.0,
+        "length_mm": 107.74633852230309,
+        "extension_mm": 22.599406692671096
+      },
+      {
+        "angle_deg": 33.25,
+        "length_mm": 107.98142774794317,
+        "extension_mm": 22.834495918311177
+      },
+      {
+        "angle_deg": 33.5,
+        "length_mm": 108.21706870882315,
+        "extension_mm": 23.070136879191153
+      },
+      {
+        "angle_deg": 33.75,
+        "length_mm": 108.4532533369875,
+        "extension_mm": 23.306321507355506
+      },
+      {
+        "angle_deg": 34.0,
+        "length_mm": 108.68997360631387,
+        "extension_mm": 23.543041776681875
+      },
+      {
+        "angle_deg": 34.25,
+        "length_mm": 108.9272215325422,
+        "extension_mm": 23.78028970291021
+      },
+      {
+        "angle_deg": 34.5,
+        "length_mm": 109.16498917329533,
+        "extension_mm": 24.01805734366333
+      },
+      {
+        "angle_deg": 34.75,
+        "length_mm": 109.40326862809025,
+        "extension_mm": 24.25633679845825
+      },
+      {
+        "angle_deg": 35.0,
+        "length_mm": 109.64205203834142,
+        "extension_mm": 24.495120208709423
+      },
+      {
+        "angle_deg": 35.25,
+        "length_mm": 109.88133158735567,
+        "extension_mm": 24.73439975772368
+      },
+      {
+        "angle_deg": 35.5,
+        "length_mm": 110.12109950031893,
+        "extension_mm": 24.97416767068694
+      },
+      {
+        "angle_deg": 35.75,
+        "length_mm": 110.36134804427535,
+        "extension_mm": 25.21441621464335
+      },
+      {
+        "angle_deg": 36.0,
+        "length_mm": 110.60206952809872,
+        "extension_mm": 25.45513769846673
+      },
+      {
+        "angle_deg": 36.25,
+        "length_mm": 110.84325630245677,
+        "extension_mm": 25.69632447282477
+      },
+      {
+        "angle_deg": 36.5,
+        "length_mm": 111.08490075976798,
+        "extension_mm": 25.93796893013598
+      },
+      {
+        "angle_deg": 36.75,
+        "length_mm": 111.32699533415175,
+        "extension_mm": 26.18006350451975
+      },
+      {
+        "angle_deg": 37.0,
+        "length_mm": 111.56953250137165,
+        "extension_mm": 26.42260067173966
+      },
+      {
+        "angle_deg": 37.25,
+        "length_mm": 111.81250477877231,
+        "extension_mm": 26.665572949140312
+      },
+      {
+        "angle_deg": 37.5,
+        "length_mm": 112.05590472520991,
+        "extension_mm": 26.908972895577918
+      },
+      {
+        "angle_deg": 37.75,
+        "length_mm": 112.29972494097656,
+        "extension_mm": 27.152793111344565
+      },
+      {
+        "angle_deg": 38.0,
+        "length_mm": 112.54395806771869,
+        "extension_mm": 27.397026238086696
+      },
+      {
+        "angle_deg": 38.25,
+        "length_mm": 112.78859678834984,
+        "extension_mm": 27.64166495871784
+      },
+      {
+        "angle_deg": 38.5,
+        "length_mm": 113.03363382695778,
+        "extension_mm": 27.886701997325787
+      },
+      {
+        "angle_deg": 38.75,
+        "length_mm": 113.27906194870624,
+        "extension_mm": 28.132130119074247
+      },
+      {
+        "angle_deg": 39.0,
+        "length_mm": 113.52487395973166,
+        "extension_mm": 28.37794213009967
+      },
+      {
+        "angle_deg": 39.25,
+        "length_mm": 113.77106270703449,
+        "extension_mm": 28.624130877402493
+      },
+      {
+        "angle_deg": 39.5,
+        "length_mm": 114.01762107836622,
+        "extension_mm": 28.870689248734223
+      },
+      {
+        "angle_deg": 39.75,
+        "length_mm": 114.26454200211114,
+        "extension_mm": 29.117610172479147
+      },
+      {
+        "angle_deg": 40.0,
+        "length_mm": 114.51181844716419,
+        "extension_mm": 29.364886617532193
+      }
+    ],
+    "minimum_noninterface_gaps_mm": {
+      "bucket__chassis": 80.58305270996094,
+      "bucket__camera": 32.0,
+      "bucket__lidar": 19.0,
+      "chute__chassis": 91.37792486201037,
+      "chute__camera": 188.0,
+      "chute__lidar": 179.0,
+      "轨道前挡__chassis": 56.52224472284907,
+      "轨道前挡__camera": 63.286627010910465,
+      "轨道前挡__lidar": 54.286627010910465,
+      "独立止推座__chassis": 56.92155447211907,
+      "独立止推座__camera": 122.1886691537072,
+      "独立止推座__lidar": 113.1886691537072,
+      "后桥左__chassis": 56.9509154830948,
+      "后桥左__camera": 112.367989431255,
+      "后桥左__lidar": 103.367989431255,
+      "后桥右__chassis": 57.9491898562698,
+      "后桥右__camera": 89.23929820656426,
+      "后桥右__lidar": 80.23929820656426,
+      "电机夹持及电极预算__chassis": 58.91223101627391,
+      "电机夹持及电极预算__camera": 89.27174517409378,
+      "电机夹持及电极预算__lidar": 80.27174517409378,
+      "延长输入轴承__chassis": 60.2099877014014,
+      "延长输入轴承__camera": 128.29175617391547,
+      "延长输入轴承__lidar": 119.29175617391547,
+      "M3夹轴全圈预算__chassis": 54.173363844790245,
+      "M3夹轴全圈预算__camera": 119.47299319125489,
+      "M3夹轴全圈预算__lidar": 110.47299319125489,
+      "滑块螺母__chassis": 58.94746422944479,
+      "滑块螺母__camera": 93.18078652382127,
+      "滑块螺母__lidar": 84.17655340322762,
+      "空心推杆__chassis": 59.76957253676538,
+      "空心推杆__camera": 50.72914275961074,
+      "空心推杆__lidar": 41.72914275961074,
+      "上铰耳__chassis": 61.59858335138597,
+      "上铰耳__camera": 42.46975853526159,
+      "上铰耳__lidar": 33.44427620858944,
+      "螺杆齿轮__chassis": 55.42414291235657,
+      "螺杆齿轮__camera": 116.90501654419734,
+      "螺杆齿轮__lidar": 107.90501654419734,
+      "输入齿轮__chassis": 55.42414291235657,
+      "输入齿轮__camera": 116.90501654419734,
+      "输入齿轮__lidar": 107.90501654419734,
+      "检修螺栓耳__chassis": 75.33678055610017,
+      "检修螺栓耳__camera": 78.22667343230074,
+      "检修螺栓耳__lidar": 69.22667343230074,
+      "限位预留耳__chassis": 62.76439565629036,
+      "限位预留耳__camera": 65.88935704359442,
+      "限位预留耳__lidar": 56.889357043594416,
+      "M3壳紧固耳__chassis": 55.38890969918569,
+      "M3壳紧固耳__camera": 61.48994132470078,
+      "M3壳紧固耳__lidar": 52.48994132470078,
+      "下铰接口__chassis": 53.56225339297535,
+      "下铰接口__camera": 125.97920068301441,
+      "下铰接口__lidar": 116.97920068301441
+    },
+    "board_service_budget_count": 22,
+    "chute_lip_world_40_mm": [
+      -142.0987153838425,
+      0.0,
+      113.60461040495058
+    ],
+    "finite_50_block_vertical_drop_x_margin_mm": 1.0987153838424888,
+    "flow_boundary": "geometric vertical clearance only; friction/bag snag/sliding trajectory unknown"
+  },
+  "driver": {
+    "stroke_mm": 29.364886617532,
+    "minimum_thread_engagement_mm": 13.999999999999993,
+    "minimum_guide_overlap_mm": 13.999999999999993,
+    "thread_phase_samples": 41,
+    "gear_phase_samples": 41,
+    "gear_ratio": 1.0,
+    "gear_center_distance_mm": 20.0,
+    "forward_thread_reserve_mm": 7.635113382467999,
+    "screw_to_output_cavity_reserve_mm": 1.6469318296319955,
+    "eye_lower_ligament_nominal_mm": 6.3,
+    "theoretical_unloaded_seconds": 14.682443308766,
+    "conditional_motor_torque_50N_Nm": [
+      0.1061032953945969,
+      0.045472840883398674
+    ],
+    "efficiency_assumption": [
+      0.15,
+      0.35
+    ],
+    "cargo_only_push_force_N": {
+      "center": 23.283825588254576,
+      "front_edge": 44.694239922281774
+    },
+    "cargo_only_motor_torque_Nm": {
+      "center": [
+        0.021175633922630135,
+        0.049409812486136975
+      ],
+      "front_edge": [
+        0.04064748120780727,
+        0.09484412281821697
+      ]
+    },
+    "gear_loss_assumption": "未计外齿轮损失，所列扭矩为此模型下限",
+    "actual_motor_working_torque": "unknown",
+    "load_status": "not_certified"
+  },
+  "reused_math": {
+    "baseline_source_sha256": "0b64546ed550fd42714e5025d9ea5406e15081641118cc4fb61318a8ca614aff",
+    "current_source_sha256": "a136554397ec2a1404b829014f197065912e9e4b365c4927fcc307aec1377d8b",
+    "identical_modules": {
+      "gear": "a085644775b9c0eef9da27065a7ae362fec977e3a78ce80177ae7e118dba2190",
+      "helical_thread": "7fea339a10c21f20473ab0e5fbeea735970fb82d4f15eead005f680b558e4153",
+      "screw": "fa8e4c27908618e20847bc59a9ef3b7d9d511ada9c115fbf57df9cfb5df65629",
+      "input_gear": "7881a08426c43208ffd1b3bc2393f829f2197530269b91cfd60574012b0123f8",
+      "shaft_cap": "3ea649a334f5d6cfee14bfc328abb699b01c5a3008603c2dd28aece36e19afcf",
+      "washer": "e9c1c80714298c4a429841d1ff9a1c7a1e4fa0f02ccbe9da54c5609a20d080ee",
+      "thread_coupon": "9be76d8853046736343aa336b49d06c95916cd003353b188317e37d084795b5f",
+      "shaft_coupon": "80dd4cf61c06c5b958834cceab463acec9892c5f56df8e55afefcfde8645dd63"
+    }
+  },
+  "assembly_only_revision": {
+    "proof_sha256": "3f22076622b84ebe5b4cc202b6fa740141b9098ed5ba3feeec38f2126c8a95d7",
+    "manufacturing_closures": {
+      "main": [
+        "bar",
+        "base_body",
+        "board_clip",
+        "board_tray",
+        "board_tray_raw",
+        "bucket_body",
+        "camera_bracket",
+        "carrier_side",
+        "carrier_side_raw",
+        "clamp_cap",
+        "clamp_hole",
+        "clamp_outer",
+        "clevis_mount",
+        "hinge_sleeve",
+        "lidar_bracket",
+        "mount_coupon",
+        "nut_collar_cut",
+        "nut_collar_solid",
+        "print_part",
+        "rear_barrel",
+        "rear_nut_cap",
+        "side_frame",
+        "slot",
+        "v_liner",
+        "yc"
+      ],
+      "drive": [
+        "clamp_bore",
+        "clamp_fastener_hole",
+        "clamp_profile",
+        "clevis_mount",
+        "d_bore",
+        "gear",
+        "helical_thread",
+        "housing",
+        "housing_solid",
+        "input_gear",
+        "moving_drive_eye",
+        "nut_collar_cut",
+        "nut_collar_solid",
+        "print_part",
+        "screw",
+        "shaft_cap",
+        "shaft_coupon",
+        "shell",
+        "slider",
+        "thread_coupon",
+        "washer",
+        "yc"
+      ]
+    },
+    "unchanged_STL_byte_count": 32,
+    "raw_source_sha256": "63115118c92649ee1b44012c0d74fc3602ec36fff3f2f1d9788771219d46b541",
+    "before_source_sha256": "8d051d7cb287242327cff721d8082bf8a998ace2d86741f8a598f1dceddb4903"
+  },
+  "rejected_invalid": [
+    "短牙",
+    "叠旧板",
+    "薄台加厚",
+    "工具井太小",
+    "工具井跨度退化",
+    "YZ根只搭一点",
+    "肋过薄",
+    "动眼无径向隙",
+    "衬片超范围",
+    "夹口关死",
+    "柱夹碰相机",
+    "散热无余",
+    "前插头碰框",
+    "托未锁",
+    "无承轨",
+    "轨无间隙",
+    "板底不足",
+    "行程不足",
+    "后坡不能下滑",
+    "导流过短"
+  ],
+  "dependencies_sha256": {
+    "docs\\hardware\\cad\\x2d_structural_v5\\drive_verify.py": "fa4a2a67c8327c8c9066d85eebc15ec2166632391f1432a17cad96fd87208aa4",
+    "docs\\hardware\\cad\\x2d_structural_v5\\bom_tools.py": "32dba808802d3e1a52142ed22d108e430e7927c0b342ccf8009caa851dbbed6c",
+    "docs\\hardware\\cad\\x2d_simple_fasteners_v4\\verify.py": "2f810ed69abd7a73a24f979654f13d5b70c944df2ff9cbd15439663a944cb50c",
+    "docs\\hardware\\cad\\compact_dump_v2\\verify.py": "71fda06fbe2afee2629659e94e59be53bc9b1d5d29875d6529d6065dbdcc8c08",
+    "docs\\hardware\\cad\\dump_kinematics_v1\\verify.py": "129ecac27d54da754758a7e62026d57ec6512fdbb4c6ceeb8045e6a80f6ab05a"
+  },
+  "geometry_scope": "322 poses of noninterface bucket/chute/driver vs chassis/camera/lidar/board; real joints and frame via CGAL export",
+  "not_proven": [
+    "PETG physical strength/preload/wear",
+    "actual material mass and CG/contact patch",
+    "N20 working torque/500g",
+    "sliding friction/snags",
+    "actual slicing/printing"
+  ]
+}

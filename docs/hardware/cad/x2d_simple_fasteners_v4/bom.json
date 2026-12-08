@@ -1,0 +1,119 @@
+{
+  "material": "PETG",
+  "sku": {
+    "M3x16": {
+      "standard": "DIN912 / ISO4762",
+      "diameter": 3,
+      "length": 16,
+      "length_min": 15.65,
+      "length_max": 16.35,
+      "head_d_max": 5.68,
+      "head_h_max": 3,
+      "socket": 2.5
+    },
+    "M3x30": {
+      "standard": "DIN912 / ISO4762",
+      "diameter": 3,
+      "length": 30,
+      "length_min": 29.58,
+      "length_max": 30.42,
+      "head_d_max": 5.68,
+      "head_h_max": 3,
+      "socket": 2.5
+    },
+    "M3_nut": {
+      "af_max": 5.5,
+      "height_max": 2.4
+    },
+    "M3_washer": {
+      "nominal": 0.5,
+      "height_min": 0.45,
+      "height_max": 0.55,
+      "id_min": 3.2,
+      "od_max": 7
+    }
+  },
+  "groups": [
+    {
+      "id": "board_clips",
+      "bolt_sku": "M3x16",
+      "bolts": 4,
+      "nuts": 4,
+      "washers": 4
+    },
+    {
+      "id": "tray_locks",
+      "bolt_sku": "M3x16",
+      "bolts": 2,
+      "nuts": 2,
+      "washers": 2
+    },
+    {
+      "id": "post_clamps",
+      "bolt_sku": "M3x16",
+      "bolts": 8,
+      "nuts": 8,
+      "washers": 8
+    },
+    {
+      "id": "brace_top",
+      "bolt_sku": "M3x16",
+      "bolts": 4,
+      "nuts": 4,
+      "washers": 4
+    },
+    {
+      "id": "lidar_feet",
+      "bolt_sku": "M3x16",
+      "bolts": 2,
+      "nuts": 2,
+      "washers": 2
+    },
+    {
+      "id": "rear_axles",
+      "bolt_sku": "M3x16",
+      "bolts": 2,
+      "nuts": 2,
+      "washers": 2
+    },
+    {
+      "id": "drive_shell",
+      "bolt_sku": "M3x16",
+      "bolts": 4,
+      "nuts": 4,
+      "washers": 4
+    },
+    {
+      "id": "drive_clamp",
+      "bolt_sku": "M3x16",
+      "bolts": 1,
+      "nuts": 1,
+      "washers": 0
+    },
+    {
+      "id": "lower_hinge",
+      "bolt_sku": "M3x30",
+      "bolts": 1,
+      "nuts": 1,
+      "washers": 2
+    },
+    {
+      "id": "upper_hinge",
+      "bolt_sku": "M3x30",
+      "bolts": 1,
+      "nuts": 1,
+      "washers": 2
+    }
+  ],
+  "retained_M2_5": {
+    "nuts": 4,
+    "washers": 4,
+    "new_purchase": false
+  },
+  "spares": {
+    "M3x16": 3,
+    "M3x30": 3,
+    "M3_nut": 6,
+    "M3_washer": 10
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "source_sha256": "97991094019b4482b5331ea3589f16482169170ab89804ccc839432c43c2f64c",
+  "drive_source_sha256": "c3f1515925d173ae8c4e5c7d58f357633630ce44d4c96b70e0a2d10b01e9e07f",
+  "validation_scripts_sha256": {
+    "verify.py": "39717ca829c029748d2dd9920a7af056399bd6c7c2022871a59576691c3073c0",
+    "export.py": "e8587fbf9c59517bd35779d46e31d806b95d53952a4ab571ee1c7affac8cc54a"
+  },
+  "stl_files": 15,
+  "zip_entries": 15,
+  "zip_crc_pass": true,
+  "comments_physical_line_ratio": {
+    "x2d_dump.scad": 0.20680628272251309,
+    "verify.py": 0.208,
+    "export.py": 0.20855614973262032
+  },
+  "local_links_checked": 29,
+  "images_checked": 5,
+  "gif_frames": 8,
+  "source_and_dependency_hashes_match": true,
+  "scope": "CAD/PETG试装文件与静态交付校验；未实际切片/打印/带载"
+}

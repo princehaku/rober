@@ -1,0 +1,89 @@
+{
+  "individual_main_parts": {
+    "base": {
+      "before_volume_mm3": 215719.6375460591,
+      "after_volume_mm3": 206675.91572233677,
+      "volume_change_pct": -4.19234981413844,
+      "before_world_cg_mm": [
+        -26.296100719765477,
+        -1.1584566465216994e-05,
+        66.35369721837695
+      ],
+      "after_world_cg_mm": [
+        -23.424648832337823,
+        -9.32930684882649e-06,
+        66.40828150527145
+      ]
+    },
+    "bucket": {
+      "before_volume_mm3": 253925.1188534392,
+      "after_volume_mm3": 204488.12327784413,
+      "volume_change_pct": -19.469123731760142,
+      "before_world_cg_mm": [
+        -9.360699544502907,
+        0.0008792588079558072,
+        115.7538166303968
+      ],
+      "after_world_cg_mm": [
+        -12.42338402816101,
+        0.0009272346867419401,
+        111.48984503470085
+      ]
+    },
+    "lidar_bracket": {
+      "before_volume_mm3": 31523.500365556552,
+      "after_volume_mm3": 43320.50680408617,
+      "volume_change_pct": 37.42289498858875,
+      "before_world_cg_mm": [
+        106.16257671911856,
+        -4.728744613657909e-07,
+        150.54221498641385
+      ],
+      "after_world_cg_mm": [
+        103.70861824201876,
+        -2.975152995077224e-07,
+        134.7742824454972
+      ]
+    },
+    "camera_bracket": {
+      "before_volume_mm3": 10888.53236871617,
+      "after_volume_mm3": 10888.53236871617,
+      "volume_change_pct": 0.0,
+      "before_world_cg_mm": [
+        77.48309247641441,
+        4.0267307213071035e-05,
+        16.242697508852896
+      ],
+      "after_world_cg_mm": [
+        77.48309247641438,
+        4.0267307241492745e-05,
+        16.242697508852896
+      ]
+    }
+  },
+  "all_installed_printed_parts_before": {
+    "volume_mm3": 551550.7252777765,
+    "world_cg_mm": [
+      -7.1539097760427355,
+      0.43199343155066405,
+      94.1826571500611
+    ],
+    "solid_equivalent_g_at_reference_density_1_28": 705.984928355554
+  },
+  "all_installed_printed_parts_after": {
+    "volume_mm3": 528735.7105748337,
+    "world_cg_mm": [
+      -4.029891375102863,
+      0.4505710628177708,
+      88.6640055338485
+    ],
+    "solid_equivalent_g_at_reference_density_1_28": 676.7817095357872
+  },
+  "all_printed_volume_change_pct": -4.136521566797413,
+  "all_printed_world_cg_z_change_mm": -5.518651616212608,
+  "common_driver_volume_mm3": 39493.93614400547,
+  "selected_liner_nominal_envelope_d_mm": 7.0,
+  "new_counts": "2侧框+4夹盖+8选定档位衬片；不计备选档/试片/标准件/电子/原车",
+  "density_scope": "1.28仅Bambu PETG HF官方参考密度；并非用户未知PETG或实际切片重量",
+  "boundary": "仅打印实体几何质心，未包含真实整车，不能计算已认证的整车防翻阈值"
+}

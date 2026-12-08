@@ -223,3 +223,14 @@ The local vendor tree currently covers:
 For generated UI assets, placeholder media, fonts, audio clips, and duplicated
 build artifacts, use them only as vendor app reference. They are not project
 architecture sources.
+
+
+## 翻斗机械与打印来源
+
+当前结构重设计入口：`docs/hardware/cad/x2d_structural_v5/README.md`。以下机械来源随本次发布补齐，既有底盘、固件、软件及HIL资料保持。
+
+- `docs/vendor/bambu_x2d/PRINT_REFERENCE.md`：X2D范围与PETG打印资料；实际切片/打印仍待验证。
+- `docs/vendor/bambu_x2d/FASTENER_REFERENCE.md`：M3圆柱头、普通螺母、平垫与长度公差来源。
+- `docs/vendor/orangepizero3/MECHANICAL_REFERENCE.md`：50×55 PCB、Ø3孔与未给孔距的证据边界。
+- `docs/vendor/n20_reference/REFERENCE.md`：用户N20尺寸图与3V60RPM版本；持续扭矩未知。
+- `docs/vendor/entina_tina2c/PRINT_REFERENCE.md`：历史Tina2C打印范围，仅供旧模型参考。

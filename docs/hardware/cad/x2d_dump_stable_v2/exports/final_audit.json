@@ -1,0 +1,27 @@
+{
+  "source_sha256": "2b0a1c283accce117cebe519a58b2efa2306bab9a7e8479c473a4a938a5662b5",
+  "drive_source_sha256": "c3f1515925d173ae8c4e5c7d58f357633630ce44d4c96b70e0a2d10b01e9e07f",
+  "baseline_source_sha256": "97991094019b4482b5331ea3589f16482169170ab89804ccc839432c43c2f64c",
+  "scripts_sha256": {
+    "stable_dump.scad": "2b0a1c283accce117cebe519a58b2efa2306bab9a7e8479c473a4a938a5662b5",
+    "verify.py": "9cc5d49e3aa45af46fb5c679e52d58c0eec79ea01cdddf2a5a642de52a223c3d",
+    "export.py": "2c7277948d666cbde8c939539925c3e1ae67461f7bdd48141bf473fab9ee8433"
+  },
+  "comments_physical_line_ratio": {
+    "stable_dump.scad": 0.20488721804511278,
+    "verify.py": 0.21052631578947367,
+    "export.py": 0.2080536912751678
+  },
+  "stl_files": 24,
+  "zip_entries": 24,
+  "zip_crc_pass": true,
+  "local_links_checked": 28,
+  "png_checked": 6,
+  "gif_frames": 8,
+  "new_meshes": 15,
+  "reused_meshes": 9,
+  "printed_comparison_independent_crosscheck_match": true,
+  "comparison_scope": "25装车打印实体，含2侧框/4盖/8选定d7衬片；不含试片/备选档/金属硬件/电子/原车",
+  "geometry_scope": "82公共包络及新增侧撑/驱动预算；0/20/40实际轴耳/雷达与固定侧撑灰盒相机CGAL",
+  "scope": "CAD/PETG试装文件与静态交付审计，未实际切片/打印/夹持/带载"
+}

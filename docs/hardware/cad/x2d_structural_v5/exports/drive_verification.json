@@ -1,0 +1,132 @@
+{
+  "source_sha256": "a136554397ec2a1404b829014f197065912e9e4b365c4927fcc307aec1377d8b",
+  "compact_source_sha256": "63115118c92649ee1b44012c0d74fc3602ec36fff3f2f1d9788771219d46b541",
+  "parameters": {
+    "phase_error": 0.0,
+    "motor_voltage": 3.0,
+    "motor_rpm": 60.0,
+    "extension": 0.0,
+    "thread_d": 10.0,
+    "lead": 2.0,
+    "thread_depth": 1.0,
+    "thread_clearance": 0.25,
+    "axial_clearance": 0.12,
+    "thread_start": 22.0,
+    "thread_end": 74.0,
+    "nut_start": 23.0,
+    "nut_length": 14.0,
+    "closed_length": 85.146931829632,
+    "void_end_margin": 9.5,
+    "working_stroke": 29.364886617532,
+    "guide_end": 71.0,
+    "gear_module": 1.0,
+    "screw_teeth": 20.0,
+    "motor_teeth": 20.0,
+    "backlash": 0.2,
+    "motor_width": 12.0,
+    "motor_height": 10.0,
+    "motor_length": 24.1,
+    "motor_shaft_d": 3.0,
+    "motor_shaft_flat": 1.0,
+    "motor_shaft_length": 10.0,
+    "fit": 0.3,
+    "pin_d": 3.3,
+    "housing_nut_af": 5.8,
+    "shell_boss_r": 5.8,
+    "housing_bolt_length": 16.0,
+    "motor_face": 19.0,
+    "clamp_axis_x": 4.5,
+    "clamp_axis_z": 10.9,
+    "clamp_gap": 0.6,
+    "clamp_radius_budget": 11.9,
+    "nut_af": 5.8
+  },
+  "geometry": {
+    "stroke_mm": 29.364886617532,
+    "minimum_thread_engagement_mm": 13.999999999999993,
+    "minimum_guide_overlap_mm": 13.999999999999993,
+    "thread_phase_samples": 41,
+    "gear_phase_samples": 41,
+    "gear_ratio": 1.0,
+    "gear_center_distance_mm": 20.0,
+    "forward_thread_reserve_mm": 7.635113382467999,
+    "screw_to_output_cavity_reserve_mm": 1.6469318296319955,
+    "eye_lower_ligament_nominal_mm": 6.3,
+    "theoretical_unloaded_seconds": 14.682443308766,
+    "conditional_motor_torque_50N_Nm": [
+      0.1061032953945969,
+      0.045472840883398674
+    ],
+    "efficiency_assumption": [
+      0.15,
+      0.35
+    ],
+    "cargo_only_push_force_N": {
+      "center": 23.283825588254576,
+      "front_edge": 44.694239922281774
+    },
+    "cargo_only_motor_torque_Nm": {
+      "center": [
+        0.021175633922630135,
+        0.049409812486136975
+      ],
+      "front_edge": [
+        0.04064748120780727,
+        0.09484412281821697
+      ]
+    },
+    "gear_loss_assumption": "未计外齿轮损失，所列扭矩为此模型下限",
+    "actual_motor_working_torque": "unknown",
+    "load_status": "not_certified"
+  },
+  "variation": {
+    "stroke_mm": 29.364886617532,
+    "minimum_thread_engagement_mm": 13.999999999999993,
+    "minimum_guide_overlap_mm": 13.999999999999993,
+    "thread_phase_samples": 41,
+    "gear_phase_samples": 41,
+    "gear_ratio": 1.0,
+    "gear_center_distance_mm": 20.0,
+    "forward_thread_reserve_mm": 7.635113382467999,
+    "screw_to_output_cavity_reserve_mm": 1.6469318296319955,
+    "eye_lower_ligament_nominal_mm": 6.3,
+    "theoretical_unloaded_seconds": 14.682443308766,
+    "conditional_motor_torque_50N_Nm": [
+      0.1061032953945969,
+      0.045472840883398674
+    ],
+    "efficiency_assumption": [
+      0.15,
+      0.35
+    ],
+    "cargo_only_push_force_N": {
+      "center": 23.283825588254576,
+      "front_edge": 44.694239922281774
+    },
+    "cargo_only_motor_torque_Nm": {
+      "center": [
+        0.021175633922630135,
+        0.049409812486136975
+      ],
+      "front_edge": [
+        0.04064748120780727,
+        0.09484412281821697
+      ]
+    },
+    "gear_loss_assumption": "未计外齿轮损失，所列扭矩为此模型下限",
+    "actual_motor_working_torque": "unknown",
+    "load_status": "not_certified"
+  },
+  "rejected_invalid": [
+    "牙长不足",
+    "母牙吃光",
+    "电机碰导轨",
+    "上销碰轴"
+  ],
+  "not_proven": [
+    "PETG强度/磨损/实际牙配合",
+    "电机持续扭矩和带载速度",
+    "断电保持和控制限位",
+    "新紧固件与原四柱叠层实配"
+  ]
+}

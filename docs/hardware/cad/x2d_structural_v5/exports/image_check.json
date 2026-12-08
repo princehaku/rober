@@ -1,0 +1,83 @@
+{
+  "transport": {
+    "model_bounds_px": [
+      298,
+      213,
+      956,
+      828
+    ],
+    "not_clipped_by_canvas": true
+  },
+  "mid": {
+    "model_bounds_px": [
+      294,
+      160,
+      956,
+      828
+    ],
+    "not_clipped_by_canvas": true
+  },
+  "dump": {
+    "model_bounds_px": [
+      277,
+      55,
+      956,
+      828
+    ],
+    "not_clipped_by_canvas": true
+  },
+  "structure_detail": {
+    "model_bounds_px": [
+      223,
+      228,
+      942,
+      661
+    ],
+    "not_clipped_by_canvas": true
+  },
+  "rear_detail": {
+    "model_bounds_px": [
+      432,
+      134,
+      862,
+      775
+    ],
+    "not_clipped_by_canvas": true
+  },
+  "hinge_exploded": {
+    "model_bounds_px": [
+      313,
+      326,
+      834,
+      609
+    ],
+    "not_clipped_by_canvas": true
+  },
+  "board_detail": {
+    "model_bounds_px": [
+      111,
+      52,
+      938,
+      784
+    ],
+    "not_clipped_by_canvas": true
+  },
+  "parts": {
+    "model_bounds_px": [
+      182,
+      273,
+      935,
+      728
+    ],
+    "not_clipped_by_canvas": true
+  },
+  "drive_exploded": {
+    "model_bounds_px": [
+      373,
+      134,
+      815,
+      766
+    ],
+    "not_clipped_by_canvas": true
+  }
+}

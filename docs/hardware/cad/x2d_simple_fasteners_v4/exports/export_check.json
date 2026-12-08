@@ -1,0 +1,1310 @@
+{
+  "source_sha256": "b01c2c6770417eccc33c2cbf62391e85ad8bd8a56290196e451221ccbe837276",
+  "drive_source_sha256": "0b64546ed550fd42714e5025d9ea5406e15081641118cc4fb61318a8ca614aff",
+  "fork_source_sha256": "0b64546ed550fd42714e5025d9ea5406e15081641118cc4fb61318a8ca614aff",
+  "bom_sha256": "50dfdeb527e87a3c30addaa9a3242d10ea84af128c7f154ca8572e7faaabb0c3",
+  "export_script_sha256": "047d3bdfedff0ba5dbcb744ffd5924954ab0bef19422fb77512fdc83db23cc15",
+  "verification_script_sha256": "2f810ed69abd7a73a24f979654f13d5b70c944df2ff9cbd15439663a944cb50c",
+  "material": "PETG",
+  "parts": {
+    "new_parts/base.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        91.60326984227534,
+        101.97590218978335,
+        6.393832906980818
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "8fa1e4c1ec6715fd0e453cc3aa954ddf032164e9e1366168a2c16ac948c31986",
+      "extents_mm": [
+        202.0,
+        204.0,
+        43.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          202.0,
+          204.0,
+          43.0
+        ]
+      ],
+      "volume_mm3": 206288.91061809484,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/bucket.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        31.490989890937872,
+        95.00092727430452,
+        87.41606946293876
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "4e04691e9f845ece41be9e7b4afa51c97191f8f12c730dbfbe7de23a6002fa72",
+      "extents_mm": [
+        72.0,
+        190.0,
+        186.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          72.0,
+          190.0,
+          186.0
+        ]
+      ],
+      "volume_mm3": 204471.96775597116,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/lidar_bracket.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        29.708618242018765,
+        34.9999997024847,
+        64.7742824454972
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "f2c37c2931a786dc95baa7c3b7bfe12e132ad37d73fccfb4920b2778f5fe6fe1",
+      "extents_mm": [
+        76.0,
+        70.0,
+        85.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          76.0,
+          70.0,
+          85.0
+        ]
+      ],
+      "volume_mm3": 43320.50680408617,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/camera_bracket.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        53.766962476414406,
+        49.50004026730724,
+        16.242697508852896
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "aa5007e0677eb3f4156c62e11fbac9498a7bd1ef2c944d433ae75248c66bb5c0",
+      "extents_mm": [
+        94.28386688232422,
+        99.0,
+        20.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          94.28386688232422,
+          99.0,
+          20.0
+        ]
+      ],
+      "volume_mm3": 10888.53236871617,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/mount_coupon.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        38.99999678641172,
+        52.999959392727355,
+        4.916769309948853
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "e1d23d4fdda33c20c0385e2478d1325f91020ad8d6215c92495e6c1597f7899e",
+      "extents_mm": [
+        78.0,
+        106.0,
+        10.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          78.0,
+          106.0,
+          10.0
+        ]
+      ],
+      "volume_mm3": 34001.357091129954,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/hinge_coupon.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        8.99999995855308,
+        8.999999958553081,
+        2.9999999999999996
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "ff7b9e428ae6f21b4e79619cad5eb1829bf7194d4c25b91bd0a0252c8c4d8517",
+      "extents_mm": [
+        18.0,
+        18.0,
+        6.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          18.0,
+          18.0,
+          6.0
+        ]
+      ],
+      "volume_mm3": 1890.1450133728515,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/side_frame_right.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        42.261401616493444,
+        12.109730002745767,
+        17.00497692602016
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "0c4d8e8e6797e779c97ea3ffde566f2b54f17584f3643298516bfe5306c82498",
+      "extents_mm": [
+        84.4000015258789,
+        32.70000076293945,
+        28.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          84.4000015258789,
+          32.70000076293945,
+          28.0
+        ]
+      ],
+      "volume_mm3": 10209.655522016797,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/side_frame_left.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        42.26140159264506,
+        20.590273445167938,
+        17.004972667015636
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "05eb37813a03aa26fd4a537db96bf2f9efc083960d29254b9568e0cd36eee13b",
+      "extents_mm": [
+        84.4000015258789,
+        32.70000076293945,
+        28.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          84.4000015258789,
+          32.70000076293945,
+          28.0
+        ]
+      ],
+      "volume_mm3": 10209.659490065975,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/carrier_right.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        44.01964511118407,
+        3.7203012246011733,
+        5.657168244870818
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "87427abe711c8c83bea5c1bf36649c882e03b9c5f419fb858c6fc0ee9c16da06",
+      "extents_mm": [
+        101.19999694824219,
+        9.5,
+        14.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          101.19999694824219,
+          9.5,
+          14.0
+        ]
+      ],
+      "volume_mm3": 3149.3307406754143,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/carrier_left.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        44.01964511614555,
+        5.779698763819691,
+        5.657168237796785
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "155caf1e7d482f2f0646aee8ff56a0d5a4541fcd6d2bd1ca10c3fa91a95ef222",
+      "extents_mm": [
+        101.19999694824219,
+        9.5,
+        14.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          101.19999694824219,
+          9.5,
+          14.0
+        ]
+      ],
+      "volume_mm3": 3149.330623016,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/board_tray.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        35.242203376412405,
+        37.500005311648614,
+        3.4138100305040235
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "6949703f9e609cfddb392a6bf49a6e3dadadbe21a009ee1f71b37a56717d58e9",
+      "extents_mm": [
+        64.0,
+        75.0,
+        9.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          64.0,
+          75.0,
+          9.0
+        ]
+      ],
+      "volume_mm3": 4432.67214506251,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/board_clip.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        4.000000016344647,
+        5.4487473930850685,
+        5.383771119660769
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "21f832d974e75b2bc4e6893131b9ca8b3a0386bf2201fdbd0d2830d3d063d705",
+      "extents_mm": [
+        8.0,
+        8.5,
+        10.699999809265137
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          8.0,
+          8.5,
+          10.699999809265137
+        ]
+      ],
+      "volume_mm3": 447.71876783228686,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/brace_coupon.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        13.199988621165716,
+        4.643851277365215,
+        4.999999996758961
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "5e4e9c2594fbed25f83789bcd81ae19fc9a3c06f0593c14d32c8e510f45b83f2",
+      "extents_mm": [
+        26.399999618530273,
+        9.700000762939453,
+        10.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          26.399999618530273,
+          9.700000762939453,
+          10.0
+        ]
+      ],
+      "volume_mm3": 1095.8849328115093,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/liner_d4.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        5.243983414328626,
+        2.1952330959623114,
+        5.5
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "36626f88a10b33f4af9dae8fc7deb30373640e3a855eb16e5f965ce66819f342",
+      "extents_mm": [
+        10.48798942565918,
+        4.65457010269165,
+        11.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          10.48798942565918,
+          4.65457010269165,
+          11.0
+        ]
+      ],
+      "volume_mm3": 263.34358874459826,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/liner_d5.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        5.135225721130813,
+        1.9560543342915029,
+        5.499999999999998
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "58e450c188efbe68fcd72eec4414bbbbf3f6a78bb810aecc843b96b892e4985d",
+      "extents_mm": [
+        10.270426750183105,
+        4.107789993286133,
+        11.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          10.270426750183105,
+          4.107789993286133,
+          11.0
+        ]
+      ],
+      "volume_mm3": 208.72287224501486,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/liner_d6.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        4.954228430839944,
+        1.7086795435097288,
+        5.499999999999999
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "21bf5decb64450846793d1e74bbdf1c423b6ab7b3b9fe53c6cfefd56fbd60b76",
+      "extents_mm": [
+        9.908430099487305,
+        3.5416500568389893,
+        11.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          9.908430099487305,
+          3.5416500568389893,
+          11.0
+        ]
+      ],
+      "volume_mm3": 156.0230952785847,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/liner_d7.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        4.690167598445673,
+        1.4532604158998792,
+        5.5
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "866c3a03ea56c9ce53ea275f04a973d0f71bf447ce2eb80c2d3c4f04a08b6b71",
+      "extents_mm": [
+        9.380370140075684,
+        2.9532599449157715,
+        11.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          9.380370140075684,
+          2.9532599449157715,
+          11.0
+        ]
+      ],
+      "volume_mm3": 106.28334180490383,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "new_parts/liner_d8.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        4.312200596743892,
+        1.18929573979231,
+        5.499999999999999
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "3b91eb270003501d0d7acd103ccb578f973dc118d8e1f34b86635c4aee4c8f89",
+      "extents_mm": [
+        8.62440013885498,
+        2.334350109100342,
+        11.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          8.62440013885498,
+          2.334350109100342,
+          11.0
+        ]
+      ],
+      "volume_mm3": 60.96635873780914,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "9109f89eb4b90c7a3754bcb697c8cc83096ac14635d379e6f78df14a54e2db7f",
+      "reused_identical_validated_bytes": true
+    },
+    "drive_new/lower_shell.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        30.290990701323665,
+        38.397164888957036,
+        4.971908907233716
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "772033123910d41ff22c8f094ff0580c092a2e136cd4afdf7d8e853993ee8956",
+      "extents_mm": [
+        60.900001525878906,
+        79.80000305175781,
+        10.300000190734863
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          60.900001525878906,
+          79.80000305175781,
+          10.300000190734863
+        ]
+      ],
+      "volume_mm3": 10789.092095443379,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "c81ddf57794c83e339f8744adb9ed9f34a15cdc14cb342c901f50abfd75d72db",
+      "reused_identical_validated_bytes": true
+    },
+    "drive_new/upper_shell.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        30.26276930395168,
+        41.366618197992224,
+        4.968941987187156
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "7e14eb2bb2f8c35c35db88e833b5ab25bde9ee0863019f97956895010bba7a36",
+      "extents_mm": [
+        60.900001525878906,
+        79.80000305175781,
+        11.300000190734863
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          60.900001525878906,
+          79.80000305175781,
+          11.300000190734863
+        ]
+      ],
+      "volume_mm3": 10673.672358269598,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "c81ddf57794c83e339f8744adb9ed9f34a15cdc14cb342c901f50abfd75d72db",
+      "reused_identical_validated_bytes": true
+    },
+    "drive_new/slider.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        9.906866579407986,
+        8.000000507516612,
+        29.73287972097761
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "7a89c4ffc9e8e7d876af902b6e714e22ca5d032861a07195dee4b9a344dfaa8d",
+      "extents_mm": [
+        20.0,
+        16.0,
+        63.025001525878906
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          20.0,
+          16.0,
+          63.025001525878906
+        ]
+      ],
+      "volume_mm3": 11188.08397230343,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "c81ddf57794c83e339f8744adb9ed9f34a15cdc14cb342c901f50abfd75d72db",
+      "reused_identical_validated_bytes": true
+    },
+    "drive_new/input_gear.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        11.442153476381167,
+        10.539589071020634,
+        11.803230814547065
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "aa0e647c66911448f0f369d5e6501917956dab1fac020f1ee079f7940806946c",
+      "extents_mm": [
+        21.994800567626953,
+        21.994800567626953,
+        15.800000190734863
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          21.994800567626953,
+          21.994800567626953,
+          15.800000190734863
+        ]
+      ],
+      "volume_mm3": 1597.7672336575285,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "c45458f6a9b2d37313b093a3ece73ef5c041180382cb03500ea52d9239c288b3",
+      "reused_identical_validated_bytes": false
+    },
+    "drive_new/shaft_cap.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        7.9632748707903795,
+        2.832340811189132,
+        2.7899524858248386
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "c8d37cb95d3163b92cf9f8709381fcc44bcc98721e88d775cbc408caa904de50",
+      "extents_mm": [
+        14.47638988494873,
+        5.999990940093994,
+        5.600000381469727
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          14.47638988494873,
+          5.999990940093994,
+          5.600000381469727
+        ]
+      ],
+      "volume_mm3": 355.4798167063363,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "c81ddf57794c83e339f8744adb9ed9f34a15cdc14cb342c901f50abfd75d72db",
+      "reused_identical_validated_bytes": true
+    },
+    "drive_new/shaft_coupon.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        5.0145585255347696,
+        5.000000051224132,
+        3.000000000000001
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "20bf9e08f255aec73642ba08125480b6859b6f0246f6ec1289c408eb59b4e0c1",
+      "extents_mm": [
+        10.0,
+        10.0,
+        6.0
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          10.0,
+          10.0,
+          6.0
+        ]
+      ],
+      "volume_mm3": 426.0113494371231,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true,
+      "geometry_dependency_fingerprint": "c81ddf57794c83e339f8744adb9ed9f34a15cdc14cb342c901f50abfd75d72db",
+      "reused_identical_validated_bytes": true
+    },
+    "drive_reused/screw.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        6.061201924786042e-09,
+        9.126063983133843e-10,
+        30.448171195234835
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "c0ef68ceb8ec049d85d2da700d88b4c970285a1d35d398db33e00e9f76f3cbc1",
+      "extents_mm": [
+        21.9948,
+        21.9948,
+        68.0
+      ],
+      "bounds_mm": [
+        [
+          -10.9974,
+          -10.9974,
+          0.0
+        ],
+        [
+          10.9974,
+          10.9974,
+          68.0
+        ]
+      ],
+      "volume_mm3": 5148.817309689096,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true
+    },
+    "drive_reused/washer.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        -2.938735876166579e-17,
+        0.0,
+        0.25
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "0f7fe3f669ee2ed058bc6f26b23a206422ce7732c0d9dfa86c7e008e381439af",
+      "extents_mm": [
+        12.0,
+        12.0,
+        0.5
+      ],
+      "bounds_mm": [
+        [
+          -6.0,
+          -6.0,
+          0.0
+        ],
+        [
+          6.0,
+          6.0,
+          0.5
+        ]
+      ],
+      "volume_mm3": 40.29752733268,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true
+    },
+    "drive_reused/thread_coupon.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        1.3117840892183867e-09,
+        -4.5812063136129645e-09,
+        4.999999985653452
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "fdf09cfcaee77ecf3458839d048e6f06786261136613a67cca62987e2d7e10f0",
+      "extents_mm": [
+        16.0,
+        16.0,
+        10.0
+      ],
+      "bounds_mm": [
+        [
+          -8.0,
+          -8.0,
+          0.0
+        ],
+        [
+          8.0,
+          8.0,
+          10.0
+        ]
+      ],
+      "volume_mm3": 1802.2338238541022,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true
+    },
+    "drive_reused/male_coupon.stl": {
+      "print_to_assembly_matrix": null,
+      "center_mass_print_mm": [
+        -5.606184598670175e-09,
+        1.5902383091955427e-08,
+        6.0000002890317194
+      ],
+      "center_mass_world_mm": null,
+      "sha256": "015b43bc47bb19f6fd15e8b868f27946d28585e8fc26a0a0a97b590193cb75b8",
+      "extents_mm": [
+        10.0,
+        10.0,
+        12.0
+      ],
+      "bounds_mm": [
+        [
+          -5.0,
+          -5.0,
+          0.0
+        ],
+        [
+          5.0,
+          5.0,
+          12.0
+        ]
+      ],
+      "volume_mm3": 777.6359330687914,
+      "watertight": true,
+      "connected_components": 1,
+      "main_nozzle_brim5_fits": true,
+      "dual_intersection_brim5_fits_rotatable": true
+    }
+  },
+  "new_part_files": 24,
+  "reused_drive_files": 4,
+  "actual_mesh_contacts": [
+    {
+      "angle": 0,
+      "kind": "motion_intersection",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "front_rest_contact_z_mm": 87.0
+    },
+    {
+      "angle": 0,
+      "kind": "rear_hardware_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "angle": 0,
+      "kind": "lidar_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "angle": 20,
+      "kind": "motion_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "angle": 20,
+      "kind": "rear_hardware_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "angle": 20,
+      "kind": "lidar_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "angle": 40,
+      "kind": "motion_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "angle": 40,
+      "kind": "rear_hardware_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "angle": 40,
+      "kind": "lidar_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "board_fixed_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "board_bottom_intersection",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "TF_window_support_edge_abs_y_mm": 23.5
+    },
+    {
+      "kind": "clip_pcb_intersection",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "PCB_clip_contact_z_mm": 27.6
+    },
+    {
+      "kind": "board_support_intersection",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "PCB_support_contact_z_mm": 26.0
+    },
+    {
+      "kind": "lock_interface_intersection",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "lock_contact_abs_y_mm": [
+        33.9,
+        44.5
+      ]
+    },
+    {
+      "kind": "carrier_liner_intersection",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "liner_shoulders_z_mm": [
+        22,
+        32
+      ]
+    },
+    {
+      "kind": "board_fastener_intersection",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "clip_fastener_contact_z_mm": [
+        21.1,
+        33
+      ]
+    },
+    {
+      "kind": "drawer_rail",
+      "slide_x_mm": -20,
+      "empty": true
+    },
+    {
+      "kind": "drawer_rail",
+      "slide_x_mm": -80,
+      "empty": true
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 0,
+      "bolt_error": -1,
+      "washer_error": 1,
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 0,
+      "bolt_error": 1,
+      "washer_error": -1,
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "new_drive_external",
+      "angle": 0,
+      "empty": true
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 20,
+      "bolt_error": -1,
+      "washer_error": 1,
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 20,
+      "bolt_error": 1,
+      "washer_error": -1,
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "new_drive_external",
+      "angle": 20,
+      "empty": true
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 40,
+      "bolt_error": -1,
+      "washer_error": 1,
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 40,
+      "bolt_error": 1,
+      "washer_error": -1,
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "new_drive_external",
+      "angle": 40,
+      "empty": true
+    },
+    {
+      "kind": "clamp_swept_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "clamp_pair_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "shell_fastener_intersection",
+      "empty": true,
+      "volume_mm3": 0,
+      "empty_mesh_vertices": 0
+    },
+    {
+      "kind": "clamp_fastener_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "motor_clamp_intersection",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "unchanged_actual_tooth_envelope",
+      "empty": true
+    },
+    {
+      "kind": "filled_tooth_gap_negative_control",
+      "positive_volume_mm3": 7.168084771151977
+    },
+    {
+      "kind": "actual_two_gears",
+      "phase_deg": 0,
+      "empty": true
+    },
+    {
+      "kind": "actual_two_gears",
+      "phase_deg": 4.5,
+      "empty": true
+    },
+    {
+      "kind": "actual_two_gears",
+      "phase_deg": 9,
+      "empty": true
+    },
+    {
+      "kind": "new_shell_slider_envelope",
+      "extension": 0,
+      "empty": true
+    },
+    {
+      "kind": "new_shell_slider_envelope",
+      "extension": 15.88839715674,
+      "empty": true
+    },
+    {
+      "kind": "new_shell_slider_envelope",
+      "extension": 31.77679431348,
+      "empty": true
+    },
+    {
+      "kind": "shell_tool_clearance",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "shell_nut_insertion",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "shaft_nut_insertion",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "clip_nut_insertion",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "clip_tool_clearance",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_tool_clearance",
+      "empty": true,
+      "volume_mm3": 0
+    }
+  ],
+  "installation_comparison": {
+    "baseline": "x2d_board_mount_v3",
+    "PCB_vendor_both_mm": [
+      50,
+      55
+    ],
+    "tray_main_before_after_mm": [
+      [
+        60,
+        65
+      ],
+      [
+        60,
+        72
+      ]
+    ],
+    "tray_with_ears_before_after_mm": [
+      [
+        64,
+        68
+      ],
+      [
+        64,
+        75
+      ]
+    ],
+    "tray_main_area_change_pct": 10.769230769230775,
+    "PCB_bottom_before_after_mm": [
+      22,
+      26
+    ],
+    "top_service_budget_before_after_z_mm": [
+      40,
+      44
+    ],
+    "platform_bottom_unchanged_mm": 50,
+    "benefit": "新增采购统一四SKU，取消M2/紧定螺钉/沉头/薄母/35mm长度",
+    "cost": "托盘宽+7/带耳宽+7、PCB抬4、顶部余量10降6；车框与斗轴高度不变",
+    "not_a_mass_or_whole_vehicle_CG_comparison": true
+  },
+  "archive": {
+    "file": "x2d-four-sku-petg-parts.zip",
+    "sha256": "d65d78f90a0e18121f27a37b15884cf4c42905d777407dc88ab0273c3cf7a52a",
+    "entries": 30,
+    "STL_entries": 28,
+    "extra_files_sha256": {
+      "bom.json": "50dfdeb527e87a3c30addaa9a3242d10ea84af128c7f154ca8572e7faaabb0c3",
+      "purchase.csv": "63240ee479610cfd50fc6e6a966406211a9d1dc9acaafbb950dc68389dde5609"
+    },
+    "crc_pass": true
+  },
+  "images_sha256": {
+    "transport.png": "e4f1c986a4ad29ced43bc14a58d850155d54573f49f564d0be5c8eac1bc1edbb",
+    "mid.png": "088d2d00fe12582ca14b4789a6530fd2dbb5772cee93f290e116bb29740f10ee",
+    "dump.png": "aeedd90a006896566ac8ef56a48ab8457b86c779884eedcee76ae84580ab798c",
+    "parts.png": "55ef78b5764c9d644adeacffea1b13b61b261fcf76e486d34a3ef45d8c4d45a2",
+    "overview.png": "a9a0f036fcd9f164a095c9ad011c590dcd05b3d8ca28aa0a16a935e33cffc0ee",
+    "fasteners.png": "1edc7d6ac52cfc8b9a4bb202a3b949f84ba91a800469ab9f4bdef692c2770d0b",
+    "motion.gif": "c45125f5caa55575495f5bee1e3ad4eb1fed62282173c836acc5ca9cb3844971",
+    "board_detail.png": "899980df7cf2b8f50dd2c647fc317f84620edba17228fbc11fb3bc60b89861f2",
+    "drawer.png": "7ce8a40b0f0a3facab26b96315ab03031310399986da2a3c86853f15afbe796e",
+    "services.png": "b3c82b85b79efb3bf7401c24ca00fd1af7ed547f231cc018e6bde44d6ee5da08",
+    "drive_exploded.png": "54d67a989e7ae92feb9fae1b1f177e972c2568fbbc4b29c57b4192cc1d92ab57",
+    "shaft_clamp.png": "38f35095b75e877c18fab1d9612175e7c1874d57c443c3a942b7c95bdfaa0037"
+  },
+  "slicer_status": "未运行Bambu Studio实际切片，打印床仅网格与裙边包络核验",
+  "boundary": "PETG试装文件，未证明承载、实际配合、运动限位或防翻",
+  "tool_probe_sha256": "e02fc3fb21c1b77ccdb84954f6c44c8db7475e1eb7e3131f928e2055f74b02d2",
+  "vendor_references_sha256": {
+    "docs\\vendor\\bambu_x2d\\FASTENER_REFERENCE.md": "f137818e074bf6b8b1d8aaf885c11d3419e2783ff880708462e24a9a1372f3c6",
+    "docs\\vendor\\bambu_x2d\\PRINT_REFERENCE.md": "4f3064c773fcfe29b98098c921fcf5041567cf56f3c6e6c59eeb1908e058b5b0",
+    "docs\\vendor\\n20_reference\\REFERENCE.md": "c52efececc49bb44cd5631d25602b29bab6c478773c296be482a30b40e8253f4",
+    "docs\\vendor\\orangepizero3\\MECHANICAL_REFERENCE.md": "409caba1721115fc02cbf9a07ff69ae34994bebc2015059d21bf47094e7028d3"
+  }
+}
