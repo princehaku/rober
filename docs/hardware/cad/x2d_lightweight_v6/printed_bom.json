@@ -1,0 +1,115 @@
+{
+  "total_entities": 35,
+  "parts": [
+    {
+      "id": "base",
+      "path": "new_parts/base.stl",
+      "quantity": 1
+    },
+    {
+      "id": "bucket",
+      "path": "new_parts/bucket.stl",
+      "quantity": 1
+    },
+    {
+      "id": "lidar_bracket",
+      "path": "new_parts/lidar_bracket.stl",
+      "quantity": 1
+    },
+    {
+      "id": "camera_bracket",
+      "path": "new_parts/camera_bracket.stl",
+      "quantity": 1
+    },
+    {
+      "id": "side_frame_right",
+      "path": "new_parts/side_frame_right.stl",
+      "quantity": 1
+    },
+    {
+      "id": "side_frame_left",
+      "path": "new_parts/side_frame_left.stl",
+      "quantity": 1
+    },
+    {
+      "id": "carrier_right",
+      "path": "new_parts/carrier_right.stl",
+      "quantity": 1
+    },
+    {
+      "id": "carrier_left",
+      "path": "new_parts/carrier_left.stl",
+      "quantity": 1
+    },
+    {
+      "id": "board_tray",
+      "path": "new_parts/board_tray.stl",
+      "quantity": 1
+    },
+    {
+      "id": "board_clip",
+      "path": "new_parts/board_clip.stl",
+      "quantity": 4
+    },
+    {
+      "id": "liner_d7",
+      "path": "new_parts/liner_d7.stl",
+      "quantity": 8
+    },
+    {
+      "id": "lower_shell",
+      "path": "drive_new/lower_shell.stl",
+      "quantity": 1
+    },
+    {
+      "id": "upper_shell",
+      "path": "drive_new/upper_shell.stl",
+      "quantity": 1
+    },
+    {
+      "id": "slider",
+      "path": "drive_new/slider.stl",
+      "quantity": 1
+    },
+    {
+      "id": "input_gear",
+      "path": "drive_new/input_gear.stl",
+      "quantity": 1
+    },
+    {
+      "id": "shaft_cap",
+      "path": "drive_new/shaft_cap.stl",
+      "quantity": 1
+    },
+    {
+      "id": "screw",
+      "path": "drive_reused/screw.stl",
+      "quantity": 1
+    },
+    {
+      "id": "washer",
+      "path": "drive_reused/washer.stl",
+      "quantity": 2
+    },
+    {
+      "id": "rear_barrel",
+      "path": "new_parts/rear_barrel.stl",
+      "quantity": 2
+    },
+    {
+      "id": "rear_nut_cap",
+      "path": "new_parts/rear_nut_cap.stl",
+      "quantity": 2
+    },
+    {
+      "id": "lower_sleeve",
+      "path": "new_parts/lower_sleeve.stl",
+      "quantity": 1
+    },
+    {
+      "id": "upper_sleeve",
+      "path": "new_parts/upper_sleeve.stl",
+      "quantity": 1
+    }
+  ]
+}

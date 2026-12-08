@@ -1,0 +1,57 @@
+{
+  "status": "former_cap_cavity_removed_in_final_continuous_flange_geometry",
+  "bucket_stl_sha256": "35c2e2cbd3901dddd0a076c7a4e3ee2e9bb6cbf0468f25e693e495bc3ffcab15",
+  "slice_cache_key": "9d1a7ff8512ff995a110067cafcd62045e860e6b0d745a5115c2f69944e87208",
+  "native_stl_to_gcode_translation_mm": [
+    105.74999,
+    43.0,
+    0.0
+  ],
+  "review_windows_native_mm": {
+    "x": [
+      14,
+      16
+    ],
+    "y": [
+      13,
+      157
+    ],
+    "z": [
+      [
+        73.4,
+        77.8
+      ],
+      [
+        80.2,
+        84.6
+      ]
+    ]
+  },
+  "samples": [],
+  "scope": "Final-geometry rescan of former approximate cavity windows after 3MF translation; zero positive support endpoints there; former cavity geometry no longer exists; no proof about all support-removal paths",
+  "risk": "Other automatic support contact regions and removal remain untested physically; no print submitted",
+  "source_sha256": "5d0cb6bb31ac03d94d0c0f5a3e1450d0b78b2aff6d3ca5b495a0e364e29a8c7a",
+  "supersedes_previous_geometry_support_conclusion": true,
+  "final_flange": {
+    "u_mm": [
+      81,
+      95
+    ],
+    "y_mm": [
+      -72,
+      72
+    ],
+    "z_mm": [
+      -1,
+      1
+    ],
+    "width_mm": 14,
+    "height_mm": 2,
+    "connected_skin_z_mm": [
+      1,
+      3
+    ]
+  },
+  "former_window_positive_support_endpoints": 0,
+  "current_bucket_support_g": 12.55777358824589
+}

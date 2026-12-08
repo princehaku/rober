@@ -1,0 +1,356 @@
+{
+  "status": "complete",
+  "source_audit": {
+    "bom_tools.py": {
+      "physical_lines": 36,
+      "meaningful_Chinese_comment_lines": 8,
+      "ratio": 0.2222222222222222,
+      "sha256": "32dba808802d3e1a52142ed22d108e430e7927c0b342ccf8009caa851dbbed6c",
+      "AST": true
+    },
+    "drive_v6.scad": {
+      "physical_lines": 329,
+      "meaningful_Chinese_comment_lines": 69,
+      "ratio": 0.20972644376899696,
+      "sha256": "a136554397ec2a1404b829014f197065912e9e4b365c4927fcc307aec1377d8b",
+      "AST": "SCAD checked by OpenSCAD"
+    },
+    "drive_verify.py": {
+      "physical_lines": 149,
+      "meaningful_Chinese_comment_lines": 31,
+      "ratio": 0.2080536912751678,
+      "sha256": "912468284120f162a4f1002545c0edff29383038759a509a618e6f3cca54f96b",
+      "AST": true
+    },
+    "export.py": {
+      "physical_lines": 393,
+      "meaningful_Chinese_comment_lines": 81,
+      "ratio": 0.20610687022900764,
+      "sha256": "b0e3aacd235ce1d8badc77a340626c1c4b18402660236c38e55220ed8c809e40",
+      "AST": true
+    },
+    "fasteners.scad": {
+      "physical_lines": 21,
+      "meaningful_Chinese_comment_lines": 6,
+      "ratio": 0.2857142857142857,
+      "sha256": "8f16fe6270d628af3a9b209111e57d8df619662733dba259f7f267d0593bca74",
+      "AST": "SCAD checked by OpenSCAD"
+    },
+    "joints.scad": {
+      "physical_lines": 35,
+      "meaningful_Chinese_comment_lines": 12,
+      "ratio": 0.34285714285714286,
+      "sha256": "7f0ab0f1f607e2b4afb7af0d21d7774de7245bc05f836ddef0116b9d9e342b5d",
+      "AST": "SCAD checked by OpenSCAD"
+    },
+    "lightweight_dump.scad": {
+      "physical_lines": 937,
+      "meaningful_Chinese_comment_lines": 190,
+      "ratio": 0.20277481323372465,
+      "sha256": "5d0cb6bb31ac03d94d0c0f5a3e1450d0b78b2aff6d3ca5b495a0e364e29a8c7a",
+      "AST": "SCAD checked by OpenSCAD"
+    },
+    "slice_compare.py": {
+      "physical_lines": 442,
+      "meaningful_Chinese_comment_lines": 92,
+      "ratio": 0.2081447963800905,
+      "sha256": "b8b1a97681e2b55ff5897070d9c5d0db94d3d6e9944fc50be5c3f1e20c1e1b19",
+      "AST": true
+    },
+    "structural_check.py": {
+      "physical_lines": 416,
+      "meaningful_Chinese_comment_lines": 96,
+      "ratio": 0.23076923076923078,
+      "sha256": "c7f3ae26b572f68d7e2329f49f09afa866f937c1c138e5f4458727ba4b0518d6",
+      "AST": true
+    },
+    "tool_probe.scad": {
+      "physical_lines": 67,
+      "meaningful_Chinese_comment_lines": 16,
+      "ratio": 0.23880597014925373,
+      "sha256": "8a3afef3d31e864f9468f2eb0020379ef8d8607393a02963d696fff2d88e17c3",
+      "AST": "SCAD checked by OpenSCAD"
+    },
+    "verify.py": {
+      "physical_lines": 303,
+      "meaningful_Chinese_comment_lines": 62,
+      "ratio": 0.20462046204620463,
+      "sha256": "0426a843000bb285d44339487e8820fb440c3442701c77867908b516f98eb55f",
+      "AST": true
+    },
+    "views.scad": {
+      "physical_lines": 36,
+      "meaningful_Chinese_comment_lines": 8,
+      "ratio": 0.2222222222222222,
+      "sha256": "b98a04f294cc3e6fd31cf3ae7918b70ab701a952b37851a0da6c4b56c21adc4c",
+      "AST": "SCAD checked by OpenSCAD"
+    }
+  },
+  "local_links": [
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "exports/x2d-lightweight-v6-complete-project.zip"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "exports/x2d-lightweight-v6-petg-parts.zip"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "lightweight_dump.scad"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "drive_v6.scad"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "printed_bom.json"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "purchase.csv"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "STRUCTURAL_REPORT.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "PRINT_README.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "exports/overview.png"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "exports/comparison.png"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "exports/material_detail.png"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "exports/slicing_comparison.json"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "../../../vendor/bambu_x2d/SLICING_REFERENCE.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "exports/slicing_support_review.json"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "printed_bom.json"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "PRINT_README.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "exports/contact_check.json"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "exports/structural_check.json"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\README.md",
+      "target": "STRUCTURAL_REPORT.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\STRUCTURAL_REPORT.md",
+      "target": "../../../vendor/VENDOR_INDEX.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\STRUCTURAL_REPORT.md",
+      "target": "../../../vendor/bambu_x2d/PRINT_REFERENCE.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\STRUCTURAL_REPORT.md",
+      "target": "../../../vendor/bambu_x2d/FASTENER_REFERENCE.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\STRUCTURAL_REPORT.md",
+      "target": "../../../vendor/orangepizero3/MECHANICAL_REFERENCE.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\STRUCTURAL_REPORT.md",
+      "target": "../../../vendor/bambu_x2d/SLICING_REFERENCE.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\STRUCTURAL_REPORT.md",
+      "target": "../x2d_structural_v5/STRUCTURAL_REPORT.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\STRUCTURAL_REPORT.md",
+      "target": "exports/structural_check.json"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_lightweight_v6\\STRUCTURAL_REPORT.md",
+      "target": "exports/contact_check.json"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "../x2d_lightweight_v6/README.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "exports/x2d-structural-v5-petg-parts.zip"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "structural_dump.scad"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "drive_v5.scad"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "joints.scad"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "purchase.csv"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "bom.json"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "STRUCTURAL_REPORT.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "exports/overview.png"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "exports/mesh_check.json"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "exports/rear_detail.png"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "STRUCTURAL_REPORT.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "../../../vendor/VENDOR_INDEX.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "../../../vendor/bambu_x2d/FASTENER_REFERENCE.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "../../../vendor/bambu_x2d/PRINT_REFERENCE.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "../../../vendor/orangepizero3/MECHANICAL_REFERENCE.md"
+    },
+    {
+      "document": "docs\\hardware\\cad\\x2d_structural_v5\\README.md",
+      "target": "../../../vendor/n20_reference/REFERENCE.md"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "cad/x2d_lightweight_v6/README.md"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "cad/x2d_structural_v5/README.md"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "cad/x2d_simple_fasteners_v4/README.md"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "cad/x2d_board_mount_v3/README.md"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "cad/x2d_dump_stable_v2/README.md"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "cad/x2d_dump_v1/README.md"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "../images/dump_as_built_plan.png"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "../images/dump_as_built_plan.svg"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "cad/compact_dump_v2/README.md"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "cad/n20_printed_drive_v0/README.md"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "../vendor/VENDOR_INDEX.md"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "../vendor/waveshare_wave_rover/WAVE%20ROVER%20DXF.dxf"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "../vendor/waveshare_wave_rover/WAVE%20ROVER-EP%20DXF.dxf"
+    },
+    {
+      "document": "docs\\hardware\\dump_as_built_plan.md",
+      "target": "../vendor/waveshare_wave_rover/WAVE%20ROVER_MODEL_STL.stl"
+    },
+    {
+      "document": "docs\\vendor\\VENDOR_INDEX.md",
+      "target": "../hardware/cad/x2d_lightweight_v6/README.md"
+    },
+    {
+      "document": "docs\\vendor\\VENDOR_INDEX.md",
+      "target": "bambu_x2d/SLICING_REFERENCE.md"
+    }
+  ],
+  "deliverable_hashes": {
+    "lightweight_dump.scad": "5d0cb6bb31ac03d94d0c0f5a3e1450d0b78b2aff6d3ca5b495a0e364e29a8c7a",
+    "drive_v6.scad": "a136554397ec2a1404b829014f197065912e9e4b365c4927fcc307aec1377d8b",
+    "exports/new_parts/bucket.stl": "35c2e2cbd3901dddd0a076c7a4e3ee2e9bb6cbf0468f25e693e495bc3ffcab15",
+    "exports/new_parts/lidar_bracket.stl": "5fb59fb30373f1b5fc642e6b70a4b8de7105698691ccd13d2b4523afe34c9cfa",
+    "exports/x2d-lightweight-v6-petg-parts.zip": "4fa39b4da852524b6087197d6ae21bb0b0fb3a1a99ef480e80ca8ab780900554",
+    "exports/x2d-lightweight-v6-complete-project.zip": "9b3e5e0a658b84da9e7a0774fc3d2b00a9ef9ce8bb9f2a86d0c8d80d0b69fe22"
+  },
+  "frozen_baseline_sha256": {
+    "structural_dump.scad": "63115118c92649ee1b44012c0d74fc3602ec36fff3f2f1d9788771219d46b541",
+    "drive_v5.scad": "a136554397ec2a1404b829014f197065912e9e4b365c4927fcc307aec1377d8b",
+    "exports/x2d-structural-v5-petg-parts.zip": "5306e6b658f84accf84462fa64eeee7ec3baa236c7f376ce9be22c26e64bf575"
+  },
+  "counts": {
+    "source_files": 12,
+    "local_links": 60,
+    "print_STL_types": 32,
+    "installed_entities": 35,
+    "new_actual_CGAL_records": 22,
+    "positive_controls": 3,
+    "exact_reused_STL": 30,
+    "images": 14,
+    "print_ZIP_entries": 36,
+    "project_ZIP_entries": 80
+  }
+}

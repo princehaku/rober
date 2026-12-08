@@ -1,0 +1,270 @@
+{
+  "status": "complete",
+  "source_sha256": "5d0cb6bb31ac03d94d0c0f5a3e1450d0b78b2aff6d3ca5b495a0e364e29a8c7a",
+  "drive_source_sha256": "a136554397ec2a1404b829014f197065912e9e4b365c4927fcc307aec1377d8b",
+  "tool_probe_sha256": "8a3afef3d31e864f9468f2eb0020379ef8d8607393a02963d696fff2d88e17c3",
+  "joints_sha256": "7f0ab0f1f607e2b4afb7af0d21d7774de7245bc05f836ddef0116b9d9e342b5d",
+  "records": [
+    {
+      "kind": "motion_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "2584ba74223b56614d15245ea07f3c802f339e74a11c38be71027ef165aa262a",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "bounds": [
+        [
+          30.0,
+          -71.0,
+          87.0
+        ],
+        [
+          42.0,
+          71.0,
+          87.0
+        ]
+      ],
+      "contact": "specific front rests or max-angle stop"
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "29da44983815c34c0a174fb838a7334bb81a9a99a7bbe604138a7e02ddcb78a4",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "lidar_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "2bcacc32e3f713b9c340213389068930414f4757cc8f589c0b8c16290e3f6a5e",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "upper_fixed_hardware_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "48943961caccea7367693ffa2167caefc2234bd2a751bc0b6c98aed48694152d",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "all_drive_external",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "40dfa34123286c9ea0e55c538527447c42aab44d110d61fef11535170ae6fe37",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "cap_clearance",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "88aa54327e021c6728dc9e97e37880f3caacd7ec8885a88b57c898286b3add44",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "motion_intersection",
+      "angle": 20,
+      "definitions": [],
+      "evidence_key": "5e17f859c02b3950b9e0921ef80850d555e9f9a419fff7daef90bd2fa7ed26a7",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 20,
+      "definitions": [],
+      "evidence_key": "12a2897fe24b5244236d244f1ea8209ee3354d46d26fbbcb16259d5e262bdfef",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "lidar_intersection",
+      "angle": 20,
+      "definitions": [],
+      "evidence_key": "2b5a7ce6762c366f5fe1358ba203c7382d86576dfa2b4c6b81954037cb649630",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "upper_fixed_hardware_intersection",
+      "angle": 20,
+      "definitions": [],
+      "evidence_key": "f4a827c1ca83f3fc2263c82e2b46a7a8d577ba5bf11800230e480ff227519249",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "all_drive_external",
+      "angle": 20,
+      "definitions": [],
+      "evidence_key": "48c34c9614d4051cae29dac9c08b3b1ac477349d18b1367122eb543f0d7d3ed3",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "cap_clearance",
+      "angle": 20,
+      "definitions": [],
+      "evidence_key": "8049989347c748e737907c915eb43eeaa9f67e2a9ce8aa52b422efa0bc13c982",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "motion_intersection",
+      "angle": 40,
+      "definitions": [],
+      "evidence_key": "e41d8c830201565561980d8de2fb166783959d8e15888e30d9d9689334659be6",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 40,
+      "definitions": [],
+      "evidence_key": "0ab5226610c35b398a31a8d78f5454c6dff28391e8f8dfa24cf820999961b00f",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "lidar_intersection",
+      "angle": 40,
+      "definitions": [],
+      "evidence_key": "8600e8a2252fd9c0042071eaee884074e1915592e2fe6068a9cf3b35ad48b82b",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "upper_fixed_hardware_intersection",
+      "angle": 40,
+      "definitions": [],
+      "evidence_key": "65b0a838ba6d8ff63c680d87e9aa2fc90ae02c05e1e297d83a7329c3f1fb25c0",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "all_drive_external",
+      "angle": 40,
+      "definitions": [],
+      "evidence_key": "c62bb13ee9f5f9cb196e1d39784b75f760cf99ee4170861e6ae06da7c55799cf",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "cap_clearance",
+      "angle": 40,
+      "definitions": [],
+      "evidence_key": "58b80ccd2b0e0a8b1d60e0584118faf2173e42833d4e4f4b7498f0bec7c2b956",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "bucket_vertical_insertion",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "4850fcc3e6bd0f13286dffb1c6c6cd5ca4a96f57d7403132bacf1ee2e3fc7ec5",
+      "evidence_origin": "actual_v6_CGAL",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_planes": [
+        "front rest Z87"
+      ],
+      "bounds": [
+        [
+          30.0,
+          -71.0,
+          87.0
+        ],
+        [
+          42.0,
+          71.0,
+          87.0
+        ]
+      ]
+    },
+    {
+      "kind": "unsafe_floor_rib_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "b3e9b804ff78d93d3bd256e871e1b78ba2b11820432e24d003fc303470cb4584",
+      "evidence_origin": "actual_v6_CGAL",
+      "expected_positive_control_mm3": 25.257590987235062,
+      "bounds": [
+        [
+          11.8,
+          -20.7714,
+          85.0
+        ],
+        [
+          14.2,
+          13.4,
+          86.0943
+        ]
+      ]
+    },
+    {
+      "kind": "unsafe_cap_clearance",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "06a12655e3faacc0ab9c895fe8b6ccbcaee80104ee0af657cb32aa1cda6106d3",
+      "evidence_origin": "actual_v6_CGAL",
+      "expected_positive_control_mm3": 23.369274215053036,
+      "bounds": [
+        [
+          -12.9027,
+          -13.4,
+          84.5
+        ],
+        [
+          -5.4,
+          40.3,
+          84.9413
+        ]
+      ]
+    },
+    {
+      "kind": "unsafe_central_hat_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "4e0f4295bbf4f481381b8d308af9accc08acb7d4fcf338ebe410357e74e2ed75",
+      "evidence_origin": "actual_v6_CGAL",
+      "expected_positive_control_mm3": 0.7232057655881571,
+      "bounds": [
+        [
+          -21.4321,
+          5.0,
+          85.0
+        ],
+        [
+          -19.7111,
+          13.4,
+          85.1009
+        ]
+      ]
+    }
+  ],
+  "unchanged_interfaces_baseline_report_sha256": "ba82562a458bb14ac1c617606ecafec96725b7e1b93d1cbd822228656da4c44e",
+  "scope": "changed bucket/lidar and neighbours; original 77 interface records remain v5 evidence, not relabelled as v6 reruns"
+}
