@@ -227,7 +227,9 @@ architecture sources.
 
 ## 翻斗机械与打印来源
 
-当前减料加固入口：[v6模型与比较](../hardware/cad/x2d_lightweight_v6/README.md)；[X2D离线切片来源](bambu_x2d/SLICING_REFERENCE.md)。固定同配置实切已归档，实际PETG打印、承载及防翻仍待实物验证。
+默认打印与试装入口：[v5 翻斗减件版](../hardware/cad/x2d_structural_v5_reduced/README.md)。完整装机 25 个打印件，优先减少装配零件。
+
+减料加固与离线切片参考：[v6模型与比较](../hardware/cad/x2d_lightweight_v6/README.md)；[X2D离线切片来源](bambu_x2d/SLICING_REFERENCE.md)。固定同配置实切已归档，实际PETG打印、承载及防翻仍待实物验证。
 
 冻结基线结构重设计入口：`docs/hardware/cad/x2d_structural_v5/README.md`。以下机械来源随本次发布补齐，既有底盘、固件、软件及HIL资料保持。
 

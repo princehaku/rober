@@ -1,0 +1,1312 @@
+{
+  "status": "complete",
+  "source_sha256": "6b863c7c2bf10e8d0c221df577a9a1804125f23d8070e3f6bce89288ef18e286",
+  "drive_source_sha256": "5986e67c3afc522dbd3a3ba18a3ef1e35cd74c54e1fb1d56e94742afd1cc00ba",
+  "joints_sha256": "5875f3ccab51a2ce578bc7fc8974d8773cec4de0b17a732c2d251f1a643e6af4",
+  "tool_probe_sha256": "b49afc1bb7f1addba3db6aba87abb9c28f9add5d7da99322b2426770f9e5950e",
+  "records": [
+    {
+      "kind": "motion_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "27db1eeab87a7d62a6891356a325259b6cc40aa62f1cf13af07cbd15fcbdd1ad",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "bounds": [
+        [
+          30.0,
+          -71.0,
+          87.0
+        ],
+        [
+          42.0,
+          71.0,
+          87.0
+        ]
+      ],
+      "contact": "specific front rests or max-angle stop"
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "24d795de85780f10c2262262a35b62ae7a12ade5309c55dab49138264f8d0d20",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "lidar_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "dc61c8c74c90df6f73aa2c6606998166e9b20a3a7ba193e2e4e291d65f7c6b42",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 0,
+      "definitions": [
+        "bolt_error=-1",
+        "washer_error=1"
+      ],
+      "evidence_key": "823d213ed637064274d46a297e150ed84917d3c1889488f97a05f4f007037adf",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_fixed_intersection",
+      "angle": 0,
+      "definitions": [
+        "bolt_error=-1",
+        "washer_error=1"
+      ],
+      "evidence_key": "dd72dc34c5795430cfad6c902bad6da245ad32e8097ea89713f0a05d4babd774",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_y_mm": [
+        -94,
+        -88,
+        88,
+        94
+      ],
+      "bounds": [
+        [
+          -113.0,
+          -94.0,
+          81.0
+        ],
+        [
+          -101.0,
+          94.0,
+          93.0
+        ]
+      ]
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 0,
+      "definitions": [
+        "bolt_error=1",
+        "washer_error=-1"
+      ],
+      "evidence_key": "b82e0d20dcfd79e5e89ea6e15fe7b5f8a3d12c8dba09b7e939bfd507a30405c9",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_fixed_intersection",
+      "angle": 0,
+      "definitions": [
+        "bolt_error=1",
+        "washer_error=-1"
+      ],
+      "evidence_key": "937d1cfdecf1de25876b298a30b70b89b90ab7397ceb3eed551ec6c175a29af0",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_y_mm": [
+        -94,
+        -88,
+        88,
+        94
+      ],
+      "bounds": [
+        [
+          -113.0,
+          -94.0,
+          81.0
+        ],
+        [
+          -101.0,
+          94.0,
+          93.0
+        ]
+      ]
+    },
+    {
+      "kind": "all_drive_external",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "0bc6f2d2ca20428fe82bd87f3a19b95003fbaa6e0c74fc6cefd69517993e3991",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "motion_intersection",
+      "angle": 20,
+      "definitions": [],
+      "evidence_key": "afc2b4bd86ab51b0edde5eaad5976c7eaafa4003d2eeadbcdda09165df1bdf76",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 20,
+      "definitions": [],
+      "evidence_key": "4180134ac4a8bcc62662a2f5896de9a56c21e06049fe79214b2c7afb8b3ee1af",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "lidar_intersection",
+      "angle": 20,
+      "definitions": [],
+      "evidence_key": "d19d585cddf4b79b8bc50a10c4d46b7acd9eba1303e59412ad18c05451d7199f",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 20,
+      "definitions": [
+        "bolt_error=-1",
+        "washer_error=1"
+      ],
+      "evidence_key": "09599c951c1ce73a9a56200ba8ef2159fcb5c2cb17240db406eb7d4cf751d61e",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_fixed_intersection",
+      "angle": 20,
+      "definitions": [
+        "bolt_error=-1",
+        "washer_error=1"
+      ],
+      "evidence_key": "5e33ae37f30ada552f4c000b77a9b55f461a369e0c6df735febbe096e5504672",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_y_mm": [
+        -94,
+        -88,
+        88,
+        94
+      ],
+      "bounds": [
+        [
+          -113.0,
+          -94.0,
+          81.0
+        ],
+        [
+          -101.0,
+          94.0,
+          93.0
+        ]
+      ]
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 20,
+      "definitions": [
+        "bolt_error=1",
+        "washer_error=-1"
+      ],
+      "evidence_key": "8af6f71d6cb8d85881bf3f8d25c04a5075223e4339d7cfdfda0e576c1869a33f",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_fixed_intersection",
+      "angle": 20,
+      "definitions": [
+        "bolt_error=1",
+        "washer_error=-1"
+      ],
+      "evidence_key": "edff2b7793c14693c09b6e34f476b958ce5e3e920d316651b36ac9ba5ce638ea",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_y_mm": [
+        -94,
+        -88,
+        88,
+        94
+      ],
+      "bounds": [
+        [
+          -113.0,
+          -94.0,
+          81.0
+        ],
+        [
+          -101.0,
+          94.0,
+          93.0
+        ]
+      ]
+    },
+    {
+      "kind": "all_drive_external",
+      "angle": 20,
+      "definitions": [],
+      "evidence_key": "c51a373026419e673047a4c6b57108f7967058091d9329fa197a1143613b68f1",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "motion_intersection",
+      "angle": 40,
+      "definitions": [],
+      "evidence_key": "4eda7ad4736ac42e0b7c007e2fad5267ba14a7cb8498668be6e32f9218eff9a7",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 40,
+      "definitions": [],
+      "evidence_key": "19dbdc8196c51a6529f4a34c6315c91223b8d1c016c26652093f3bacd86f5d01",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "lidar_intersection",
+      "angle": 40,
+      "definitions": [],
+      "evidence_key": "72086d62a34b4c2404ff546ab7250fd75f6a1ea2a6dfa17bfaa65124ba3e5930",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 40,
+      "definitions": [
+        "bolt_error=-1",
+        "washer_error=1"
+      ],
+      "evidence_key": "7d02739c22a0e6f33a28414f50723e77c2cb4c18c6e09ca94b331c84c536bd12",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_fixed_intersection",
+      "angle": 40,
+      "definitions": [
+        "bolt_error=-1",
+        "washer_error=1"
+      ],
+      "evidence_key": "47bcb7d09275cf41f5fd2d7e2d0d0980ce512edb42f41cc2e020af8d87fa02f1",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_y_mm": [
+        -94,
+        -88,
+        88,
+        94
+      ],
+      "bounds": [
+        [
+          -113.0,
+          -94.0,
+          81.0
+        ],
+        [
+          -101.0,
+          94.0,
+          93.0
+        ]
+      ]
+    },
+    {
+      "kind": "rear_hardware_intersection",
+      "angle": 40,
+      "definitions": [
+        "bolt_error=1",
+        "washer_error=-1"
+      ],
+      "evidence_key": "854e9d49899e5dcd49d15146ee42ddfd94302e87361fc8abe952e7ab40da9f64",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_fixed_intersection",
+      "angle": 40,
+      "definitions": [
+        "bolt_error=1",
+        "washer_error=-1"
+      ],
+      "evidence_key": "1b3858f14de388d410ce5d0945dbc4ceb0ca25239b318c2feb033bf9348ff019",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_y_mm": [
+        -94,
+        -88,
+        88,
+        94
+      ],
+      "bounds": [
+        [
+          -113.0,
+          -94.0,
+          81.0
+        ],
+        [
+          -101.0,
+          94.0,
+          93.0
+        ]
+      ]
+    },
+    {
+      "kind": "all_drive_external",
+      "angle": 40,
+      "definitions": [],
+      "evidence_key": "73a3ca98968ade1f7d97b0dccacd11196c6c7c10fb737efb5fb0ca9959cca5a3",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_eye_fork_intersection",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=13",
+        "joint_axis_height=12",
+        "joint_eye_width=11.6"
+      ],
+      "evidence_key": "92b748aa473c7cbdc4dd39f6d285499ec08c2311d634bcc9d7a060a945469195",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_sleeve_fork_intersection",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=13",
+        "joint_axis_height=12",
+        "joint_eye_width=11.6"
+      ],
+      "evidence_key": "44e190bfe65c4525d35718d57967f96bdc156833332361d9fa71c014e0c7ba74",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_sleeve_eye_intersection",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=13",
+        "joint_axis_height=12",
+        "joint_eye_width=11.6"
+      ],
+      "evidence_key": "37a6b4b3ee4c1a601389f90369fe12340b6dff195c06efa29c9da6f150e7412f",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_washer_insertion",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=13",
+        "joint_axis_height=12",
+        "joint_eye_width=11.6"
+      ],
+      "evidence_key": "9f43bea130446b2c8c5ef033c5fb4af16d45a98794554aabd88d0ff99a0d3dd8",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_jam_socket",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=13",
+        "joint_axis_height=12",
+        "joint_eye_width=11.6"
+      ],
+      "evidence_key": "f919e92262f20ad7c274c6aafc40d4f4b13d90b755ec988f5d6c297eb9534725",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_sleeve_insertion",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=13",
+        "joint_axis_height=12",
+        "joint_eye_width=11.6"
+      ],
+      "evidence_key": "40c941b8fada57742250455f8c72e88dac214a816608b33c59f67ff964e5a48b",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_jam_socket",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=13",
+        "joint_axis_height=12",
+        "joint_eye_width=11.6",
+        "nut_h=2.15",
+        "washer_error=-1"
+      ],
+      "evidence_key": "63fec40877bfe66690b824ef0bee94c13a6080a9e6953556f72b22844886adc5",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_eye_fork_intersection",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=15",
+        "joint_axis_height=10",
+        "joint_eye_width=13.6"
+      ],
+      "evidence_key": "9bb281c867a508b78564042a18c6e23a8bfcfb7a1f2e4469cef09f9d3460aeac",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_sleeve_fork_intersection",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=15",
+        "joint_axis_height=10",
+        "joint_eye_width=13.6"
+      ],
+      "evidence_key": "156a517aaf21d3140d64ab1c6fcce69ff0089670a202fa56cc59c7a6dda0eb35",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_sleeve_eye_intersection",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=15",
+        "joint_axis_height=10",
+        "joint_eye_width=13.6"
+      ],
+      "evidence_key": "52c8d21b3ee450a16dca0504701d8ed343c869e8eb90e2ec6a6102eeee52db88",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_washer_insertion",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=15",
+        "joint_axis_height=10",
+        "joint_eye_width=13.6"
+      ],
+      "evidence_key": "9a8a0120787daa94bc12e626a6b52701c1b8351f607b37ac8f1b6a817fd82ed2",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_jam_socket",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=15",
+        "joint_axis_height=10",
+        "joint_eye_width=13.6"
+      ],
+      "evidence_key": "b458c051453dede4c0ca149577681eff0de2411fe9529684d4604233560a2fb5",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_sleeve_insertion",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=15",
+        "joint_axis_height=10",
+        "joint_eye_width=13.6"
+      ],
+      "evidence_key": "5d77ca296cb3734d1e2dc04eef464bc5d7816ffe072dc51966d0d6563d6e5e39",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "hinge_jam_socket",
+      "angle": 0,
+      "definitions": [
+        "joint_gap=15",
+        "joint_axis_height=10",
+        "joint_eye_width=13.6",
+        "nut_h=2.15",
+        "washer_error=-1"
+      ],
+      "evidence_key": "1910101d319e0ac2be67740b76719a4908da2fb4328ba61f53c997d78853d91d",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "lower_fixed_hardware_intersection",
+      "angle": 0,
+      "definitions": [
+        "bolt_error=-1",
+        "washer_error=1"
+      ],
+      "evidence_key": "da33bd3e1649fa3e7ab6aa4ed8a466b92bef2da55b2d206add8169adb0cc51f8",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "upper_fixed_hardware_intersection",
+      "angle": 0,
+      "definitions": [
+        "bolt_error=-1",
+        "washer_error=1"
+      ],
+      "evidence_key": "a35c828f8434125a173e72db57eefee2355206954917e63eb3f757f388b3ddcc",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "lower_fixed_hardware_intersection",
+      "angle": 0,
+      "definitions": [
+        "bolt_error=1",
+        "washer_error=-1"
+      ],
+      "evidence_key": "1cd844f3812b09137984e76a0652287b8a4d3d4b8743c7c2662ca66ae8f42fba",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "upper_fixed_hardware_intersection",
+      "angle": 0,
+      "definitions": [
+        "bolt_error=1",
+        "washer_error=-1"
+      ],
+      "evidence_key": "4eff7796caee878624551e94f9ff04b57de0f0ab1d277c4bf3bf661027a7b53b",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "lower_fixed_hardware_intersection",
+      "angle": 20,
+      "definitions": [
+        "bolt_error=-1",
+        "washer_error=1"
+      ],
+      "evidence_key": "677e2cf8a2824038c442af27014f40663188a58ffa2e9d81f507ee0b0e93b595",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "upper_fixed_hardware_intersection",
+      "angle": 20,
+      "definitions": [
+        "bolt_error=-1",
+        "washer_error=1"
+      ],
+      "evidence_key": "176535691d2780a93b3c2973e8735188c5c40844ed608fe9fcb9b98da7ee09af",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "lower_fixed_hardware_intersection",
+      "angle": 20,
+      "definitions": [
+        "bolt_error=1",
+        "washer_error=-1"
+      ],
+      "evidence_key": "9c100f654809bff779b3579313bc5a4f892f7059d662e6177e8bc101ba3c220a",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "upper_fixed_hardware_intersection",
+      "angle": 20,
+      "definitions": [
+        "bolt_error=1",
+        "washer_error=-1"
+      ],
+      "evidence_key": "485c5a4c1fb4d4a0245925d66bdb1c9b80b39dcd455deeb457a3e74e1bafd7dd",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "lower_fixed_hardware_intersection",
+      "angle": 40,
+      "definitions": [
+        "bolt_error=-1",
+        "washer_error=1"
+      ],
+      "evidence_key": "8feddf7d2b6107106b120bfd49b61f6006a3d467f42638bd44db353be3e1d2df",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "upper_fixed_hardware_intersection",
+      "angle": 40,
+      "definitions": [
+        "bolt_error=-1",
+        "washer_error=1"
+      ],
+      "evidence_key": "e0c4c80e2917d41833548e5f65c265d338bacd6b228a8a0ec0e8d29a81c9557f",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "lower_fixed_hardware_intersection",
+      "angle": 40,
+      "definitions": [
+        "bolt_error=1",
+        "washer_error=-1"
+      ],
+      "evidence_key": "3315e2a906678e25f15552a1c4d53e441d98d7621dd4884d8c6884baaa3cfed7",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "upper_fixed_hardware_intersection",
+      "angle": 40,
+      "definitions": [
+        "bolt_error=1",
+        "washer_error=-1"
+      ],
+      "evidence_key": "262c72676044266d1c62f54caa8b438d7d7045cd4f0e9f38299be180677a82be",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_pair_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "116b6a8abee28c9a06d57a96a2326227e2876084051e0ac38d3bb2b441787e6f",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_y_mm": [
+        78.75
+      ],
+      "bounds": [
+        [
+          -4.0,
+          78.75,
+          -4.0
+        ],
+        [
+          4.0,
+          78.75,
+          4.0
+        ]
+      ]
+    },
+    {
+      "kind": "mount_socket",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "0c58d9616e2a77dd685d8a49b2548e35d2f4bc187316cb36b499fc6303b91c6a",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "bucket_vertical_insertion",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "2342abb23f563374f3f54cb2442797ae008ebf14d7d0238f36a94285c51a1d0b",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_planes": [
+        "front rest Z87"
+      ],
+      "bounds": [
+        [
+          30.0,
+          -71.0,
+          87.0
+        ],
+        [
+          42.0,
+          71.0,
+          87.0
+        ]
+      ]
+    },
+    {
+      "kind": "rear_cap_washer_insertion",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "e4ed24308a15692c66e5e6004528fe53beeb8f736aac72df1c83a8743795a328",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_cap_nut_insertion",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "609282491e3e246386866783462e328737e4763c4d79867a0e40e7873baa0448",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_jam_socket",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "24b6fc8393c78d98e298c6ee1da0f543f895985fa1e17d235707d80b6e93a699",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "shell_tool",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "24f4e17f418c66c2b266fdb9bf24c2ece4840505bdc83f8fcfc8779eaf570b3c",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "shell_nut_insertion",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "4aa63f4e1560901f0100b9305d915c1efd6dad7cbb2851088773b9ba7a50689d",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "rear_jam_socket",
+      "angle": 0,
+      "definitions": [
+        "nut_h=2.15",
+        "washer_error=-1"
+      ],
+      "evidence_key": "0dec41a1719a5d4bb4d2e741dcac5189944bc858407f3dcc4dfc66320fcf887b",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "old_bridge_negative",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "8d7b23fe40bd7015e02befdae71a22f939dc10b5df59ccd2c662d293e24cd599",
+      "expected_positive_control_mm3": 123.64770953085008,
+      "bounds": [
+        [
+          -5.699999809265137,
+          75.16521453857422,
+          -5.699999809265137
+        ],
+        [
+          5.699999809265137,
+          78.75,
+          5.699999809265137
+        ]
+      ]
+    },
+    {
+      "kind": "old_eye_floor_negative",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "b61b59f20f0ac058f323a42fe4bab28a48caf314924c7964eee1d23c8c720305",
+      "expected_positive_control_mm3": 205.4644113510592,
+      "bounds": [
+        [
+          -2.0,
+          -6.799999237060547,
+          1.5
+        ],
+        [
+          6.019534587860107,
+          6.799999237060547,
+          4.0
+        ]
+      ]
+    },
+    {
+      "kind": "stop_overrun_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "05663f3b15bc05e5568619607facf1d37f225195d776514cdd922d2217775d97",
+      "expected_positive_control_mm3": 2.6571228755638003,
+      "bounds": [
+        [
+          -114.15821075439453,
+          -85.0,
+          70.2774887084961
+        ],
+        [
+          -108.1434097290039,
+          85.0,
+          70.34053039550781
+        ]
+      ]
+    },
+    {
+      "kind": "board_fixed_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "fc46973e690c883e87c2ab18e34ba897805d02fcf04ae413784654e02fd98ff1",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "c7799781b415be16d8ba187d05599e85f4d6db1e44011d81ffc010c77ccf5bd9",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "board_bottom_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "020ae9f466cccc7560697f7f85b8b9104b2eb2f31dc6c0dc7615f607a1b3f037",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_planes": [
+        "absY23.5"
+      ],
+      "bounds": [
+        [
+          -49.0,
+          -23.5,
+          25.0
+        ],
+        [
+          -46.0,
+          23.5,
+          26.0
+        ]
+      ]
+    },
+    {
+      "kind": "clip_pcb_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "cd2179f48a953d3bd18165a5eb3cd983e342d2840bdaf54d8c1a7d512fd3540d",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_planes": [
+        27.6
+      ],
+      "bounds": [
+        [
+          -50.0,
+          -27.5,
+          27.599998474121094
+        ],
+        [
+          0.0,
+          27.5,
+          27.599998474121094
+        ]
+      ]
+    },
+    {
+      "kind": "board_support_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "469ba36f4adfaa262cf76aa345e6235261a4d9fb0b089fc830e98fe38232642c",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_planes": [
+        26.0
+      ],
+      "bounds": [
+        [
+          -49.0,
+          -27.5,
+          26.0
+        ],
+        [
+          -1.0,
+          27.5,
+          26.0
+        ]
+      ]
+    },
+    {
+      "kind": "lock_interface_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "284f61cc7d976b5387d300914419cf2e1f1792087cdd9d6c184a20b32a6c9de7",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_planes": [
+        "absY33.9/44.5"
+      ],
+      "bounds": [
+        [
+          -58.5,
+          -44.5,
+          20.5
+        ],
+        [
+          -51.5,
+          44.5,
+          27.5
+        ]
+      ]
+    },
+    {
+      "kind": "board_fastener_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "384c6cc77423fba4ee749201c935a991088d99c30b063149992dfc770e21e56d",
+      "empty": false,
+      "volume_mm3": 0.0,
+      "contact_planes": [
+        "Z21.1/33"
+      ],
+      "bounds": [
+        [
+          -50.5,
+          -33.5,
+          33.0
+        ],
+        [
+          0.5,
+          33.5,
+          33.0
+        ]
+      ]
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "angle": 0,
+      "definitions": [
+        "tray_slide=-10",
+        "tray_locked=false"
+      ],
+      "evidence_key": "8e7f00a7de7a410942f20c3977701e0e62a63a2f9af1900e9c49a7f4d92ad769",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "angle": 0,
+      "definitions": [
+        "tray_slide=-20",
+        "tray_locked=false"
+      ],
+      "evidence_key": "07966cd9e109a7000b9003fc1e24f2b8e3af426b27efa06b17130aa760a8d1c8",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "angle": 0,
+      "definitions": [
+        "tray_slide=-40",
+        "tray_locked=false"
+      ],
+      "evidence_key": "5bd9da0355430488c5dc222a83df53700660a56c1a377ae4afb4f97845d1b062",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "angle": 0,
+      "definitions": [
+        "tray_slide=-60",
+        "tray_locked=false"
+      ],
+      "evidence_key": "356ec29362d2a6437998b0485ee68f836349dd9b47586ea0667e26e9aef7306e",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "angle": 0,
+      "definitions": [
+        "tray_slide=-80",
+        "tray_locked=false"
+      ],
+      "evidence_key": "fc5d34312b89998bafe4a1cd778a3401b22312351ea1682eed79400dfc9557bd",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "angle": 0,
+      "definitions": [
+        "tray_slide=0",
+        "probe_tray_rail_shift=-0.15",
+        "tray_locked=true"
+      ],
+      "evidence_key": "96fdd06f45b6191de83f3b724195207c0208568543982136acd47dcaba0542aa",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "angle": 0,
+      "definitions": [
+        "tray_slide=-20",
+        "probe_tray_rail_shift=-0.15",
+        "tray_locked=false"
+      ],
+      "evidence_key": "9b3ce77c4c45f66c1f7867243816dc54e11cda25b39b7e961f70d9b88c357005",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "angle": 0,
+      "definitions": [
+        "tray_slide=-60",
+        "probe_tray_rail_shift=-0.15",
+        "tray_locked=false"
+      ],
+      "evidence_key": "01ee84a52315cf5bc6fef5276668d316640340630d642272fc645e6e826a62e0",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "angle": 0,
+      "definitions": [
+        "tray_slide=0",
+        "probe_tray_rail_shift=0.25",
+        "tray_locked=true"
+      ],
+      "evidence_key": "9b58390d4bfe89cd0c037ef87479e250a7d6fe19d800bccea76be03c0be5754e",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "angle": 0,
+      "definitions": [
+        "tray_slide=-20",
+        "probe_tray_rail_shift=0.25",
+        "tray_locked=false"
+      ],
+      "evidence_key": "88a6dd718a6162304e20a14664360438b8d8c69626ac894110975ec7bb1da3a5",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "tray_rail_intersection",
+      "angle": 0,
+      "definitions": [
+        "tray_slide=-60",
+        "probe_tray_rail_shift=0.25",
+        "tray_locked=false"
+      ],
+      "evidence_key": "b391d6f99b7f3a1133c3b033622b74e76f7d9f0f73124b5e5557d5ce5f8c545b",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "post_clamp_intersection",
+      "angle": 0,
+      "definitions": [
+        "insert_size=4"
+      ],
+      "evidence_key": "08a401504c9c2810432f89c6cbfc933cd53899b3b4c75ba2e059a438a1400f86",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "post_clamp_intersection",
+      "angle": 0,
+      "definitions": [
+        "insert_size=7"
+      ],
+      "evidence_key": "056d73d4a26b83115962f1b22dcecf1cd84a43963d169ff6b12f109a67aa8b8e",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "post_clamp_intersection",
+      "angle": 0,
+      "definitions": [
+        "insert_size=8"
+      ],
+      "evidence_key": "acb6c45583e859215cb7a491ba1da7d2cc3b9da5b79ae2824421abc95c55d4a9",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "post_clamp_intersection",
+      "angle": 0,
+      "definitions": [
+        "insert_size=4",
+        "post_profile=\"hex\"",
+        "post_hex_rotation=0"
+      ],
+      "evidence_key": "be379aa2ab253680ee6cfa825cde094be744131024b597ec9fffe0ea3314fba6",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "post_clamp_intersection",
+      "angle": 0,
+      "definitions": [
+        "insert_size=7",
+        "post_profile=\"hex\"",
+        "post_hex_rotation=17"
+      ],
+      "evidence_key": "fdd8c7c9f91b9d53d88d6d526ae4fc6159438e2331f59496ae5abb2c0f1e9092",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "post_clamp_intersection",
+      "angle": 0,
+      "definitions": [
+        "insert_size=8",
+        "post_profile=\"hex\"",
+        "post_hex_rotation=30"
+      ],
+      "evidence_key": "f55b15ae01c9b2b5c1676f5806d719ffe8728e2a986f4b894c71f018c633e4b8",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "post_clamp_intersection",
+      "angle": 0,
+      "definitions": [
+        "post_profile=\"round\"",
+        "post_hex_rotation=17",
+        "probe_closure=.14"
+      ],
+      "evidence_key": "8441b4365a75c71f565095fc12079fa6a36ede4c73f5ca66f3457ded772ee7c4",
+      "expected_positive_control_mm3": 6.155176443280652,
+      "bounds": [
+        [
+          -30.49720001220703,
+          -46.48722457885742,
+          23.0
+        ],
+        [
+          30.49720001220703,
+          46.48722457885742,
+          31.0
+        ]
+      ]
+    },
+    {
+      "kind": "post_clamp_intersection",
+      "angle": 0,
+      "definitions": [
+        "post_profile=\"hex\"",
+        "post_hex_rotation=17",
+        "probe_closure=.14"
+      ],
+      "evidence_key": "295cc3611d0bad5e692aa7eaaf8aeb121a307aff7b32c33ca84f8d01de820a2c",
+      "expected_positive_control_mm3": 0.37414424936287105,
+      "bounds": [
+        [
+          -29.87761116027832,
+          -46.41029357910156,
+          23.0
+        ],
+        [
+          29.87761116027832,
+          46.41029357910156,
+          31.0
+        ]
+      ]
+    },
+    {
+      "kind": "post_clamp_intersection",
+      "angle": 0,
+      "definitions": [
+        "insert_size=8",
+        "post_profile=\"hex\"",
+        "probe_hex_rotation=0"
+      ],
+      "evidence_key": "3db6f3142c3b753f0a2007365683afc2aae6e3b375b6cada7c72c33529095629",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "post_clamp_intersection",
+      "angle": 0,
+      "definitions": [
+        "insert_size=8",
+        "post_profile=\"hex\"",
+        "probe_hex_rotation=0",
+        "probe_closure=.25"
+      ],
+      "evidence_key": "6388ffd35425fc1e14897eaa7b982de92e0b65dae400a1cebcfddebc7db823d9",
+      "expected_positive_control_mm3": 0.23592124599963427,
+      "bounds": [
+        [
+          -31.01973533630371,
+          -46.4640998840332,
+          23.0
+        ],
+        [
+          31.01973533630371,
+          46.4640998840332,
+          31.0
+        ]
+      ]
+    },
+    {
+      "kind": "post_clamp_intersection",
+      "angle": 0,
+      "definitions": [
+        "insert_size=8",
+        "post_profile=\"hex\"",
+        "probe_hex_rotation=30"
+      ],
+      "evidence_key": "e9dd733a146c9a7671226e23ca673dea5d18fc9b9a8febc481f3aab3a823707e",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "post_clamp_intersection",
+      "angle": 0,
+      "definitions": [
+        "insert_size=8",
+        "post_profile=\"hex\"",
+        "probe_hex_rotation=30",
+        "probe_closure=.25"
+      ],
+      "evidence_key": "59677701ffcd6d015050192b4e129870074091a474a2d7afaa3d0d4b256dc75d",
+      "expected_positive_control_mm3": 0.17269991524517536,
+      "bounds": [
+        [
+          -29.09339141845703,
+          -47.0,
+          23.0
+        ],
+        [
+          29.09339141845703,
+          47.0,
+          31.0
+        ]
+      ]
+    },
+    {
+      "kind": "slider_housing_intersection",
+      "angle": 0,
+      "definitions": [
+        "extension=0"
+      ],
+      "evidence_key": "4c09d10651931eff5cc810d908b985abd53af9988108e90d061277a009d41c84",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "slider_housing_intersection",
+      "angle": 0,
+      "definitions": [
+        "extension=14.682443308766"
+      ],
+      "evidence_key": "53a2c17034799c0529c7cecb2cf439bcbcbe5ff4174ad7cb2602eb48e4c9bd71",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "slider_housing_intersection",
+      "angle": 0,
+      "definitions": [
+        "extension=29.364886617532"
+      ],
+      "evidence_key": "11de5ac330c4109ed3088166fa4caf747ac1c3f04a9af13a2f251e65fe1abc7c",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "shell_fastener_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "d03c6bd0a632b6a34ddf42b63c8ead19cfb57f594868f15e081e900c922d0981",
+      "empty": true,
+      "volume_mm3": 0
+    },
+    {
+      "kind": "clamp_fastener_intersection",
+      "angle": 0,
+      "definitions": [],
+      "evidence_key": "cbec024714695f5b2c0d26f87c81815d327e76f6737406bcbb064ef2f8ae9e56",
+      "empty": true,
+      "volume_mm3": 0
+    }
+  ]
+}
