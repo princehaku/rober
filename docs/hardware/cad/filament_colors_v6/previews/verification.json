@@ -1,0 +1,224 @@
+{
+  "status": "display_only_complete",
+  "renderer_sha256": "cc5e769295a58a3a2e7d0bf459132ee715e7b52a60983f2625f5f88b9cf823a2",
+  "baseline_files_unchanged": 86,
+  "baseline_manifest_sha256": "532c06c619af09c987fd3360d0c3709fcaf774a301b8f59554eb6118b3b017b6",
+  "display_copies": [
+    {
+      "original": "lightweight_dump.scad",
+      "display_copy": "palette_preview.scad",
+      "original_sha256": "5d0cb6bb31ac03d94d0c0f5a3e1450d0b78b2aff6d3ca5b495a0e364e29a8c7a",
+      "display_sha256": "a23f2e6453640a8decda2b533ac75a209754c4fa204d0bd9c8b8f85038907f93",
+      "noncolor_code_sha256": "b5d24b510812da52af82753cf98613220242856e644cc23405dd594af57d5fac",
+      "only_color_and_resolved_reference_changes": true,
+      "color_replacements": [
+        {
+          "from": "\"#63727f\"",
+          "to": "#626467"
+        },
+        {
+          "from": "\"#468eb0\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#b7a86e\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#dac390\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#b7a86e\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#dac390\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#e99b40\"",
+          "to": "#f28c28"
+        },
+        {
+          "from": "\"#c9b27b\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#4d879e\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#c8b476\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#438eae\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#c85455\"",
+          "to": "#414144"
+        },
+        {
+          "from": "\"#80cde3\"",
+          "to": "#58595b"
+        },
+        {
+          "from": "\"#54a3bd\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#d7bd77\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#4d879e\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#438eae\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#e99b40\"",
+          "to": "#f28c28"
+        },
+        {
+          "from": "\"#438eae\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#438eae\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#4d879e\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#4d879e\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#4d879e\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#54a3bd\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#d7bd77\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#c8b476\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#cdb678\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"tan\"",
+          "to": "#929498"
+        }
+      ]
+    },
+    {
+      "original": "drive_v6.scad",
+      "display_copy": "palette_drive.scad",
+      "original_sha256": "a136554397ec2a1404b829014f197065912e9e4b365c4927fcc307aec1377d8b",
+      "display_sha256": "bb08b96213fe98456371fc60da04728a857db0f500f712428b0ee828c2c75b80",
+      "noncolor_code_sha256": "1ad7a4f9ae7f7b0b3fb57b788adb6eff60e5279a6da6172b6a464f8d43f62edc",
+      "only_color_and_resolved_reference_changes": true,
+      "color_replacements": [
+        {
+          "from": "\"#4b95ad\"",
+          "to": "#202124"
+        },
+        {
+          "from": "[.3,.62,.72,.65]",
+          "to": "#202124"
+        },
+        {
+          "from": "\"#e3b952\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#dc7c36\"",
+          "to": "#202124"
+        },
+        {
+          "from": "\"#8ac780\"",
+          "to": "#202124"
+        },
+        {
+          "from": "\"#b6b9be\"",
+          "to": "#929498"
+        },
+        {
+          "from": "\"#89bd78\"",
+          "to": "#202124"
+        },
+        {
+          "from": "\"#d59f4c\"",
+          "to": "#202124"
+        }
+      ]
+    }
+  ],
+  "reference_dependencies": {
+    "fasteners.scad": {
+      "same_resolved_file": true,
+      "sha256": "8f16fe6270d628af3a9b209111e57d8df619662733dba259f7f267d0593bca74"
+    },
+    "joints.scad": {
+      "same_resolved_file": true,
+      "sha256": "7f0ab0f1f607e2b4afb7af0d21d7774de7245bc05f836ddef0116b9d9e342b5d"
+    },
+    "../../../vendor/waveshare_wave_rover/WAVE ROVER_MODEL_STL.stl": {
+      "same_resolved_file": true,
+      "sha256": "5209e68563dd90b7a2ab49c4cc961cfb6be2b171147d8334ecc2f2ecb8f75340"
+    }
+  },
+  "images": [
+    {
+      "angle_deg": 0,
+      "OpenSCAD_exit": 0,
+      "raw_sha256": "900be201cd11e69402fa4a50bff87d4534772aa7e1eb6e30bf043d1c12205a48",
+      "preview_sha256": "b78bbcbc9d8db29f642735743faec598f6c381a9628a63b18a6d771d75600bdf",
+      "model_bounds_px": [
+        298,
+        213,
+        956,
+        828
+      ],
+      "not_clipped": true,
+      "legend_added_without_recoloring_CAD_pixels": true
+    },
+    {
+      "angle_deg": 40,
+      "OpenSCAD_exit": 0,
+      "raw_sha256": "4cc81064125d85b12cdee25dea889450867e88869c33faa3088c0cbb698ad8b7",
+      "preview_sha256": "8024c065b269777febb14b493c9e047080667712b5722bf1b09e9f6f279aad0a",
+      "model_bounds_px": [
+        277,
+        55,
+        956,
+        828
+      ],
+      "not_clipped": true,
+      "legend_added_without_recoloring_CAD_pixels": true
+    }
+  ],
+  "STL_types": 32,
+  "installed_entities": 35,
+  "roles": {
+    "装机": 22,
+    "试片": 6,
+    "备用衬片": 4
+  },
+  "scope": "colors only; lidar retention and tall bracket root remain unresolved; no structural validation claimed"
+}
