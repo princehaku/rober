@@ -1,0 +1,97 @@
+{
+  "status": "one_part_offline_sliced",
+  "source_sha256": "8b8cdb244f991d21c25449521c5747df3b3df6f1f29d8fe00a71ee92866c9463",
+  "record": {
+    "cache_key": "7dca80547ba573ca6fce69b61af76e57c3e14618bb9fb35dd9fe29503857baf2",
+    "stl_sha256": "a15c7e6c65596e290d324afa39953bec9e1d25df9fc4859ebd888c3f1397a488",
+    "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+    "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+    "mass": {
+      "model_g": 216.96601460087308,
+      "support_g": 31.01614293582337,
+      "adhesion_g": 0.9133458037333719,
+      "other_toolpath_g": 0,
+      "total_g": 248.8955078125,
+      "feature_g": {
+        "Support": 30.242549289125787,
+        "Brim": 0.9133458037333719,
+        "Outer wall": 21.38057341395798,
+        "Inner wall": 104.47134459543015,
+        "Bottom surface": 3.7853110123979494,
+        "Internal solid infill": 42.6249114034318,
+        "Sparse infill": 29.937525791842496,
+        "Gap infill": 0.08886282980810543,
+        "Top surface": 5.817937744015326,
+        "Floating vertical shell": 1.9425383529671654,
+        "Bridge": 6.6502242444037645,
+        "Support transition": 0.26722087507069914,
+        "Support interface": 0.5063727716268854,
+        "Overhang wall": 0.26678521261834126
+      },
+      "role_sum_g": 248.89550334042983
+    },
+    "estimated_seconds": 26828.865234375,
+    "transforms": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        94.0,
+        122.0,
+        47.5
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        44.24999,
+        6.00001,
+        0.0
+      ]
+    ],
+    "bounds": {
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        188.0,
+        244.0,
+        95.0
+      ],
+      "extents_mm": [
+        188.0,
+        244.0,
+        95.0
+      ]
+    },
+    "warning_message": "",
+    "artifacts_sha256": {
+      "sliced.3mf": "56d6329a7d4366f10256bf50eb3d01688c4044d13c9bd208f08b980b9734636a",
+      "result.json": "40e828483411817a45bfd99ba10a9fe9e7df2ca4feda487fe744e4abb17aa9c7",
+      "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+    }
+  },
+  "v7_replaced_two_total_g": 279.59881591796875,
+  "v7_whole_g": 639.2502939254045,
+  "v8_whole_34_entities_estimate_g": 608.5469858199358,
+  "delta_whole_g": -30.70330810546875,
+  "scope": "same settings; native Rz90; model/support/brim separated; no print submission",
+  "support_removal_physical": "not verified; bay open forward/back and 12mm side windows are geometry budgets; actual support review separate",
+  "cache_reused": true,
+  "raw_cache_directory": "C:\\Users\\haku\\AppData\\Local\\Temp\\rober-x2d-v6-slice-cache\\7dca80547ba573ca6fce69b61af76e57c3e14618bb9fb35dd9fe29503857baf2",
+  "comment_only_proof": "comment_only_proof.json"
+}
