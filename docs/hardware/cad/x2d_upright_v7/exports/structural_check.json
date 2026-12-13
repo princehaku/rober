@@ -1,0 +1,2731 @@
+{
+  "status": "actual_v7_mesh_sections_verified",
+  "source_sha256": "b954f69258e69b4133d8b122ceb5fee4dcf71191a24b7648828c69f07d9ca738",
+  "drive_source_sha256": "946a21cd3f2916d9d8d8c9e2cb5d3432d42758591f382799c89ddb563fe5dda7",
+  "script_sha256": "3d2d77b56b35bc93b6e82712d9b71f7c25c61b7534c6e5632d22a63d3ea54be0",
+  "mesh_records_sha256": "818a07b07e5ff585be5b419fa905b8be728ecca205a9f6b8e72805d48a5c96ec",
+  "world_bounds_mm": {
+    "base": [
+      [
+        -116.0,
+        -94.0,
+        50.0
+      ],
+      [
+        128.0,
+        94.0,
+        96.0
+      ]
+    ],
+    "lidar_bracket": [
+      [
+        80.0,
+        -56.0,
+        60.0
+      ],
+      [
+        150.0,
+        56.0,
+        145.0
+      ]
+    ]
+  },
+  "baseline_world_guard": {
+    "base_bounds_mm": [
+      [
+        -116.0,
+        -94.0,
+        50.0
+      ],
+      [
+        87.0,
+        94.0,
+        96.0
+      ]
+    ],
+    "old_holes_x81_y22_empty": true,
+    "rotation_about_bed_Z_deg": 0
+  },
+  "four_bearing_witnesses": [
+    {
+      "hole_mm": [
+        96,
+        -48
+      ],
+      "bearing_plane_z": 60,
+      "ring_probes": [
+        {
+          "offset_mm": [
+            2.5,
+            0
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        },
+        {
+          "offset_mm": [
+            -2.5,
+            0
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        },
+        {
+          "offset_mm": [
+            0,
+            2.5
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        },
+        {
+          "offset_mm": [
+            0,
+            -2.5
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "hole_mm": [
+        96,
+        48
+      ],
+      "bearing_plane_z": 60,
+      "ring_probes": [
+        {
+          "offset_mm": [
+            2.5,
+            0
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        },
+        {
+          "offset_mm": [
+            -2.5,
+            0
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        },
+        {
+          "offset_mm": [
+            0,
+            2.5
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        },
+        {
+          "offset_mm": [
+            0,
+            -2.5
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "hole_mm": [
+        120,
+        -48
+      ],
+      "bearing_plane_z": 60,
+      "ring_probes": [
+        {
+          "offset_mm": [
+            2.5,
+            0
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        },
+        {
+          "offset_mm": [
+            -2.5,
+            0
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        },
+        {
+          "offset_mm": [
+            0,
+            2.5
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        },
+        {
+          "offset_mm": [
+            0,
+            -2.5
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "hole_mm": [
+        120,
+        48
+      ],
+      "bearing_plane_z": 60,
+      "ring_probes": [
+        {
+          "offset_mm": [
+            2.5,
+            0
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        },
+        {
+          "offset_mm": [
+            -2.5,
+            0
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        },
+        {
+          "offset_mm": [
+            0,
+            2.5
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        },
+        {
+          "offset_mm": [
+            0,
+            -2.5
+          ],
+          "base_solid_z": [
+            [
+              52.9,
+              60.0
+            ]
+          ],
+          "foot_solid_z": [
+            [
+              60.0,
+              64.0
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "old_base_missing_new_ring_witnesses": 16,
+  "bridge_solid_z": [
+    [
+      66.0,
+      72.0
+    ]
+  ],
+  "tie_solid_z": [
+    [
+      55.0,
+      60.0
+    ]
+  ],
+  "camera_top_to_bridge_mm": 6,
+  "root_continuity_rays": [
+    {
+      "y": -43.5,
+      "z": 56,
+      "solid_x_intervals": [
+        [
+          -115.0,
+          -99.0
+        ],
+        [
+          -72.0,
+          -33.56206
+        ],
+        [
+          -24.43794,
+          -16.06583
+        ],
+        [
+          16.06583,
+          24.43797
+        ],
+        [
+          33.56203,
+          41.93417
+        ],
+        [
+          71.0,
+          128.0
+        ]
+      ]
+    },
+    {
+      "y": 43.5,
+      "z": 56,
+      "solid_x_intervals": [
+        [
+          -115.0,
+          -99.0
+        ],
+        [
+          -72.0,
+          -33.56204
+        ],
+        [
+          -24.43796,
+          -16.06582
+        ],
+        [
+          16.06582,
+          24.43798
+        ],
+        [
+          33.56202,
+          41.93418
+        ],
+        [
+          71.0,
+          128.0
+        ]
+      ]
+    }
+  ],
+  "old_critical_sections": {
+    "lower_root": {
+      "v6": {
+        "axis": 2,
+        "at_mm": 64.1,
+        "plane_axes": [
+          0,
+          1
+        ],
+        "area_mm2": 52.45708410230148,
+        "centroid_plane_mm": [
+          -57.442864487207146,
+          8.500001017045141
+        ],
+        "I_first_coordinate_mm4": 751.815386312519,
+        "I_second_coordinate_mm4": 69.94278342470943,
+        "S_second_coordinate_min_mm3": 34.971373928621745,
+        "S_first_coordinate_min_mm3": 114.65570159380616,
+        "bounds_plane_mm": [
+          [
+            -64.0,
+            6.5
+          ],
+          [
+            -50.88570792314899,
+            10.5
+          ]
+        ],
+        "loops": 1,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "v7": {
+        "axis": 2,
+        "at_mm": 64.1,
+        "plane_axes": [
+          0,
+          1
+        ],
+        "area_mm2": 52.45708410230148,
+        "centroid_plane_mm": [
+          -57.44286448720715,
+          8.50000101704514
+        ],
+        "I_first_coordinate_mm4": 751.8153863124317,
+        "I_second_coordinate_mm4": 69.94278342471216,
+        "S_second_coordinate_min_mm3": 34.97137392862314,
+        "S_first_coordinate_min_mm3": 114.65570159379271,
+        "bounds_plane_mm": [
+          [
+            -64.0,
+            6.5
+          ],
+          [
+            -50.88570792314899,
+            10.5
+          ]
+        ],
+        "loops": 1,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "same_local_geometry": true
+    },
+    "rear_root": {
+      "v6": {
+        "axis": 2,
+        "at_mm": 61.5,
+        "plane_axes": [
+          0,
+          1
+        ],
+        "area_mm2": 139.89728592927258,
+        "centroid_plane_mm": [
+          -89.02213665426079,
+          90.99999999194382
+        ],
+        "I_first_coordinate_mm4": 6337.881580172805,
+        "I_second_coordinate_mm4": 419.6918557418976,
+        "S_second_coordinate_min_mm3": 139.89728487162014,
+        "S_first_coordinate_min_mm3": 543.6458472262888,
+        "bounds_plane_mm": [
+          [
+            -100.68024388070063,
+            88.0
+          ],
+          [
+            -77.36402949348825,
+            94.0
+          ]
+        ],
+        "loops": 1,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "v7": {
+        "axis": 2,
+        "at_mm": 61.5,
+        "plane_axes": [
+          0,
+          1
+        ],
+        "area_mm2": 139.89728592927258,
+        "centroid_plane_mm": [
+          -89.02213665426073,
+          90.99999999194374
+        ],
+        "I_first_coordinate_mm4": 6337.881580173736,
+        "I_second_coordinate_mm4": 419.69185574306175,
+        "S_second_coordinate_min_mm3": 139.8972848720042,
+        "S_first_coordinate_min_mm3": 543.645847226366,
+        "bounds_plane_mm": [
+          [
+            -100.68024388070063,
+            88.0
+          ],
+          [
+            -77.36402949348825,
+            94.0
+          ]
+        ],
+        "loops": 1,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "same_local_geometry": true
+    },
+    "main_rails_at_minus75": {
+      "v6": {
+        "axis": 0,
+        "at_mm": -75.25,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 320.0,
+        "centroid_plane_mm": [
+          -1.7053025658242404e-14,
+          54.999999999999986
+        ],
+        "I_first_coordinate_mm4": 1574826.6666666667,
+        "I_second_coordinate_mm4": 2666.666666666977,
+        "S_second_coordinate_min_mm3": 533.3333333333939,
+        "S_first_coordinate_min_mm3": 20190.08547008547,
+        "bounds_plane_mm": [
+          [
+            -78.0,
+            50.0
+          ],
+          [
+            78.0,
+            60.0
+          ]
+        ],
+        "loops": 2,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "v7": {
+        "axis": 0,
+        "at_mm": -75.25,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 320.0,
+        "centroid_plane_mm": [
+          1.7053025658242404e-14,
+          55.000000000000014
+        ],
+        "I_first_coordinate_mm4": 1574826.6666666674,
+        "I_second_coordinate_mm4": 2666.666666666046,
+        "S_second_coordinate_min_mm3": 533.3333333332076,
+        "S_first_coordinate_min_mm3": 20190.085470085476,
+        "bounds_plane_mm": [
+          [
+            -78.0,
+            50.0
+          ],
+          [
+            78.0,
+            60.0
+          ]
+        ],
+        "loops": 2,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "same_local_geometry": true
+    }
+  },
+  "rail_sections": {
+    "86.1": {
+      "pair": {
+        "axis": 0,
+        "at_mm": 86.1,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 1559.9999999999998,
+        "centroid_plane_mm": [
+          1.8219044506669238e-15,
+          55.0
+        ],
+        "I_first_coordinate_mm4": 3163679.9999999986,
+        "I_second_coordinate_mm4": 13000.0,
+        "S_second_coordinate_min_mm3": 2600.0,
+        "S_first_coordinate_min_mm3": 40559.999999999985,
+        "bounds_plane_mm": [
+          [
+            -78.0,
+            50.0
+          ],
+          [
+            78.0,
+            60.0
+          ]
+        ],
+        "loops": 1,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      }
+    },
+    "87.1": {
+      "pair": {
+        "axis": 0,
+        "at_mm": 87.1,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 320.0,
+        "centroid_plane_mm": [
+          -8.526512829121202e-15,
+          55.000000000000014
+        ],
+        "I_first_coordinate_mm4": 744106.6666666666,
+        "I_second_coordinate_mm4": 2666.666666665813,
+        "S_second_coordinate_min_mm3": 533.333333333161,
+        "S_first_coordinate_min_mm3": 13287.619047619046,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 2,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "positive_rail": {
+        "axis": 0,
+        "at_mm": 87.1,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 160.0,
+        "centroid_plane_mm": [
+          47.999999999999986,
+          55.000000000000014
+        ],
+        "I_first_coordinate_mm4": 3413.3333333334886,
+        "I_second_coordinate_mm4": 1333.3333333329647,
+        "S_second_coordinate_min_mm3": 266.66666666659216,
+        "S_first_coordinate_min_mm3": 426.66666666668533,
+        "bounds_plane_mm": [
+          [
+            40.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 1,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "negative_rail": {
+        "axis": 0,
+        "at_mm": 87.1,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 160.0,
+        "centroid_plane_mm": [
+          -48.0,
+          55.000000000000014
+        ],
+        "I_first_coordinate_mm4": 3413.333333333314,
+        "I_second_coordinate_mm4": 1333.33333333279,
+        "S_second_coordinate_min_mm3": 266.66666666655726,
+        "S_first_coordinate_min_mm3": 426.66666666666424,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            -40.0,
+            60.0
+          ]
+        ],
+        "loops": 1,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      }
+    },
+    "95.9": {
+      "pair": {
+        "axis": 0,
+        "at_mm": 95.9,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 238.454079083941,
+        "centroid_plane_mm": [
+          5.2055267342804506e-05,
+          55.20950903316506
+        ],
+        "I_first_coordinate_mm4": 556085.1238891014,
+        "I_second_coordinate_mm4": 1906.7090201997198,
+        "S_second_coordinate_min_mm3": 366.0055118555557,
+        "S_first_coordinate_min_mm3": 9930.082267428827,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 4,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "positive_rail": {
+        "axis": 0,
+        "at_mm": 95.9,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 119.22716884187503,
+        "centroid_plane_mm": [
+          47.99999999999999,
+          55.209511306318035
+        ],
+        "I_first_coordinate_mm4": 3343.4630849648383,
+        "I_second_coordinate_mm4": 953.3550510044442,
+        "S_second_coordinate_min_mm3": 183.00277990532936,
+        "S_first_coordinate_min_mm3": 417.9328856206044,
+        "bounds_plane_mm": [
+          [
+            40.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 2,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "negative_rail": {
+        "axis": 0,
+        "at_mm": 95.9,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 119.22691024206597,
+        "centroid_plane_mm": [
+          -47.999999999999986,
+          55.20950676000716
+        ],
+        "I_first_coordinate_mm4": 3343.462595382938,
+        "I_second_coordinate_mm4": 953.353969193995,
+        "S_second_coordinate_min_mm3": 183.0027319501328,
+        "S_first_coordinate_min_mm3": 417.93282442286653,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            -40.0,
+            60.0
+          ]
+        ],
+        "loops": 2,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      }
+    },
+    "96": {
+      "pair": {
+        "axis": 0,
+        "at_mm": 96,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 238.08005859375044,
+        "centroid_plane_mm": [
+          -1.9842573772471623e-05,
+          55.20756023888106
+        ],
+        "I_first_coordinate_mm4": 555222.3081146464,
+        "I_second_coordinate_mm4": 1904.5613688720623,
+        "S_second_coordinate_min_mm3": 365.7300696499083,
+        "S_first_coordinate_min_mm3": 9914.680560390463,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 4,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "positive_rail": {
+        "axis": 0,
+        "at_mm": 96,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 119.03998008728013,
+        "centroid_plane_mm": [
+          48.000000000000014,
+          55.20756065459234
+        ],
+        "I_first_coordinate_mm4": 3342.9262930225814,
+        "I_second_coordinate_mm4": 952.2802009522566,
+        "S_second_coordinate_min_mm3": 182.86492738447095,
+        "S_first_coordinate_min_mm3": 417.86578662782193,
+        "bounds_plane_mm": [
+          [
+            40.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 2,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "negative_rail": {
+        "axis": 0,
+        "at_mm": 96,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 119.04007850647031,
+        "centroid_plane_mm": [
+          -47.99999999999999,
+          55.20755982317012
+        ],
+        "I_first_coordinate_mm4": 3342.9268217163044,
+        "I_second_coordinate_mm4": 952.2811679197475,
+        "S_second_coordinate_min_mm3": 182.86514226543107,
+        "S_first_coordinate_min_mm3": 417.86585271453765,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            -40.0,
+            60.0
+          ]
+        ],
+        "loops": 2,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      }
+    },
+    "108": {
+      "pair": {
+        "axis": 0,
+        "at_mm": 108,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 320.0,
+        "centroid_plane_mm": [
+          -2.842170943040401e-15,
+          55.0
+        ],
+        "I_first_coordinate_mm4": 744106.6666666667,
+        "I_second_coordinate_mm4": 2666.6666666668607,
+        "S_second_coordinate_min_mm3": 533.3333333333721,
+        "S_first_coordinate_min_mm3": 13287.61904761905,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 2,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "positive_rail": {
+        "axis": 0,
+        "at_mm": 108,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 160.0,
+        "centroid_plane_mm": [
+          47.99999999999999,
+          55.0
+        ],
+        "I_first_coordinate_mm4": 3413.3333333335468,
+        "I_second_coordinate_mm4": 1333.3333333334303,
+        "S_second_coordinate_min_mm3": 266.66666666668607,
+        "S_first_coordinate_min_mm3": 426.66666666669295,
+        "bounds_plane_mm": [
+          [
+            40.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 1,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "negative_rail": {
+        "axis": 0,
+        "at_mm": 108,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 160.0,
+        "centroid_plane_mm": [
+          -48.0,
+          55.0
+        ],
+        "I_first_coordinate_mm4": 3413.333333333314,
+        "I_second_coordinate_mm4": 1333.3333333334303,
+        "S_second_coordinate_min_mm3": 266.66666666668607,
+        "S_first_coordinate_min_mm3": 426.66666666666424,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            -40.0,
+            60.0
+          ]
+        ],
+        "loops": 1,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      }
+    },
+    "119.9": {
+      "pair": {
+        "axis": 0,
+        "at_mm": 119.9,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 238.454079083941,
+        "centroid_plane_mm": [
+          5.205526733708331e-05,
+          55.20950903316507
+        ],
+        "I_first_coordinate_mm4": 556085.1238891013,
+        "I_second_coordinate_mm4": 1906.7090201993706,
+        "S_second_coordinate_min_mm3": 366.0055118554882,
+        "S_first_coordinate_min_mm3": 9930.082267428825,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 4,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "positive_rail": {
+        "axis": 0,
+        "at_mm": 119.9,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 119.22716884187503,
+        "centroid_plane_mm": [
+          48.0,
+          55.20951130631805
+        ],
+        "I_first_coordinate_mm4": 3343.4630849646055,
+        "I_second_coordinate_mm4": 953.3550510042696,
+        "S_second_coordinate_min_mm3": 183.00277990529534,
+        "S_first_coordinate_min_mm3": 417.9328856205757,
+        "bounds_plane_mm": [
+          [
+            40.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 2,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "negative_rail": {
+        "axis": 0,
+        "at_mm": 119.9,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 119.22691024206597,
+        "centroid_plane_mm": [
+          -48.0,
+          55.20950676000715
+        ],
+        "I_first_coordinate_mm4": 3343.4625953827635,
+        "I_second_coordinate_mm4": 953.3539691939368,
+        "S_second_coordinate_min_mm3": 183.0027319501219,
+        "S_first_coordinate_min_mm3": 417.93282442284544,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            -40.0,
+            60.0
+          ]
+        ],
+        "loops": 2,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      }
+    },
+    "120": {
+      "pair": {
+        "axis": 0,
+        "at_mm": 120,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 238.08005859375044,
+        "centroid_plane_mm": [
+          -1.9842573780111867e-05,
+          55.207560238881044
+        ],
+        "I_first_coordinate_mm4": 555222.3081146465,
+        "I_second_coordinate_mm4": 1904.5613688724115,
+        "S_second_coordinate_min_mm3": 365.7300696499763,
+        "S_first_coordinate_min_mm3": 9914.680560390463,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 4,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "positive_rail": {
+        "axis": 0,
+        "at_mm": 120,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 119.03998008728013,
+        "centroid_plane_mm": [
+          48.0,
+          55.20756065459234
+        ],
+        "I_first_coordinate_mm4": 3342.926293022814,
+        "I_second_coordinate_mm4": 952.2802009522566,
+        "S_second_coordinate_min_mm3": 182.86492738447095,
+        "S_first_coordinate_min_mm3": 417.8657866278518,
+        "bounds_plane_mm": [
+          [
+            40.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 2,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      },
+      "negative_rail": {
+        "axis": 0,
+        "at_mm": 120,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 119.04007850647031,
+        "centroid_plane_mm": [
+          -48.0,
+          55.20755982317009
+        ],
+        "I_first_coordinate_mm4": 3342.9268217163626,
+        "I_second_coordinate_mm4": 952.281167920155,
+        "S_second_coordinate_min_mm3": 182.86514226551057,
+        "S_first_coordinate_min_mm3": 417.8658527145453,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            -40.0,
+            60.0
+          ]
+        ],
+        "loops": 2,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      }
+    },
+    "123.1": {
+      "pair": {
+        "axis": 0,
+        "at_mm": 123.1,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 714.9992205661306,
+        "centroid_plane_mm": [
+          -4.4160684735672543e-07,
+          56.42343199471737
+        ],
+        "I_first_coordinate_mm4": 945917.8943883426,
+        "I_second_coordinate_mm4": 4484.771114818286,
+        "S_second_coordinate_min_mm3": 698.1892419047267,
+        "S_first_coordinate_min_mm3": 16891.390838017654,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 1,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      }
+    },
+    "127.8": {
+      "pair": {
+        "axis": 0,
+        "at_mm": 127.8,
+        "plane_axes": [
+          1,
+          2
+        ],
+        "area_mm2": 719.9999999999998,
+        "centroid_plane_mm": [
+          -5.263279524148892e-17,
+          56.388888888888864
+        ],
+        "I_first_coordinate_mm4": 957440.0,
+        "I_second_coordinate_mm4": 4611.11111111287,
+        "S_second_coordinate_min_mm3": 721.7391304350607,
+        "S_first_coordinate_min_mm3": 17097.14285714286,
+        "bounds_plane_mm": [
+          [
+            -56.0,
+            50.0
+          ],
+          [
+            56.0,
+            60.0
+          ]
+        ],
+        "loops": 1,
+        "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+      }
+    }
+  },
+  "post_horizontal_sections": {
+    "63.9": {
+      "axis": 2,
+      "at_mm": 63.9,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 1180.0965975116383,
+      "centroid_plane_mm": [
+        109.03042420605772,
+        5.048541142818501e-07
+      ],
+      "I_first_coordinate_mm4": 141092.60182349198,
+      "I_second_coordinate_mm4": 2744858.248686589,
+      "S_second_coordinate_min_mm3": 49015.32542751786,
+      "S_first_coordinate_min_mm3": 7414.054479068298,
+      "bounds_plane_mm": [
+        [
+          90.0,
+          -56.0
+        ],
+        [
+          128.0,
+          56.0
+        ]
+      ],
+      "loops": 6,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "64.1": {
+      "axis": 2,
+      "at_mm": 64.1,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 156.0,
+      "centroid_plane_mm": [
+        115.00000000000004,
+        0.0
+      ],
+      "I_first_coordinate_mm4": 8787.999999996508,
+      "I_second_coordinate_mm4": 268788.0,
+      "S_second_coordinate_min_mm3": 6250.883720930233,
+      "S_first_coordinate_min_mm3": 675.9999999997291,
+      "bounds_plane_mm": [
+        [
+          102.0,
+          -43.0
+        ],
+        [
+          128.0,
+          43.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "65.9": {
+      "axis": 2,
+      "at_mm": 65.9,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 156.0,
+      "centroid_plane_mm": [
+        115.0,
+        0.0
+      ],
+      "I_first_coordinate_mm4": 8787.999999998603,
+      "I_second_coordinate_mm4": 268788.0,
+      "S_second_coordinate_min_mm3": 6250.883720930233,
+      "S_first_coordinate_min_mm3": 675.9999999998926,
+      "bounds_plane_mm": [
+        [
+          102.0,
+          -43.0
+        ],
+        [
+          128.0,
+          43.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "66.1": {
+      "axis": 2,
+      "at_mm": 66.1,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 1716.0000000000002,
+      "centroid_plane_mm": [
+        115.0,
+        -2.9260889662226345e-16
+      ],
+      "I_first_coordinate_mm4": 108627.99999999255,
+      "I_second_coordinate_mm4": 1348828.0000000002,
+      "S_second_coordinate_min_mm3": 31368.09302325582,
+      "S_first_coordinate_min_mm3": 8355.999999999427,
+      "bounds_plane_mm": [
+        [
+          102.0,
+          -43.0
+        ],
+        [
+          128.0,
+          43.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "71.9": {
+      "axis": 2,
+      "at_mm": 71.9,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 1716.0,
+      "centroid_plane_mm": [
+        115.00000000000001,
+        -1.0600171349334828e-15
+      ],
+      "I_first_coordinate_mm4": 108627.99999999255,
+      "I_second_coordinate_mm4": 1348828.0,
+      "S_second_coordinate_min_mm3": 31368.093023255813,
+      "S_first_coordinate_min_mm3": 8355.999999999418,
+      "bounds_plane_mm": [
+        [
+          102.0,
+          -43.0
+        ],
+        [
+          128.0,
+          43.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "72.1": {
+      "axis": 2,
+      "at_mm": 72.1,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 467.9999999999999,
+      "centroid_plane_mm": [
+        114.99999999999999,
+        6.477882491260174e-16
+      ],
+      "I_first_coordinate_mm4": 38324.000000003725,
+      "I_second_coordinate_mm4": 310492.0000000001,
+      "S_second_coordinate_min_mm3": 7220.744186046514,
+      "S_first_coordinate_min_mm3": 2948.0000000002833,
+      "bounds_plane_mm": [
+        [
+          102.0,
+          -43.0
+        ],
+        [
+          128.0,
+          43.0
+        ]
+      ],
+      "loops": 4,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "72.3": {
+      "axis": 2,
+      "at_mm": 72.3,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 311.9999999999998,
+      "centroid_plane_mm": [
+        115.00000000000011,
+        1.943364747378053e-15
+      ],
+      "I_first_coordinate_mm4": 29535.99999999581,
+      "I_second_coordinate_mm4": 41704.000000000015,
+      "S_second_coordinate_min_mm3": 2606.5000000000005,
+      "S_first_coordinate_min_mm3": 2271.9999999996576,
+      "bounds_plane_mm": [
+        [
+          102.0,
+          -16.0
+        ],
+        [
+          128.0,
+          16.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "80": {
+      "axis": 2,
+      "at_mm": 80,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 312.0000000000002,
+      "centroid_plane_mm": [
+        114.99999999999996,
+        -2.9150471210670756e-15
+      ],
+      "I_first_coordinate_mm4": 29535.999999997206,
+      "I_second_coordinate_mm4": 41704.0,
+      "S_second_coordinate_min_mm3": 2606.4999999999995,
+      "S_first_coordinate_min_mm3": 2271.9999999997776,
+      "bounds_plane_mm": [
+        [
+          102.0,
+          -16.0
+        ],
+        [
+          128.0,
+          16.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "100": {
+      "axis": 2,
+      "at_mm": 100,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 312.0,
+      "centroid_plane_mm": [
+        115.00000000000003,
+        -1.9433647473780516e-15
+      ],
+      "I_first_coordinate_mm4": 29536.0,
+      "I_second_coordinate_mm4": 41704.0,
+      "S_second_coordinate_min_mm3": 2606.4999999999995,
+      "S_first_coordinate_min_mm3": 2271.999999999995,
+      "bounds_plane_mm": [
+        [
+          102.0,
+          -16.0
+        ],
+        [
+          128.0,
+          16.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "130": {
+      "axis": 2,
+      "at_mm": 130,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 312.0,
+      "centroid_plane_mm": [
+        115.0,
+        0.0
+      ],
+      "I_first_coordinate_mm4": 29535.999999997206,
+      "I_second_coordinate_mm4": 41704.000000000015,
+      "S_second_coordinate_min_mm3": 2606.500000000001,
+      "S_first_coordinate_min_mm3": 2271.999999999785,
+      "bounds_plane_mm": [
+        [
+          102.0,
+          -16.0
+        ],
+        [
+          128.0,
+          16.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "137.9": {
+      "axis": 2,
+      "at_mm": 137.9,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 312.0,
+      "centroid_plane_mm": [
+        114.99999999999986,
+        -9.716823736890258e-16
+      ],
+      "I_first_coordinate_mm4": 29536.000000009313,
+      "I_second_coordinate_mm4": 41703.999999999985,
+      "S_second_coordinate_min_mm3": 2606.499999999999,
+      "S_first_coordinate_min_mm3": 2272.0000000006917,
+      "bounds_plane_mm": [
+        [
+          102.0,
+          -16.0
+        ],
+        [
+          128.0,
+          16.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "138.1": {
+      "axis": 2,
+      "at_mm": 138.1,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 632.0000000000007,
+      "centroid_plane_mm": [
+        114.99999999999983,
+        3.1179934396223768e-15
+      ],
+      "I_first_coordinate_mm4": 107082.66666668374,
+      "I_second_coordinate_mm4": 69010.66666666669,
+      "S_second_coordinate_min_mm3": 4313.166666666667,
+      "S_first_coordinate_min_mm3": 5949.03703703793,
+      "bounds_plane_mm": [
+        [
+          97.0,
+          -16.0
+        ],
+        [
+          133.0,
+          16.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "142.1": {
+      "axis": 2,
+      "at_mm": 142.1,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 3317.24852775612,
+      "centroid_plane_mm": [
+        115.00000002697253,
+        2.2494173561175414e-06
+      ],
+      "I_first_coordinate_mm4": 1440493.3139251694,
+      "I_second_coordinate_mm4": 1492722.1346302638,
+      "S_second_coordinate_min_mm3": 42649.20110555459,
+      "S_first_coordinate_min_mm3": 41156.951794716064,
+      "bounds_plane_mm": [
+        [
+          80.0,
+          -35.0
+        ],
+        [
+          150.0,
+          35.0
+        ]
+      ],
+      "loops": 15,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    }
+  },
+  "bridge_vertical_sections": {
+    "0:103.1": {
+      "axis": 0,
+      "at_mm": 103.1,
+      "plane_axes": [
+        1,
+        2
+      ],
+      "area_mm2": 3002.3999423980713,
+      "centroid_plane_mm": [
+        2.795208549236136e-07,
+        99.63010845818921
+      ],
+      "I_first_coordinate_mm4": 889787.3808938089,
+      "I_second_coordinate_mm4": 1916702.4235854112,
+      "S_second_coordinate_min_mm3": 42246.13192692046,
+      "S_first_coordinate_min_mm3": 15889.060293794379,
+      "bounds_plane_mm": [
+        [
+          -56.0,
+          60.0
+        ],
+        [
+          56.0,
+          145.0
+        ]
+      ],
+      "loops": 7,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "0:115": {
+      "axis": 0,
+      "at_mm": 115,
+      "plane_axes": [
+        1,
+        2
+      ],
+      "area_mm2": 1129.2000217437749,
+      "centroid_plane_mm": [
+        7.432105780892729e-07,
+        95.98345828187843
+      ],
+      "I_first_coordinate_mm4": 803166.18917221,
+      "I_second_coordinate_mm4": 1111393.1959081758,
+      "S_second_coordinate_min_mm3": 22673.839421382316,
+      "S_first_coordinate_min_mm3": 14342.253187730283,
+      "bounds_plane_mm": [
+        [
+          -56.0,
+          60.0
+        ],
+        [
+          56.0,
+          145.0
+        ]
+      ],
+      "loops": 3,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "0:126.9": {
+      "axis": 0,
+      "at_mm": 126.9,
+      "plane_axes": [
+        1,
+        2
+      ],
+      "area_mm2": 3002.3999423980704,
+      "centroid_plane_mm": [
+        2.7952085806643533e-07,
+        99.63010845818927
+      ],
+      "I_first_coordinate_mm4": 889787.3808938087,
+      "I_second_coordinate_mm4": 1916702.4235853814,
+      "S_second_coordinate_min_mm3": 42246.13192691986,
+      "S_first_coordinate_min_mm3": 15889.060293794373,
+      "bounds_plane_mm": [
+        [
+          -56.0,
+          60.0
+        ],
+        [
+          56.0,
+          145.0
+        ]
+      ],
+      "loops": 7,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "1:0": {
+      "axis": 1,
+      "at_mm": 0,
+      "plane_axes": [
+        0,
+        2
+      ],
+      "area_mm2": 706.0,
+      "centroid_plane_mm": [
+        114.99999999999996,
+        117.78895184135978
+      ],
+      "I_first_coordinate_mm4": 156091.33333334513,
+      "I_second_coordinate_mm4": 464955.8871576935,
+      "S_second_coordinate_min_mm3": 8977.897227616213,
+      "S_first_coordinate_min_mm3": 4459.752380952713,
+      "bounds_plane_mm": [
+        [
+          80.0,
+          66.0
+        ],
+        [
+          150.0,
+          145.0
+        ]
+      ],
+      "loops": 1,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "1:15": {
+      "axis": 1,
+      "at_mm": 15,
+      "plane_axes": [
+        0,
+        2
+      ],
+      "area_mm2": 2087.199920654297,
+      "centroid_plane_mm": [
+        115.0,
+        106.03388133881468
+      ],
+      "I_first_coordinate_mm4": 158990.9217224121,
+      "I_second_coordinate_mm4": 1104948.209364593,
+      "S_second_coordinate_min_mm3": 27600.32683349379,
+      "S_first_coordinate_min_mm3": 4542.597763497489,
+      "bounds_plane_mm": [
+        [
+          80.0,
+          66.0
+        ],
+        [
+          150.0,
+          145.0
+        ]
+      ],
+      "loops": 3,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "1:30": {
+      "axis": 1,
+      "at_mm": 30,
+      "plane_axes": [
+        0,
+        2
+      ],
+      "area_mm2": 366.0,
+      "centroid_plane_mm": [
+        114.99999999999991,
+        111.7459016393442
+      ],
+      "I_first_coordinate_mm4": 94538.00000000466,
+      "I_second_coordinate_mm4": 497418.36885246634,
+      "S_second_coordinate_min_mm3": 10873.506719226121,
+      "S_first_coordinate_min_mm3": 2701.085714285841,
+      "bounds_plane_mm": [
+        [
+          80.0,
+          66.0
+        ],
+        [
+          150.0,
+          145.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "1:41.5": {
+      "axis": 1,
+      "at_mm": 41.5,
+      "plane_axes": [
+        0,
+        2
+      ],
+      "area_mm2": 365.19999504089355,
+      "centroid_plane_mm": [
+        112.50273819171912,
+        65.56111710590655
+      ],
+      "I_first_coordinate_mm4": 33495.43028481584,
+      "I_second_coordinate_mm4": 4699.1649789460935,
+      "S_second_coordinate_min_mm3": 707.824673053615,
+      "S_first_coordinate_min_mm3": 1488.504643276789,
+      "bounds_plane_mm": [
+        [
+          90.0,
+          60.0
+        ],
+        [
+          128.0,
+          72.19999980926514
+        ]
+      ],
+      "loops": 1,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    }
+  },
+  "v6_post_comparison": {
+    "64.1": {
+      "axis": 2,
+      "at_mm": 64.1,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 60.11133933001406,
+      "centroid_plane_mm": [
+        82.75695870812595,
+        -9.456355405547527e-15
+      ],
+      "I_first_coordinate_mm4": 282.81861654209206,
+      "I_second_coordinate_mm4": 11861.97096112278,
+      "S_second_coordinate_min_mm3": 741.3731850701733,
+      "S_first_coordinate_min_mm3": 75.27860658419851,
+      "bounds_plane_mm": [
+        [
+          79.0,
+          -16.0
+        ],
+        [
+          86.51391741625177,
+          16.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "80": {
+      "axis": 2,
+      "at_mm": 80,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 119.53553761427838,
+      "centroid_plane_mm": [
+        86.47097110089241,
+        2.853214365968676e-15
+      ],
+      "I_first_coordinate_mm4": 2223.9749815767864,
+      "I_second_coordinate_mm4": 23588.3460892176,
+      "S_second_coordinate_min_mm3": 1474.2716305760998,
+      "S_first_coordinate_min_mm3": 297.6821823485746,
+      "bounds_plane_mm": [
+        [
+          79.0,
+          -16.0
+        ],
+        [
+          93.9419422017848,
+          16.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "100": {
+      "axis": 2,
+      "at_mm": 100,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 194.28295683976785,
+      "centroid_plane_mm": [
+        91.1426848024855,
+        1.170322292504305e-15
+      ],
+      "I_first_coordinate_mm4": 9548.67019674601,
+      "I_second_coordinate_mm4": 38338.50348304753,
+      "S_second_coordinate_min_mm3": 2396.1564676904704,
+      "S_first_coordinate_min_mm3": 786.372235800066,
+      "bounds_plane_mm": [
+        [
+          79.0,
+          -16.0
+        ],
+        [
+          103.285369604971,
+          16.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "130": {
+      "axis": 2,
+      "at_mm": 130,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 306.4040856780025,
+      "centroid_plane_mm": [
+        98.15025535487516,
+        -2.9682851642151686e-15
+      ],
+      "I_first_coordinate_mm4": 37456.089663362596,
+      "I_second_coordinate_mm4": 60463.73957379248,
+      "S_second_coordinate_min_mm3": 3778.983723362029,
+      "S_first_coordinate_min_mm3": 1955.9054941701993,
+      "bounds_plane_mm": [
+        [
+          79.0,
+          -16.0
+        ],
+        [
+          117.3005107097503,
+          16.0
+        ]
+      ],
+      "loops": 2,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    }
+  },
+  "unit_device_load": {
+    "old_device_gravity_Nm_per_kg": 0.3334261,
+    "v7_device_gravity_Nm_per_kg": 0.06864655,
+    "group_midpoint_x_mm": 108,
+    "device_axis_x_mm": 115,
+    "fore_aft_rows_mm": [
+      96,
+      120
+    ],
+    "fore_aft_pitch_mm": 24,
+    "transverse_pitch_mm": 96,
+    "height_mm": 105,
+    "horizontal_force_Nm_per_N": 0.105,
+    "not_a_safe_acceleration_or_capacity_limit": true
+  },
+  "local_separate_load_paths": {
+    "one_riser_z64p1": {
+      "axis": 2,
+      "at_mm": 64.1,
+      "plane_axes": [
+        0,
+        1
+      ],
+      "area_mm2": 78.0,
+      "centroid_plane_mm": [
+        115.0,
+        41.5
+      ],
+      "I_first_coordinate_mm4": 4393.999999998719,
+      "I_second_coordinate_mm4": 58.5,
+      "S_second_coordinate_min_mm3": 39.0,
+      "S_first_coordinate_min_mm3": 337.9999999999015,
+      "bounds_plane_mm": [
+        [
+          102.0,
+          40.0
+        ],
+        [
+          128.0,
+          43.0
+        ]
+      ],
+      "loops": 1,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    },
+    "one_bridge_span_y30": {
+      "axis": 1,
+      "at_mm": 30,
+      "plane_axes": [
+        0,
+        2
+      ],
+      "area_mm2": 156.0,
+      "centroid_plane_mm": [
+        115.00000000000004,
+        69.00000000000003
+      ],
+      "I_first_coordinate_mm4": 8787.999999998137,
+      "I_second_coordinate_mm4": 467.9999999994179,
+      "S_second_coordinate_min_mm3": 155.9999999998045,
+      "S_first_coordinate_min_mm3": 675.9999999998545,
+      "bounds_plane_mm": [
+        [
+          102.0,
+          66.0
+        ],
+        [
+          128.0,
+          72.0
+        ]
+      ],
+      "loops": 1,
+      "status": "nominal_CAD_solid_section; actual sliced effective section unknown"
+    }
+  },
+  "installed_geometric_weights": {
+    "0": {
+      "entities": [
+        {
+          "name": "base",
+          "volume_mm3": 239987.4645999316,
+          "cg_mm": [
+            -18.487219135871264,
+            -0.025929839218691544,
+            56.72152300883216
+          ]
+        },
+        {
+          "name": "bucket",
+          "volume_mm3": 165598.74882986213,
+          "cg_mm": [
+            -24.542081756650248,
+            0.005484019401952078,
+            102.13137333725811
+          ]
+        },
+        {
+          "name": "lidar_bracket",
+          "volume_mm3": 48677.0275464358,
+          "cg_mm": [
+            114.42110877954035,
+            8.154254813019582e-07,
+            102.73739000856624
+          ]
+        },
+        {
+          "name": "camera_bracket",
+          "volume_mm3": 10888.532368716174,
+          "cg_mm": [
+            77.48309247641437,
+            4.0267307247246646e-05,
+            16.24269750885289
+          ]
+        },
+        {
+          "name": "side_frame_right",
+          "volume_mm3": 14313.612225290133,
+          "cg_mm": [
+            0.012412938981392568,
+            56.266521093758534,
+            38.31774900326799
+          ]
+        },
+        {
+          "name": "side_frame_left",
+          "volume_mm3": 14313.613298284361,
+          "cg_mm": [
+            0.01241277973323985,
+            -56.26651782157755,
+            38.31774536319855
+          ]
+        },
+        {
+          "name": "carrier_right",
+          "volume_mm3": 3149.3307406754134,
+          "cg_mm": [
+            -14.98035488881593,
+            38.720301224601165,
+            23.657168244870817
+          ]
+        },
+        {
+          "name": "carrier_left",
+          "volume_mm3": 3149.330623016001,
+          "cg_mm": [
+            -14.980354883854472,
+            -38.72030123618032,
+            23.65716823779679
+          ]
+        },
+        {
+          "name": "board_tray",
+          "volume_mm3": 4432.672145062511,
+          "cg_mm": [
+            -23.757796623587563,
+            5.311648605437688e-06,
+            21.71381003050402
+          ]
+        },
+        {
+          "name": "board_clip",
+          "volume_mm3": 447.7187678322868,
+          "cg_mm": [
+            -46.99999998365535,
+            30.948747393085046,
+            27.68377111966076
+          ]
+        },
+        {
+          "name": "board_clip",
+          "volume_mm3": 447.7187678322868,
+          "cg_mm": [
+            -46.99999998365535,
+            -30.948747393085046,
+            27.68377111966076
+          ]
+        },
+        {
+          "name": "board_clip",
+          "volume_mm3": 447.7187678322868,
+          "cg_mm": [
+            -2.9999999836553535,
+            30.948747393085046,
+            27.68377111966076
+          ]
+        },
+        {
+          "name": "board_clip",
+          "volume_mm3": 447.7187678322868,
+          "cg_mm": [
+            -18.999999983655353,
+            -30.948747393085046,
+            27.68377111966076
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            -29.000002401554326,
+            46.900000415899854,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            -29.000002401554326,
+            39.099999584100146,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            -29.000002401554326,
+            -46.900000415899854,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            -29.000002401554326,
+            -39.099999584100146,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            28.999997598445674,
+            46.900000415899854,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            28.999997598445674,
+            39.099999584100146,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            28.999997598445674,
+            -46.900000415899854,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            28.999997598445674,
+            -39.099999584100146,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "lower_shell",
+          "volume_mm3": 12418.021938244512,
+          "cg_mm": [
+            -17.169952964094207,
+            7.999207405852222,
+            68.86619798502906
+          ]
+        },
+        {
+          "name": "upper_shell",
+          "volume_mm3": 12301.006738077738,
+          "cg_mm": [
+            -17.751428366072687,
+            7.983946463120375,
+            78.95994982173426
+          ]
+        },
+        {
+          "name": "slider",
+          "volume_mm3": 12424.073191146868,
+          "cg_mm": [
+            6.338786120391262,
+            -0.08386826357190871,
+            75.31404669350293
+          ]
+        },
+        {
+          "name": "input_gear",
+          "volume_mm3": 1597.7672336575288,
+          "cg_mm": [
+            -35.99846669598821,
+            20.51089523082531,
+            72.44035849586805
+          ]
+        },
+        {
+          "name": "shaft_cap",
+          "volume_mm3": 355.4798167063363,
+          "cg_mm": [
+            -39.33795079970473,
+            22.460105458891924,
+            76.19436223837215
+          ]
+        },
+        {
+          "name": "screw",
+          "volume_mm3": 5148.817309689096,
+          "cg_mm": [
+            -13.614724746755591,
+            6.061201939506205e-09,
+            74.14031030992857
+          ]
+        },
+        {
+          "name": "printed_thrust_washer",
+          "volume_mm3": 40.29752733268,
+          "cg_mm": [
+            -42.36320104521128,
+            -2.938735876166579e-17,
+            72.44922346792876
+          ]
+        },
+        {
+          "name": "printed_thrust_washer",
+          "volume_mm3": 40.29752733268,
+          "cg_mm": [
+            -38.66958586446379,
+            -2.938735876166579e-17,
+            72.6664949491492
+          ]
+        },
+        {
+          "name": "rear_barrel",
+          "volume_mm3": 565.0531423477452,
+          "cg_mm": [
+            -107.00000000820535,
+            -83.72678427887521,
+            86.99999997863985
+          ]
+        },
+        {
+          "name": "rear_nut_cap",
+          "volume_mm3": 454.63833766905054,
+          "cg_mm": [
+            -106.90025499393197,
+            -75.76902561306669,
+            87.00000003028921
+          ]
+        },
+        {
+          "name": "rear_barrel",
+          "volume_mm3": 565.0531423477452,
+          "cg_mm": [
+            -107.00000000820535,
+            83.72678427887521,
+            86.99999997863985
+          ]
+        },
+        {
+          "name": "rear_nut_cap",
+          "volume_mm3": 454.63833766905054,
+          "cg_mm": [
+            -106.90025499393197,
+            75.76902561306669,
+            87.00000003028921
+          ]
+        },
+        {
+          "name": "lower_sleeve",
+          "volume_mm3": 266.4460024132274,
+          "cg_mm": [
+            -49.999999981155305,
+            -0.4133351492103332,
+            71.9999999811553
+          ]
+        },
+        {
+          "name": "upper_sleeve",
+          "volume_mm3": 304.7267659066108,
+          "cg_mm": [
+            35.00000001797429,
+            -0.41923635257348923,
+            76.99999998202571
+          ]
+        }
+      ],
+      "volume_mm3": 554087.7911935834,
+      "uniform_volume_geometric_cg_mm": [
+        -5.517535501459631,
+        0.4181766862265764,
+        73.32859359300681
+      ],
+      "actual_mass_kg": null
+    },
+    "40": {
+      "entities": [
+        {
+          "name": "base",
+          "volume_mm3": 239987.4645999316,
+          "cg_mm": [
+            -18.487219135871264,
+            -0.025929839218691544,
+            56.72152300883216
+          ]
+        },
+        {
+          "name": "bucket",
+          "volume_mm3": 165598.74882986213,
+          "cg_mm": [
+            -53.559829237253695,
+            0.005484019401952078,
+            151.59423262913612
+          ]
+        },
+        {
+          "name": "lidar_bracket",
+          "volume_mm3": 48677.0275464358,
+          "cg_mm": [
+            114.42110877954035,
+            8.154254813019582e-07,
+            102.73739000856624
+          ]
+        },
+        {
+          "name": "camera_bracket",
+          "volume_mm3": 10888.532368716174,
+          "cg_mm": [
+            77.48309247641437,
+            4.0267307247246646e-05,
+            16.24269750885289
+          ]
+        },
+        {
+          "name": "side_frame_right",
+          "volume_mm3": 14313.612225290133,
+          "cg_mm": [
+            0.012412938981392568,
+            56.266521093758534,
+            38.31774900326799
+          ]
+        },
+        {
+          "name": "side_frame_left",
+          "volume_mm3": 14313.613298284361,
+          "cg_mm": [
+            0.01241277973323985,
+            -56.26651782157755,
+            38.31774536319855
+          ]
+        },
+        {
+          "name": "carrier_right",
+          "volume_mm3": 3149.3307406754134,
+          "cg_mm": [
+            -14.98035488881593,
+            38.720301224601165,
+            23.657168244870817
+          ]
+        },
+        {
+          "name": "carrier_left",
+          "volume_mm3": 3149.330623016001,
+          "cg_mm": [
+            -14.980354883854472,
+            -38.72030123618032,
+            23.65716823779679
+          ]
+        },
+        {
+          "name": "board_tray",
+          "volume_mm3": 4432.672145062511,
+          "cg_mm": [
+            -23.757796623587563,
+            5.311648605437688e-06,
+            21.71381003050402
+          ]
+        },
+        {
+          "name": "board_clip",
+          "volume_mm3": 447.7187678322868,
+          "cg_mm": [
+            -46.99999998365535,
+            30.948747393085046,
+            27.68377111966076
+          ]
+        },
+        {
+          "name": "board_clip",
+          "volume_mm3": 447.7187678322868,
+          "cg_mm": [
+            -46.99999998365535,
+            -30.948747393085046,
+            27.68377111966076
+          ]
+        },
+        {
+          "name": "board_clip",
+          "volume_mm3": 447.7187678322868,
+          "cg_mm": [
+            -2.9999999836553535,
+            30.948747393085046,
+            27.68377111966076
+          ]
+        },
+        {
+          "name": "board_clip",
+          "volume_mm3": 447.7187678322868,
+          "cg_mm": [
+            -18.999999983655353,
+            -30.948747393085046,
+            27.68377111966076
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            -29.000002401554326,
+            46.900000415899854,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            -29.000002401554326,
+            39.099999584100146,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            -29.000002401554326,
+            -46.900000415899854,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            -29.000002401554326,
+            -39.099999584100146,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            28.999997598445674,
+            46.900000415899854,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            28.999997598445674,
+            39.099999584100146,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            28.999997598445674,
+            -46.900000415899854,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "liner_d7",
+          "volume_mm3": 106.28334180490386,
+          "cg_mm": [
+            28.999997598445674,
+            -39.099999584100146,
+            26.999999999999996
+          ]
+        },
+        {
+          "name": "lower_shell",
+          "volume_mm3": 12418.021938244512,
+          "cg_mm": [
+            -29.08053257008329,
+            7.999207405852222,
+            97.49526595071086
+          ]
+        },
+        {
+          "name": "upper_shell",
+          "volume_mm3": 12301.006738077738,
+          "cg_mm": [
+            -37.78125616349925,
+            7.983946463120375,
+            102.64495999357113
+          ]
+        },
+        {
+          "name": "slider",
+          "volume_mm3": 12424.073191146868,
+          "cg_mm": [
+            -6.387448914913183,
+            -0.08386826357190871,
+            145.8902387168814
+          ]
+        },
+        {
+          "name": "input_gear",
+          "volume_mm3": 1597.7672336575288,
+          "cg_mm": [
+            -42.61694600540031,
+            19.44094687493751,
+            83.90276596935762
+          ]
+        },
+        {
+          "name": "shaft_cap",
+          "volume_mm3": 355.4798167063363,
+          "cg_mm": [
+            -41.27108704059317,
+            22.231842400362652,
+            79.49326662091455
+          ]
+        },
+        {
+          "name": "screw",
+          "volume_mm3": 5148.817309689096,
+          "cg_mm": [
+            -31.473448790010053,
+            -3.3278578474327542e-09,
+            103.38847055434155
+          ]
+        },
+        {
+          "name": "printed_thrust_washer",
+          "volume_mm3": 40.29752733268,
+          "cg_mm": [
+            -46.11151637674309,
+            -2.938735876166579e-17,
+            78.58803423728679
+          ]
+        },
+        {
+          "name": "printed_thrust_washer",
+          "volume_mm3": 40.29752733268,
+          "cg_mm": [
+            -44.23081187922014,
+            -2.938735876166579e-17,
+            81.77440373767386
+          ]
+        },
+        {
+          "name": "rear_barrel",
+          "volume_mm3": 565.0531423477452,
+          "cg_mm": [
+            -107.00000000820535,
+            -83.72678427887521,
+            86.99999997863985
+          ]
+        },
+        {
+          "name": "rear_nut_cap",
+          "volume_mm3": 454.63833766905054,
+          "cg_mm": [
+            -106.90025499393197,
+            -75.76902561306669,
+            87.00000003028921
+          ]
+        },
+        {
+          "name": "rear_barrel",
+          "volume_mm3": 565.0531423477452,
+          "cg_mm": [
+            -107.00000000820535,
+            83.72678427887521,
+            86.99999997863985
+          ]
+        },
+        {
+          "name": "rear_nut_cap",
+          "volume_mm3": 454.63833766905054,
+          "cg_mm": [
+            -106.90025499393197,
+            75.76902561306669,
+            87.00000003028921
+          ]
+        },
+        {
+          "name": "lower_sleeve",
+          "volume_mm3": 266.4460024132274,
+          "cg_mm": [
+            -49.999999981155305,
+            -0.4133351492103332,
+            71.9999999811553
+          ]
+        },
+        {
+          "name": "upper_sleeve",
+          "volume_mm3": 304.7267659066108,
+          "cg_mm": [
+            8.206187045083015,
+            -0.41923635257348923,
+            170.61539614208337
+          ]
+        }
+      ],
+      "volume_mm3": 554087.7911935834,
+      "uniform_volume_geometric_cg_mm": [
+        -15.388643574754846,
+        0.4149449395399452,
+        91.22091917325324
+      ],
+      "actual_mass_kg": null
+    }
+  },
+  "geometric_cg_change": {
+    "0": {
+      "v6_geometric_cg_mm": [
+        -13.80038671561807,
+        0.4442395637165613,
+        73.82336549940285
+      ],
+      "v7_geometric_cg_mm": [
+        -5.517535501459631,
+        0.4181766862265764,
+        73.32859359300681
+      ]
+    },
+    "40": {
+      "v6_geometric_cg_mm": [
+        -24.286730563542744,
+        0.4408063922089889,
+        92.8308646454281
+      ],
+      "v7_geometric_cg_mm": [
+        -15.388643574754846,
+        0.4149449395399452,
+        91.22091917325324
+      ]
+    }
+  },
+  "v6_cargo_statics_reference_sha256": "b243fee1ee3dfd13d106c122368f699a2a08d3ed2ff94c7960aeb9978cf0f203",
+  "not_proven": [
+    "PETG effective sliced stiffness/strength/creep",
+    "racking and joint preload",
+    "real lidar mass/retention",
+    "N20 loaded force/power-off holding",
+    "real chassis mass distribution/contact and 500g stability"
+  ],
+  "section_interpretation": "loops may include holes or separated paths; pair I/S is nominal geometric data, not independently proven composite stiffness"
+}

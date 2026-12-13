@@ -229,6 +229,8 @@ architecture sources.
 
 默认打印与试装入口：[v5 翻斗减件版](../hardware/cad/x2d_structural_v5_reduced/README.md)。完整装机 25 个打印件，优先减少装配零件。
 
+用户指定直立支撑样机：[v7延长底座/四点固定](../hardware/cad/x2d_upright_v7/README.md)。32类/35装机实体；CAD与离线切片已核，真实雷达防脱、PETG打印、N20带载与整车防翻待验；独立交付，保留上方25件默认入口。
+
 减料加固与离线切片参考：[v6模型与比较](../hardware/cad/x2d_lightweight_v6/README.md)；[X2D离线切片来源](bambu_x2d/SLICING_REFERENCE.md)。固定同配置实切已归档，实际PETG打印、承载及防翻仍待实物验证。
 
 冻结基线结构重设计入口：`docs/hardware/cad/x2d_structural_v5/README.md`。以下机械来源随本次发布补齐，既有底盘、固件、软件及HIL资料保持。

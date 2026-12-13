@@ -1,0 +1,51 @@
+{
+  "source_sha256": "b954f69258e69b4133d8b122ceb5fee4dcf71191a24b7648828c69f07d9ca738",
+  "views_sha256": "faba0251cf6cce31d4f866469f6ce717d5f9273e6455753129676164cb9bfefd",
+  "raw": {
+    "transport_raw": {
+      "model_bounds_px": [
+        298,
+        213,
+        956,
+        828
+      ],
+      "not_clipped": true,
+      "sha256": "8c12269a6fbb3b9f87df326b6cd74af706484419f4108a7f813dfc90fab99fc8"
+    },
+    "dump_raw": {
+      "model_bounds_px": [
+        277,
+        55,
+        956,
+        828
+      ],
+      "not_clipped": true,
+      "sha256": "27c33d2eaea89a210658842021d7e776147518e10774d1af09edaefce27ea2e7"
+    },
+    "foot_raw": {
+      "model_bounds_px": [
+        188,
+        257,
+        882,
+        731
+      ],
+      "not_clipped": true,
+      "sha256": "4a35d244bd34a7cfedb193355126caeda8ae3c2e5c8492ac2978427b5e490abe"
+    },
+    "foot_plan_raw": {
+      "model_bounds_px": [
+        404,
+        75,
+        747,
+        824
+      ],
+      "not_clipped": true,
+      "sha256": "4ce519bc53cf00b65c1b8f7d6231df668f5d8608e2b9127a96d67d927293c646"
+    }
+  },
+  "input_fingerprint": "b954f69258e69b4133d8b122ceb5fee4dcf71191a24b7648828c69f07d9ca738faba0251cf6cce31d4f866469f6ce717d5f9273e6455753129676164cb9bfefda927557288a0694ed0da8140db80b4d21ee89d1fe3d9e85a0a1c796432d15e61",
+  "composites": {
+    "overview.png": "f6541a773525e7cbc7544601194b6efe7267d0d7addd5eeefaad163d10e22fdb",
+    "foot_detail.png": "4d1745aa93ca65976ee892ddf4cefaf1f5d67865cf500764f59a2398dde6ff64"
+  }
+}

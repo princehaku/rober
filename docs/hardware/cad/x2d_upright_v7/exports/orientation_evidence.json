@@ -1,0 +1,84 @@
+{
+  "status": "old_native_orientation_failed_final_CAD_Rz90_succeeded",
+  "failure_cache_key": "4269bac86a453eb2f3acf6ee4fe282eb092dfab05924ab860632a34ca555226f",
+  "failed_native_extents_mm": [
+    244,
+    188,
+    46
+  ],
+  "failed_input_STL_sha256": null,
+  "failure_artifacts": {
+    "job.json": {
+      "command": [
+        "E:\\rober\\tools\\bambu-studio\\2.9.2.65\\bambu-studio.exe",
+        "--datadir",
+        "C:\\Users\\haku\\AppData\\Local\\Temp\\rober-x2d-v6-slice-cache\\appdata",
+        "--load-settings",
+        "C:\\Users\\haku\\.codex\\worktrees\\upright-lidar-v7\\rober\\docs\\hardware\\cad\\x2d_lightweight_v6\\slicing_profiles\\machine.json;C:\\Users\\haku\\.codex\\worktrees\\upright-lidar-v7\\rober\\docs\\hardware\\cad\\x2d_lightweight_v6\\slicing_profiles\\process.json",
+        "--load-filaments",
+        "C:\\Users\\haku\\.codex\\worktrees\\upright-lidar-v7\\rober\\docs\\hardware\\cad\\x2d_lightweight_v6\\slicing_profiles\\filament.json",
+        "--curr-bed-type",
+        "Textured PEI Plate",
+        "--arrange",
+        "1",
+        "--allow-rotations=0",
+        "--slice",
+        "0",
+        "--debug",
+        "3",
+        "--export-settings",
+        "C:\\Users\\haku\\AppData\\Local\\Temp\\rober-x2d-v6-slice-cache\\4269bac86a453eb2f3acf6ee4fe282eb092dfab05924ab860632a34ca555226f\\resolved.json",
+        "--export-3mf",
+        "sliced.3mf",
+        "--outputdir",
+        "C:\\Users\\haku\\AppData\\Local\\Temp\\rober-x2d-v6-slice-cache\\4269bac86a453eb2f3acf6ee4fe282eb092dfab05924ab860632a34ca555226f",
+        "C:\\Users\\haku\\.codex\\worktrees\\upright-lidar-v7\\rober\\docs\\hardware\\cad\\x2d_upright_v7\\exports\\new_parts\\base.stl"
+      ],
+      "timeout": 240
+    },
+    "process_status.json": {
+      "exit_code": 4294967246
+    },
+    "result.json": {
+      "error_string": "One of the plate is empty or has no object fully inside it. Please check that the 3mf contains no empty plate in Bambu Studio before uploading.",
+      "layer_height": 0.0,
+      "peak_rss_mb": 70.02734375,
+      "plate_index": 1,
+      "return_code": -50,
+      "sparse_infill_density": 0.0,
+      "times": {
+        "export_3mf_time": 0,
+        "export_slicedata_time": 0,
+        "export_time": 15,
+        "import_time": 5,
+        "load_slicedata_time": 0,
+        "prepare_time": 21
+      },
+      "wall_loops": 0
+    }
+  },
+  "failed_path_note": "log path points to historical bytes; that pathname now contains final Rz90 STL; no retained failed-byte hash claim",
+  "effective_machine_printable_area": [
+    "0x0",
+    "256x0",
+    "256x256",
+    "0x256 "
+  ],
+  "effective_extruder_printable_area": [
+    "0x0,256x0,256x256,0x256",
+    "20.5x0,256x0,256x256,20.5x256"
+  ],
+  "filament_map": [
+    "1"
+  ],
+  "arrange": 1,
+  "allow_rotations": 0,
+  "final_native_extents_mm": [
+    188.0,
+    244.0,
+    46.0
+  ],
+  "final_STL_sha256": "a02552b4ecb254a8eec06162f6cd5da7b1ac9ea3950322e380499f9549089841",
+  "final_slice_report_sha256": "04798da3f79f56958baa847c234f6e87968c08bcbbfc705a2288a5cec7bdefa4",
+  "underlying_arranger_rejection_cause": "not established; no assertion that another nozzle was selected"
+}
