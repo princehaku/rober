@@ -1,0 +1,131 @@
+{
+  "status": "CAD_changed_interfaces_verified_physical_pending",
+  "source_sha256": "4df122177b4cde5455e1a63a9b95c6626e851335570df6ba2cc128b59a92819a",
+  "STL_sha256": "7fef6cb32c6105890e5c2c8d590399b4ab725f27f28cb399cf8b882fd8a4a7bd",
+  "script_sha256": "dbf64fc10c8005c723535253b76aabd8eedeb7ee74e920447742ed1513812dbe",
+  "world_bounds_mm": [
+    [
+      -116.0,
+      -94.0,
+      22.0
+    ],
+    [
+      128.0,
+      94.0,
+      145.0
+    ]
+  ],
+  "volume_mm3": 334670.53944062785,
+  "watertight": true,
+  "connected_components": 1,
+  "current_carrier_STLs": {
+    "carrier_right": {
+      "sha256": "c330b35a6396ff9d8319ea7af6ca3b1a128a5d7864aa8af5e430d737bcbac64a",
+      "world_bounds_mm": [
+        [
+          -59.0,
+          35.0,
+          18.0
+        ],
+        [
+          42.2,
+          44.5,
+          32.0
+        ]
+      ],
+      "volume_mm3": 3142.1500973137227,
+      "watertight": true,
+      "connected_components": 1
+    },
+    "carrier_left": {
+      "sha256": "b32f4103ba4f2bf3a4c162d41bde3427e8db5495c46342ec97de5e4a812e21d5",
+      "world_bounds_mm": [
+        [
+          -59.0,
+          -44.5,
+          18.0
+        ],
+        [
+          42.2,
+          -35.0,
+          32.0
+        ]
+      ],
+      "volume_mm3": 3142.1500973137227,
+      "watertight": true,
+      "connected_components": 1
+    }
+  },
+  "pose": "flat",
+  "native_bounds_mm": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      188,
+      244,
+      123
+    ]
+  ],
+  "root_overlap_mm": 2,
+  "four_M2p5_floor_mm": 1.6,
+  "assembly_and_motion": {
+    "carrier_continuous_push_mm": [
+      -8,
+      0
+    ],
+    "carrier_frame_min_gap_mm": 0.5999999999999943,
+    "left_carrier_gap_mm": 0.5999999999999943,
+    "carrier_install_before_PCB": true,
+    "whole_drop_lift_mm": 38,
+    "bucket_continuous_min_world_Z_mm": 69.9601006279501,
+    "new_root_max_Z_mm": 60,
+    "drive_transverse_clearance_bound_mm": 12,
+    "v8_motion_and_scan_inherited": {
+      "bucket_to_device_min_x_gap_mm": 7.092760823944701,
+      "drive_to_portal_min_x_gap_mm": 3.4619237202778237,
+      "drive_high_z_continuous_upper_x_mm": 61.56150576411189,
+      "scan_plane_165": {
+        "0": {
+          "bucket_intersects_scan_plane": false,
+          "rear_sector_half_angle_deg": 0
+        },
+        "40": {
+          "bucket_intersects_scan_plane": true,
+          "rear_sector_half_angle_deg": 33.3307361213455
+        }
+      },
+      "scan_model_boundary": "budget plane only; stop/scan interlock while dumping remains unimplemented"
+    },
+    "physical_four_post_pitch_and_insert_clearance": "requires unloaded fit; do not force alignment with bolts"
+  },
+  "inventory": {
+    "metal": {
+      "M3x16": 19,
+      "M3x30": 4,
+      "M3_nut": 27,
+      "M3_washer": 26
+    },
+    "retained_M2p5_nut_washer_each": 4,
+    "installed_printed_entities": 32,
+    "installed_types": 19,
+    "all_STL_types_including_backup": 29,
+    "post_clamps": 8,
+    "brace_top": 0,
+    "min_short_bolt_beyond_full_nut_mm": 0.6000000000000032,
+    "loose_head_gap_mm": 0.3,
+    "loose_beyond_full_nut_mm": 0.3000000000000032
+  },
+  "frozen_baseline_files": 93,
+  "interfaces_sha256": "c48fecb4b7d8a3bccc184e3470b963da4f4d1a4fe68b6572b191767c4d9a15b2",
+  "physical_unknown": [
+    "post pitch/tolerance and liner fit",
+    "PETG layer/creep/prying",
+    "driver handle and cables",
+    "support removal",
+    "N20 loaded/power-off",
+    "real chassis stability"
+  ]
+}

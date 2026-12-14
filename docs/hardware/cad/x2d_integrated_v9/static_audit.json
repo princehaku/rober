@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "code": {
+    "package.py": {
+      "ratio": 0.23,
+      "sha256": "8f89193a231df9eaca5e0d89cfc7ba8cc7448895eddaa48819e81da0688479ac"
+    },
+    "verify.py": {
+      "ratio": 0.21875,
+      "sha256": "dbf64fc10c8005c723535253b76aabd8eedeb7ee74e920447742ed1513812dbe"
+    },
+    "integrated_base.scad": {
+      "ratio": 0.21505376344086022,
+      "sha256": "4df122177b4cde5455e1a63a9b95c6626e851335570df6ba2cc128b59a92819a"
+    },
+    "probe.scad": {
+      "ratio": 0.2127659574468085,
+      "sha256": "4845e900eac759a90a500a6f4ccb261ce486983a91a778a1eb2587404dd550ee"
+    }
+  },
+  "negative_empty_guard_rejected": true,
+  "local_links_images_and_no_TEMP_paths": true
+}

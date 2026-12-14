@@ -1,0 +1,23 @@
+{
+  "material": "PETG",
+  "printer": "X2D 0.4 nozzle",
+  "pose": "flat as exported; no auto-rotation",
+  "integrated_bounds_mm": [
+    188,
+    244,
+    123
+  ],
+  "brim_budget_each_side_mm": 5,
+  "process": {
+    "layer_height": 0.2,
+    "wall_loops": 6,
+    "top_shell_layers": 6,
+    "bottom_shell_layers": 6,
+    "infill": "15% gyroid",
+    "support": "normal(auto), build plate only",
+    "brim": "outer_only 5mm"
+  },
+  "support_local_bridge": "12mm near world X +/-6,Y75,Z50; PETG trial required",
+  "flat_main_actual_adhesion_g": 0,
+  "actual_plate_material_and_first_layer": "must check on actual printer; offline comparison only"
+}
