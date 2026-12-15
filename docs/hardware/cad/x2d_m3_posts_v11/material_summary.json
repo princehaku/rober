@@ -1,0 +1,10 @@
+{
+  "installed_32_entities_offline_g": {
+    "model_g": 521.1876858659856,
+    "support_g": 201.7364569885216,
+    "adhesion_g": 2.16306319009799,
+    "total_g": 725.0872441083193
+  },
+  "support_not_installed_weight": true,
+  "baseline_source": "V7/V9/V10 frozen actual fixed profiles; all nine V11 parts separately sliced"
+}

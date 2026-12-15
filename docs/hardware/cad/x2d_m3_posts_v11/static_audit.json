@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "historical_Git_clean_files": 314,
+  "preexisting_checkout_CRLF_files": 27,
+  "comments": {
+    "build.py": {
+      "Chinese_comment_lines": 17,
+      "nonblank_lines": 82,
+      "ratio": 0.2073170731707317
+    },
+    "m3_posts.scad": {
+      "Chinese_comment_lines": 37,
+      "nonblank_lines": 175,
+      "ratio": 0.21142857142857144
+    },
+    "package.py": {
+      "Chinese_comment_lines": 16,
+      "nonblank_lines": 76,
+      "ratio": 0.21052631578947367
+    },
+    "previews.scad": {
+      "Chinese_comment_lines": 5,
+      "nonblank_lines": 23,
+      "ratio": 0.21739130434782608
+    },
+    "probe.scad": {
+      "Chinese_comment_lines": 19,
+      "nonblank_lines": 71,
+      "ratio": 0.2676056338028169
+    },
+    "verify.py": {
+      "Chinese_comment_lines": 39,
+      "nonblank_lines": 186,
+      "ratio": 0.20967741935483872
+    }
+  },
+  "local_links_checked": 28,
+  "nine_frozen_STLs_match_mesh_slice_ZIP": true,
+  "package_sha256": "3aa616647fd8a6ff51d4a4803be7487ab6f2cb62d7321eb691cc094544079fe7",
+  "no_obsolete_top_thread_guides_in_ZIP": true,
+  "scope": "V11 only +as-built top +sprint tech-done; no device/print jobs"
+}

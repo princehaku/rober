@@ -1,0 +1,2 @@
+# 制造证据保留原字节，避免换行转换使切片输入失效。
+* -text whitespace=cr-at-eol
