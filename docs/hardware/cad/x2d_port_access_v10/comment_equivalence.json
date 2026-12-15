@@ -1,0 +1,10 @@
+{
+  "reason": "only standalone Chinese explanatory comments added; all noncomment source lines identical; all other dependency bytes unchanged",
+  "old_source_sha256": "b05d52c999b2c15cbf66e1274db1d65f749916c1d6dfa5b3dd2b0ff19299094b",
+  "new_source_sha256": "db755fba8e4e06d5f1d664861d1f22ece5938ca27d14d5fb93b4fdb02574bb28",
+  "noncomment_source_sha256": "920eb101e2a84dd2e343779e04e79da8cc4dfb98843012ef4db2db9c9e769e83",
+  "old_cache_key": "03b9dbdbeb70e3af741efb55d119d63d6dad63eab4c69c507f2bbec7552933fc",
+  "new_cache_key": "b2675f4d4e4c6f055979d3d22cc37c9093eff945d30478a8f3269790f395f75a",
+  "all_cached_output_bytes_preserved": true,
+  "reused_CGAL_cases": 21
+}

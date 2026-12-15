@@ -1,0 +1,97 @@
+{
+  "status": "one_replacement_actual_offline_slice",
+  "inputs": {
+    "contract": "x2d-v6-offline-2",
+    "tool_exe_sha256": "e8b885eed963125292b0bbfa55027b1fa9128877713910d37fc97ca761293778",
+    "tool_dll_sha256": "9f918a948a0590cee425e3f913cc897401656b3c7c4faa89e4d1ec1726cb36bc",
+    "profiles_sha256": {
+      "machine.json": "03ceac1870f00c6161afe20c8856241f7fac9cfc11496b9d2dc8db02063d4959",
+      "process.json": "e415098901f50c607fef6bfd138fb51c89bdfc5796005ad913397ab7abfd4090",
+      "filament.json": "705620ab6461c2d2ba53e41caf7bdfbb6832da4ddada5af26aa0c9c78e3cc136"
+    },
+    "orientation": "exported STL, translation only",
+    "bed": "Textured PEI Plate"
+  },
+  "record": {
+    "cache_key": "838802d090a114c4358736337de206eed4c6c04f24cf1c7b7e2aba76e11a3973",
+    "stl_sha256": "93d789acd0637cd2805c1b9a801fa48f6c7a7d137c8a4df93a53e175584d285d",
+    "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+    "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+    "mass": {
+      "model_g": 5.327147770933289,
+      "support_g": 2.2734916473157485,
+      "adhesion_g": 0,
+      "other_toolpath_g": 0,
+      "total_g": 7.600639820098877,
+      "feature_g": {
+        "Support": 1.2010073489052795,
+        "Outer wall": 0.8633938747440589,
+        "Gap infill": 0.08424295055064504,
+        "Inner wall": 2.283578751277757,
+        "Support transition": 0.3705696799757677,
+        "Support interface": 0.7019146184347013,
+        "Overhang wall": 0.2624434034284609,
+        "Bridge": 0.17093544088478635,
+        "Internal solid infill": 1.2201633615647691,
+        "Top surface": 0.44238998848281147
+      },
+      "role_sum_g": 7.600639418249037
+    },
+    "estimated_seconds": 2078.15869140625,
+    "transforms": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        32.0,
+        37.5,
+        4.49999962
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        106.24999,
+        90.50001,
+        8.58306663e-07
+      ]
+    ],
+    "bounds": {
+      "min_mm": [
+        0.0,
+        0.0,
+        -7.62939e-07
+      ],
+      "max_mm": [
+        64.0,
+        75.0,
+        9.0
+      ],
+      "extents_mm": [
+        64.0,
+        75.0,
+        9.000000762939
+      ]
+    },
+    "warning_message": "",
+    "artifacts_sha256": {
+      "sliced.3mf": "969ee174200ef1ee84c9101d43896ba884014da954d25ce547a42ca0c0d24f21",
+      "result.json": "de03e397f4cc820d06510bf49b14b9ad761c0914d21534d5faba338a3c618659",
+      "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+    }
+  },
+  "cache_reused": false,
+  "physical_support_removal": "not verified; open tray; no printer communication"
+}

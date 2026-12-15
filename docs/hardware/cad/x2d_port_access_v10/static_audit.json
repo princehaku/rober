@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "historical_Git_clean_files": 284,
+  "preexisting_checkout_CRLF_files": [
+    "docs/hardware/cad/x2d_structural_v5_reduced/README.md",
+    "docs/hardware/cad/x2d_structural_v5_reduced/STRUCTURAL_REPORT.md",
+    "docs/hardware/cad/x2d_structural_v5_reduced/bom.json",
+    "docs/hardware/cad/x2d_structural_v5_reduced/bom_tools.py",
+    "docs/hardware/cad/x2d_structural_v5_reduced/drive_v5.scad",
+    "docs/hardware/cad/x2d_structural_v5_reduced/drive_verify.py",
+    "docs/hardware/cad/x2d_structural_v5_reduced/export.py",
+    "docs/hardware/cad/x2d_structural_v5_reduced/exports/contact_check.json",
+    "docs/hardware/cad/x2d_structural_v5_reduced/exports/drive_reused/male_coupon.stl",
+    "docs/hardware/cad/x2d_structural_v5_reduced/exports/drive_reused/screw.stl",
+    "docs/hardware/cad/x2d_structural_v5_reduced/exports/drive_reused/thread_coupon.stl",
+    "docs/hardware/cad/x2d_structural_v5_reduced/exports/drive_reused/washer.stl",
+    "docs/hardware/cad/x2d_structural_v5_reduced/exports/drive_verification.json",
+    "docs/hardware/cad/x2d_structural_v5_reduced/exports/export_check.json",
+    "docs/hardware/cad/x2d_structural_v5_reduced/exports/image_check.json",
+    "docs/hardware/cad/x2d_structural_v5_reduced/exports/mesh_check.json",
+    "docs/hardware/cad/x2d_structural_v5_reduced/exports/print_quantities.csv",
+    "docs/hardware/cad/x2d_structural_v5_reduced/exports/structural_check.json",
+    "docs/hardware/cad/x2d_structural_v5_reduced/exports/verification.json",
+    "docs/hardware/cad/x2d_structural_v5_reduced/fasteners.scad",
+    "docs/hardware/cad/x2d_structural_v5_reduced/joints.scad",
+    "docs/hardware/cad/x2d_structural_v5_reduced/purchase.csv",
+    "docs/hardware/cad/x2d_structural_v5_reduced/structural_check.py",
+    "docs/hardware/cad/x2d_structural_v5_reduced/structural_dump.scad",
+    "docs/hardware/cad/x2d_structural_v5_reduced/tool_probe.scad",
+    "docs/hardware/cad/x2d_structural_v5_reduced/verify.py",
+    "docs/hardware/cad/x2d_structural_v5_reduced/views.scad"
+  ],
+  "Chinese_comments": {
+    "port_access.scad": {
+      "Chinese_comment_lines": 46,
+      "nonblank_lines": 223,
+      "ratio": 0.2062780269058296
+    },
+    "verify.py": {
+      "Chinese_comment_lines": 46,
+      "nonblank_lines": 216,
+      "ratio": 0.21296296296296297
+    },
+    "check_demo.js": {
+      "Chinese_comment_lines": 7,
+      "nonblank_lines": 33,
+      "ratio": 0.21212121212121213
+    }
+  },
+  "local_README_links_checked": 17,
+  "frozen_STL_SHA256": "93d789acd0637cd2805c1b9a801fa48f6c7a7d137c8a4df93a53e175584d285d",
+  "matching_mesh_slice_and_ZIP": true,
+  "UI_check": "Node VM actual embedded script; 5 tabs, ping-pong, slider pause/resume, 13 PNGs",
+  "script_sha256": "4f430565b97e81c7e1681af156fac917c3c95c89e80df5548df963472bb40ffc",
+  "source_sha256": "db755fba8e4e06d5f1d664861d1f22ece5938ca27d14d5fb93b4fdb02574bb28",
+  "scope": "V10 plus as-built top entry and this sprint; no device actions"
+}
