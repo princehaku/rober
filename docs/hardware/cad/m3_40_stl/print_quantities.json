@@ -1,0 +1,380 @@
+{
+  "units": "mm",
+  "STL_types": 28,
+  "distinct_installed_types": 18,
+  "total_entities": 31,
+  "liner_choice": "D5.2 暂选档，每柱两片。按实配替换，总数 8。",
+  "earlier_offline_estimate_g": {
+    "model_g": 507.823,
+    "support_g": 191.218,
+    "adhesion_g": 2.047,
+    "total_g": 701.088
+  },
+  "source_package_sha256": "3aa616647fd8a6ff51d4a4803be7487ab6f2cb62d7321eb691cc094544079fe7",
+  "parts": [
+    {
+      "id": "bucket",
+      "path": "01_parts/bucket.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "橙色",
+      "sha256": "35c2e2cbd3901dddd0a076c7a4e3ee2e9bb6cbf0468f25e693e495bc3ffcab15",
+      "size_mm": [
+        65.0,
+        170.0,
+        183.298
+      ]
+    },
+    {
+      "id": "mount_coupon",
+      "path": "02_fit_tests/mount_coupon.stl",
+      "quantity": 0,
+      "kind": "试片",
+      "PETG_color": "白色",
+      "sha256": "ee95cc9fb9c82ae1138e7871a67e6873ebe6ce4c5b145e082bbe5aac32ae537e",
+      "size_mm": [
+        76.0,
+        104.0,
+        10.0
+      ]
+    },
+    {
+      "id": "hinge_coupon",
+      "path": "02_fit_tests/hinge_coupon.stl",
+      "quantity": 0,
+      "kind": "试片",
+      "PETG_color": "白色",
+      "sha256": "af1dfb553b7e30aa4f51676e1fad09c6d514282249ac5fb2914dd888df959937",
+      "size_mm": [
+        42.0,
+        18.0,
+        6.0
+      ]
+    },
+    {
+      "id": "board_tray",
+      "path": "01_parts/board_tray.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "灰色",
+      "sha256": "93d789acd0637cd2805c1b9a801fa48f6c7a7d137c8a4df93a53e175584d285d",
+      "size_mm": [
+        64.0,
+        75.0,
+        9.0
+      ]
+    },
+    {
+      "id": "board_clip",
+      "path": "01_parts/board_clip.stl",
+      "quantity": 4,
+      "kind": "装机",
+      "PETG_color": "灰色",
+      "sha256": "ab9312910ec2383c2343034623bcc69b7ab82f9e52bae65557fdfc1e58f3e36f",
+      "size_mm": [
+        8.0,
+        8.5,
+        10.7
+      ]
+    },
+    {
+      "id": "rear_barrel",
+      "path": "01_parts/rear_barrel.stl",
+      "quantity": 2,
+      "kind": "装机",
+      "PETG_color": "灰色",
+      "sha256": "2b9c4f9f42ce39b7c7c3778fae00cc3df1434fff620506d9e68212ec67dec3ec",
+      "size_mm": [
+        12.0,
+        12.0,
+        12.25
+      ]
+    },
+    {
+      "id": "rear_nut_cap",
+      "path": "01_parts/rear_nut_cap.stl",
+      "quantity": 2,
+      "kind": "装机",
+      "PETG_color": "灰色",
+      "sha256": "8090082f7eaae7de02e9a3bfd87af8ef87124deda32675fec1e2ea0fccca67df",
+      "size_mm": [
+        11.4,
+        11.4,
+        6.1
+      ]
+    },
+    {
+      "id": "lower_sleeve",
+      "path": "01_parts/lower_sleeve.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "灰色",
+      "sha256": "c0edf9acb5481508e11cdaa2885d2750c46e873b0b58796346baf039972aef56",
+      "size_mm": [
+        9.0,
+        9.0,
+        13.0
+      ]
+    },
+    {
+      "id": "upper_sleeve",
+      "path": "01_parts/upper_sleeve.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "灰色",
+      "sha256": "0407139afa577d77bc674e3d6a5e2e4b3ecaccb3187727da134382202685d498",
+      "size_mm": [
+        9.0,
+        9.0,
+        15.0
+      ]
+    },
+    {
+      "id": "lower_shell",
+      "path": "01_parts/lower_shell.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "黑色",
+      "sha256": "cb5eaf039708d6eed7232c23cbf449d2591823aa02dfd2bbec16fb02da68949c",
+      "size_mm": [
+        64.1,
+        83.8,
+        10.3
+      ]
+    },
+    {
+      "id": "upper_shell",
+      "path": "01_parts/upper_shell.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "黑色",
+      "sha256": "01e6f6b7c8c761f10d6d561d6f884439de1005a642a67b4c5ae4e09948ad4e82",
+      "size_mm": [
+        64.1,
+        83.8,
+        11.3
+      ]
+    },
+    {
+      "id": "slider",
+      "path": "01_parts/slider.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "黑色",
+      "sha256": "b2c5bc07864dd50cc6998a55b58e5c58d2811458ddb228e83c6b14f50c7f0dd9",
+      "size_mm": [
+        20.0,
+        17.0,
+        70.647
+      ]
+    },
+    {
+      "id": "input_gear",
+      "path": "01_parts/input_gear.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "黑色",
+      "sha256": "b4ef5358cc5aa48a661ea2e561e6cd0903a0e29fcc3a896d1f7a5cb07fc02926",
+      "size_mm": [
+        21.995,
+        21.995,
+        15.8
+      ]
+    },
+    {
+      "id": "shaft_cap",
+      "path": "01_parts/shaft_cap.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "黑色",
+      "sha256": "aca794c18b95efb496a5cd6306bf4ddd39e8bc67b7176d83cdfbf0186a977ea2",
+      "size_mm": [
+        14.476,
+        6.0,
+        5.6
+      ]
+    },
+    {
+      "id": "shaft_coupon",
+      "path": "02_fit_tests/shaft_coupon.stl",
+      "quantity": 0,
+      "kind": "试片",
+      "PETG_color": "白色",
+      "sha256": "88791b86c4290fece9271f536a7b720e24f138508b8ba6178a2662699f8c2a2c",
+      "size_mm": [
+        10.0,
+        10.0,
+        6.0
+      ]
+    },
+    {
+      "id": "screw",
+      "path": "01_parts/screw.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "灰色",
+      "sha256": "c0ef68ceb8ec049d85d2da700d88b4c970285a1d35d398db33e00e9f76f3cbc1",
+      "size_mm": [
+        21.995,
+        21.995,
+        68.0
+      ]
+    },
+    {
+      "id": "washer",
+      "path": "01_parts/washer.stl",
+      "quantity": 2,
+      "kind": "装机",
+      "PETG_color": "灰色",
+      "sha256": "0f7fe3f669ee2ed058bc6f26b23a206422ce7732c0d9dfa86c7e008e381439af",
+      "size_mm": [
+        12.0,
+        12.0,
+        0.5
+      ]
+    },
+    {
+      "id": "thread_coupon",
+      "path": "02_fit_tests/thread_coupon.stl",
+      "quantity": 0,
+      "kind": "试片",
+      "PETG_color": "白色",
+      "sha256": "fdf09cfcaee77ecf3458839d048e6f06786261136613a67cca62987e2d7e10f0",
+      "size_mm": [
+        16.0,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "id": "male_coupon",
+      "path": "02_fit_tests/male_coupon.stl",
+      "quantity": 0,
+      "kind": "试片",
+      "PETG_color": "白色",
+      "sha256": "015b43bc47bb19f6fd15e8b868f27946d28585e8fc26a0a0a97b590193cb75b8",
+      "size_mm": [
+        10.0,
+        10.0,
+        12.0
+      ]
+    },
+    {
+      "id": "integrated_base",
+      "path": "01_parts/integrated_base.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "灰色",
+      "sha256": "92c1b28ca05603b1b45c07cc2f91f04c0ce782a36701f67c6fefad1d09b4fffe",
+      "size_mm": [
+        188.0,
+        244.0,
+        123.0
+      ]
+    },
+    {
+      "id": "carrier_right",
+      "path": "01_parts/carrier_right.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "灰色",
+      "sha256": "c330b35a6396ff9d8319ea7af6ca3b1a128a5d7864aa8af5e430d737bcbac64a",
+      "size_mm": [
+        101.2,
+        9.5,
+        14.0
+      ]
+    },
+    {
+      "id": "carrier_left",
+      "path": "01_parts/carrier_left.stl",
+      "quantity": 1,
+      "kind": "装机",
+      "PETG_color": "灰色",
+      "sha256": "b32f4103ba4f2bf3a4c162d41bde3427e8db5495c46342ec97de5e4a812e21d5",
+      "size_mm": [
+        101.2,
+        9.5,
+        14.0
+      ]
+    },
+    {
+      "id": "single_coupon",
+      "path": "02_fit_tests/single_coupon.stl",
+      "quantity": 0,
+      "kind": "试片/未选档",
+      "PETG_color": "白色",
+      "sha256": "91d65b49f8e9250f8127a01495d78fcfe21876dea96baaff4070714ce7c8b3e5",
+      "size_mm": [
+        18.0,
+        18.0,
+        10.0
+      ]
+    },
+    {
+      "id": "clamp_outer",
+      "path": "02_fit_tests/clamp_outer.stl",
+      "quantity": 0,
+      "kind": "试片/未选档",
+      "PETG_color": "白色",
+      "sha256": "89aba0af397168d8c51966ff6491b3df220d063986bfddbee1117c1cc5c84115",
+      "size_mm": [
+        26.4,
+        9.7,
+        10.0
+      ]
+    },
+    {
+      "id": "clamp_inner",
+      "path": "02_fit_tests/clamp_inner.stl",
+      "quantity": 0,
+      "kind": "试片/未选档",
+      "PETG_color": "白色",
+      "sha256": "c0b03ee544a939f0526e1c411426b16f85f20da41576f8f7d83d46d427723c6f",
+      "size_mm": [
+        26.4,
+        6.2,
+        10.0
+      ]
+    },
+    {
+      "id": "liner_m3_d5p1",
+      "path": "02_fit_tests/liner_m3_d5p1.stl",
+      "quantity": 0,
+      "kind": "试片/未选档",
+      "PETG_color": "白色",
+      "sha256": "3640976c2f51dabd6ff43e32eac4c435a1b0b502dcd7308bc141e3a1013a0085",
+      "size_mm": [
+        10.249,
+        4.053,
+        11.0
+      ]
+    },
+    {
+      "id": "liner_m3_d5p2",
+      "path": "01_parts/liner_m3_d5p2.stl",
+      "quantity": 8,
+      "kind": "装机候选，先试配",
+      "PETG_color": "灰色",
+      "sha256": "ae8670d857f1afcd3864e3f7958b4fcdae2b2b574c74a9652410f69bac9c4991",
+      "size_mm": [
+        10.218,
+        3.997,
+        11.0
+      ]
+    },
+    {
+      "id": "liner_m3_d5p3",
+      "path": "02_fit_tests/liner_m3_d5p3.stl",
+      "quantity": 0,
+      "kind": "试片/未选档",
+      "PETG_color": "白色",
+      "sha256": "09f6744d1ddfa6564b58025a18eea1f6ffb4e2bc6891bdfcf77dc459f3cb1565",
+      "size_mm": [
+        10.179,
+        3.94,
+        11.0
+      ]
+    }
+  ]
+}

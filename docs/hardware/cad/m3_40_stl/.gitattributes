@@ -1,0 +1,2 @@
+# 交付件需与打印清单、压缩包和切片输入逐字节匹配。
+* -text whitespace=cr-at-eol
