@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "column_pitch_mm": [
+      58,
+      86
+    ],
+    "foot_gap_mm": 1,
+    "seat_mm": 2,
+    "bore_mm": 3.4,
+    "pcb_envelope_mm": [
+      [
+        -52,
+        -27.5,
+        12.5
+      ],
+      [
+        0,
+        27.5,
+        32.6
+      ]
+    ],
+    "pcb_chassis_top_mm": 2.0,
+    "pcb_sides_min_mm": 4.5,
+    "latch_tool_vertical_gap_mm": 1.2,
+    "motion_lower_z_mm": 42.7,
+    "service_sweep_bounds_mm": [
+      [
+        -212.0,
+        -27.5,
+        12.5
+      ],
+      [
+        0.0,
+        27.5,
+        38.8
+      ]
+    ]
+  },
+  "view_sha256": "ada2795d7effb47452997c9b5acd64a0b78fe580e80c28819f76344c9668b0c3",
+  "zip_sha256": "3a6c0b68b4ab328bb028be6692e0b61b28cdf5c463c153d90d3f1ad4b12269d3"
+}

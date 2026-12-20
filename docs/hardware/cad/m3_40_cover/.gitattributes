@@ -1,0 +1,2 @@
+# STL 与记录按相同字节归档，防止切片校验被换行转换破坏。
+* -text whitespace=cr-at-eol
