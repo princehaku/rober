@@ -1,0 +1,101 @@
+{
+  "parts": {
+    "skid": {
+      "record": {
+        "cache_key": "e18e27d323ecbd11031fe346cfb4f35d02dff6f1fe277c2f86a348b68eb62794",
+        "stl_sha256": "f8689cd3635b7abafb4f36fcdf5ebfae389ced7750493ea0c08a3939492d4db0",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 6.678700476586468,
+          "support_g": 0,
+          "adhesion_g": 0.29057289570809275,
+          "other_toolpath_g": 0,
+          "total_g": 6.969273567199707,
+          "feature_g": {
+            "Brim": 0.29057289570809275,
+            "Outer wall": 0.9561086913171758,
+            "Inner wall": 4.915674054274922,
+            "Gap infill": 0.07163607906866608,
+            "Bottom surface": 0.02644500411016816,
+            "Internal solid infill": 0.3154218454448694,
+            "Sparse infill": 0.09831983915468862,
+            "Floating vertical shell": 0.006496050352779764,
+            "Bridge": 0.05010246499865739,
+            "Top surface": 0.23849644786454
+          },
+          "role_sum_g": 6.969273372294561
+        },
+        "estimated_seconds": 1075.4285888671875,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            16.25,
+            57.0099945,
+            2.5
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            121.99999,
+            70.99001,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_mm": [
+            32.5,
+            114.01998901367188,
+            5.0
+          ],
+          "extents_mm": [
+            32.5,
+            114.01998901367188,
+            5.0
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "6f2308694a6e7154132c39cd251eef659e4b19903afa32cba123b9edc1a0b986",
+          "result.json": "11dcb32b07d6be19161809efdf1f49826d9c734ebffc14ebd00cba411ee51654",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        }
+      },
+      "cache_reused": false
+    }
+  },
+  "status": "actual_fixed_profile_slices",
+  "inputs": {
+    "contract": "x2d-v6-offline-2",
+    "tool_exe_sha256": "e8b885eed963125292b0bbfa55027b1fa9128877713910d37fc97ca761293778",
+    "tool_dll_sha256": "9f918a948a0590cee425e3f913cc897401656b3c7c4faa89e4d1ec1726cb36bc",
+    "profiles_sha256": {
+      "machine.json": "03ceac1870f00c6161afe20c8856241f7fac9cfc11496b9d2dc8db02063d4959",
+      "process.json": "e415098901f50c607fef6bfd138fb51c89bdfc5796005ad913397ab7abfd4090",
+      "filament.json": "705620ab6461c2d2ba53e41caf7bdfbb6832da4ddada5af26aa0c9c78e3cc136"
+    },
+    "orientation": "exported STL, translation only",
+    "bed": "Textured PEI Plate"
+  },
+  "scope": "offline estimate; no printer submission"
+}

@@ -1,0 +1,174 @@
+{
+  "checks": {
+    "board_shift_mm": 30,
+    "board_pcb_xy": [
+      [
+        -20,
+        -27.5
+      ],
+      [
+        30,
+        27.5
+      ]
+    ],
+    "tip_budget_min_mm": [
+      4.2,
+      2.2,
+      4.2,
+      4.2
+    ],
+    "hole_head_spacer_mm": {
+      "demo": [
+        0.35,
+        0.47,
+        0.95
+      ],
+      "derived": [
+        0.361,
+        0.422,
+        0.939
+      ],
+      "hand": [
+        0.4,
+        0.42,
+        0.9
+      ]
+    },
+    "plug_gaps_mm": [
+      0.67,
+      1.72,
+      2.21
+    ],
+    "top_clearance_mm": 6.5,
+    "latch_tool_clearance_mm": 1.5,
+    "tf_exit_x_mm": [
+      17.7,
+      67
+    ],
+    "rail_land_mm2": [
+      249.157,
+      249.157
+    ],
+    "dxf": {
+      "upper": {
+        "holes": [
+          "302",
+          "303",
+          "311",
+          "32E"
+        ],
+        "diameter_mm": 2.6
+      },
+      "lower": {
+        "holes": [
+          "2DFB",
+          "2DFC",
+          "2DFD",
+          "2E2F"
+        ],
+        "diameter_mm": 2.05
+      }
+    },
+    "control_clearance_mm": 3.21,
+    "hardware": {
+      "full_thread_required_mm": 5.0,
+      "shoulder_nominal_mm2": 7.251,
+      "thread_radial_clearance_mm": 0.1983,
+      "socket_radial_clearance_mm": 0.5448
+    },
+    "sleeve_clearance_mm": 0.3873,
+    "frame_section": {
+      "area_mm2": 190.0,
+      "Iy_mm4": 2816.886,
+      "min_W_mm3": 319.527
+    },
+    "mast_root_mm": [
+      24.0,
+      24.0,
+      55.99,
+      55.99
+    ],
+    "min_radar_gap_mm": 7.5,
+    "radar_x_bound_mm": 7.473,
+    "min_mast_x_bound_mm": 11.973,
+    "closed_mm": 215.522,
+    "with_placeholder_mm": 255.522,
+    "lifted_mm": 311.17,
+    "moving_continuous_lower_z_mm": 42.7,
+    "skid_ground_mm": 4.002
+  },
+  "groups": {
+    "car": [
+      0,
+      546006
+    ],
+    "camera": [
+      546006,
+      546234
+    ],
+    "axle": [
+      546234,
+      549714
+    ],
+    "bucket": [
+      549714,
+      553576
+    ],
+    "drive": [
+      553576,
+      594666
+    ],
+    "radar": [
+      594666,
+      594758
+    ],
+    "bottom_left": [
+      594758,
+      596386
+    ],
+    "bottom_right": [
+      596386,
+      598014
+    ],
+    "middle": [
+      598014,
+      602410
+    ],
+    "upper": [
+      602410,
+      614062
+    ],
+    "devices": [
+      614062,
+      620710
+    ],
+    "foam": [
+      620710,
+      622806
+    ],
+    "posts": [
+      622806,
+      623910
+    ],
+    "caps": [
+      623910,
+      627078
+    ],
+    "skid": [
+      627078,
+      628494
+    ],
+    "skid_hardware": [
+      628494,
+      634046
+    ]
+  },
+  "installed_estimates_g": {
+    "model_g": 573.005,
+    "support_g": 228.009,
+    "adhesion_g": 3.015,
+    "total_g": 804.03
+  },
+  "view_sha256": "f215cf7bd5feda319359cc64c1a924c6882f9170517f93dc770b45ad3d41a13f",
+  "zip_sha256": "35a63326d7619ad88969fb09b96891509dec66f70f0659d365cdba4f67fc2fe4"
+}

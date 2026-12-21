@@ -1,0 +1,109 @@
+{
+  "upper_sha256": "376344c1fa481939017e6a9613340811bde0dada68858c22298fed604a10c8ac",
+  "world_sha256": "3efea3ae16d8dd3e09ee35ff72546c2e51084d209355991cd4b702573ee6d9e0",
+  "old": {
+    "level_main_l": 0.48384,
+    "level_to_spill_l": 0.75104,
+    "lip_mm": [
+      -120.0,
+      0.0,
+      116.11111111111111
+    ],
+    "tilted_lip_mm": [
+      -142.0987153838425,
+      0.0,
+      98.60461040495058
+    ],
+    "horizontal_projected_ramp_mm2": 8928.0,
+    "step_height_mm": 1.6666666666666667,
+    "down_deg": 10.945395900922854,
+    "ideal_mu_threshold": 0.19339146203109733,
+    "model_g": 191.85012566364256,
+    "total_g": 204.59405517578125,
+    "volume_center_mm": [
+      -24.54208175665044,
+      0.005484019401972704,
+      92.13137333725801
+    ],
+    "sha256": "35c2e2cbd3901dddd0a076c7a4e3ee2e9bb6cbf0468f25e693e495bc3ffcab15",
+    "seats": {
+      "rear_gauge_mm": [
+        8.381487810837198,
+        8.381487810837198
+      ],
+      "top_gauge_mm": [
+        3.3894744229027682,
+        3.3894744229027682
+      ],
+      "lower_gauge_mm": [
+        3.3895147387803024,
+        3.3895147387803024
+      ],
+      "stop_contact_mm2": [
+        35.999099565184714,
+        35.999099565184714
+      ],
+      "front_seat_samples": 242
+    }
+  },
+  "new": {
+    "level_main_l": 0.495,
+    "level_to_spill_l": 0.70440240234375,
+    "lip_mm": [
+      -120.25,
+      0.0,
+      116.201171875
+    ],
+    "tilted_lip_mm": [
+      -142.3481164377689,
+      0.0,
+      98.51290405024908
+    ],
+    "horizontal_projected_ramp_mm2": 12132.000000000002,
+    "step_height_mm": 0.0,
+    "down_deg": 16.747407825138392,
+    "ideal_mu_threshold": 0.3009164997795478,
+    "model_g": 188.13594160214083,
+    "total_g": 200.72952270507812,
+    "volume_center_mm": [
+      -21.74665291842995,
+      0.017239000273402538,
+      92.87832785955915
+    ],
+    "sha256": "0e8f83d6a0868198fb9b254469b58ad20ae0a29d53121f2ec25f09f43f0c9892",
+    "seats": {
+      "rear_gauge_mm": [
+        8.381959279386942,
+        8.381959279386942
+      ],
+      "top_gauge_mm": [
+        3.389472424554443,
+        3.389472424554443
+      ],
+      "lower_gauge_mm": [
+        3.3895147387803024,
+        3.3895147387803024
+      ],
+      "stop_contact_mm2": [
+        35.999926434871085,
+        35.999926434871085
+      ],
+      "front_seat_samples": 242
+    },
+    "ramp_normal_skin_mm": 2.2050784715000527
+  },
+  "tail_clearance_50_mm": 3.1528645002689046,
+  "frame_clearance_50_mm": 1.3481164377689083,
+  "motion": {
+    "steps": 81,
+    "stroke_mm": 29.36488661753218,
+    "drive_to_ramp_band_mm": 1.1515538963215324,
+    "nearest": "N20",
+    "nearest_at_deg": 0.0,
+    "angle_step_deg": 0.5,
+    "overrun_40p5_intersects": true,
+    "tolerance_mm": 0.001,
+    "shell_guard_mm": 0.85,
+    "slider_guard_mm": 0.44
+  }
+}

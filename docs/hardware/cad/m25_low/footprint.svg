@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <title>WAVE ROVER 四柱与软垫位置 1:1 纸样</title>
+  <style>
+    text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:4px;fill:#222526}
+    .pad{stroke:#147346;stroke-width:.32;fill:#e0f4e8}
+    .thin{stroke:#393e40;fill:none;stroke-width:.25}
+    .dash{stroke:#595e60;fill:none;stroke-width:.22;stroke-dasharray:3 1}
+  </style>
+  <rect width="210" height="297" fill="white"/>
+  <text x="15" y="20" style="font-size:7px;font-weight:bold">四柱与软垫落点 · 低位上盖</text>
+  <text x="15" y="30">A4 竖向，打印选实际大小 100%，关闭适应页面。先核对底部 50 mm 刻度。</text>
+  <text x="15" y="37">单位 mm。绿框为软垫外缘，虚线为中心线。圆圈只用于剪纸让柱，勿按图钻孔。</text>
+  <g text-anchor="middle">
+    <text x="105" y="53" style="font-size:5px">车头 · 相机</text>
+    <path d="M105 59 L101 65 H109 Z" fill="#303033"/>
+    <!-- 纸样以两排铜柱中心为原点。横向纸坐标 105-Y，竖向纸坐标 130-X。 -->
+    <path d="M105 66 V228 M31 130 H179" class="dash"/>
+    <path d="M62 101 H148 V159 H62 Z" class="dash"/>
+    <path d="M62 76 V85 M148 76 V85 M62 80 H148 M166 101 H177 M166 159 H177 M172 101 V159" class="thin"/>
+    <text x="105" y="78">柱距 86</text>
+    <text transform="translate(177 130) rotate(90)">柱距 58</text>
+    <!-- 车头一对垫和车尾一对垫采用实际足印，不能上下互换。 -->
+    <rect id="front-left" x="41" y="88" width="12" height="10" class="pad"/>
+    <rect id="front-right" x="157" y="88" width="12" height="10" class="pad"/>
+    <text x="47" y="84">前 10 × 12</text>
+    <text x="163" y="84">前 10 × 12</text>
+    <rect id="rear-left" x="41" y="199" width="16" height="18" class="pad"/>
+    <rect id="rear-right" x="153" y="199" width="16" height="18" class="pad"/>
+    <text x="49" y="224">后 18 × 16</text>
+    <text x="161" y="224">后 18 × 16</text>
+    <!-- 纸上车头朝上，橙色虚线表示电路板外沿，后向四口位于下边。 -->
+    <rect x="77.5" y="100" width="55" height="50" style="stroke:#bc6215;fill:none;stroke-dasharray:1 1;stroke-width:.25" id="board"/>
+    <!-- 剪掉直径六毫米的纸圈只为避让柱身，对接螺纹仍为 M2.5。 -->
+    <g class="thin">
+      <circle cx="62" cy="101" r="3"/><circle cx="148" cy="101" r="3"/>
+      <circle cx="62" cy="159" r="3"/><circle cx="148" cy="159" r="3"/>
+      <path d="M57 101 H67 M62 96 V106 M143 101 H153 M148 96 V106 M57 159 H67 M62 154 V164 M143 159 H153 M148 154 V164"/>
+    </g>
+    <text x="105" y="124">主板前移 · 接口朝下</text>
+    <text x="105" y="134">M2.5 × 40 + 6</text>
+    <text x="105" y="191">前后垫中心相距 115</text>
+    <text x="105" y="234" style="font-size:5px">车尾 · 卸料方向</text>
+  </g>
+  <text x="15" y="248">断电后剪开四柱圆圈，沿中心线对齐，避让天线和排针。确认四片绿框均完整落在平面。</text>
+  <text x="15" y="255">脚底至壳面设计缝 1 mm。按实测缝隙选可压缩绝缘垫，贴合后仍需核实四柱肩坐实。</text>
+  <path d="M15 271 H65 M15 268 V274 M25 269 V273 M35 269 V273 M45 269 V273 M55 269 V273 M65 268 V274" class="thin"/>
+  <text x="40" y="281" text-anchor="middle">校验线 50 mm</text>
+  <text x="90" y="273">纸样仅核落点，使用后取下。</text>
+</svg>

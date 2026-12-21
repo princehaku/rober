@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 556" width="1024" height="556" role="img" aria-labelledby="title desc">
+  <title id="title">后脚与上盖耳板的定位和穿螺钉方向</title>
+  <desc id="desc">车头向右，脚位于后轮外侧，后倾约四度后接地。每颗螺钉由车外穿过外垫片、脚、耳板、内垫片及普通螺母。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#b54713"/></marker>
+    <style>
+      text {font:16px "Microsoft YaHei",sans-serif;fill:#243442}
+      .head {font-weight:bold;font-size:21px}
+      .small {font-size:14px}
+      .note {fill:#a33d0a;font-weight:bold}
+      .line {stroke:#b54713;stroke-width:2;fill:none;marker-end:url(#arrow)}
+      .metal {fill:#b7c6cf;stroke:#435464;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1024" height="556" fill="#fafbfd"/>
+  <path d="M490 24V532" stroke="#cad4df"/>
+  <text x="30" y="43" class="head">侧面 · 后脚在轮胎外侧</text>
+  <text x="30" y="78">车尾卸料 ←</text><text x="338" y="78">→ 车头</text>
+  <g transform="translate(438.5,260) scale(2.65,-2.65)">
+    <circle cx="-71.14" cy="-47.936" r="40.586" fill="#414851"/>
+    <circle cx="-71.14" cy="-47.936" r="24" fill="#646d76"/>
+    <circle cx="-71.14" cy="-47.936" r="8" fill="#aab7c1"/>
+    <path d="M-115 50H0V40H-94V34L-97 29V3H-109L-115 21Z" fill="#9aa8b3"/>
+    <g fill="none" stroke-linecap="round" stroke="#208452">
+      <path d="M-109 24L-103 9" stroke-width="11"/>
+      <path d="M-109 24L-127 -81.52 M-103 9L-123 -81.52" stroke-width="4.8"/>
+      <path d="M-127 -81.52H-123" stroke-width="6"/>
+      <path d="M-118 -28H-111.2" stroke-width="4"/>
+    </g>
+    <circle cx="-109" cy="24" r="3.5" fill="#dae3e8"/><circle cx="-103" cy="9" r="3.5" fill="#dae3e8"/>
+    <circle cx="-109" cy="24" r="1.5" fill="#394249"/><circle cx="-103" cy="9" r="1.5" fill="#394249"/>
+  </g>
+  <text x="246" y="115">上盖一体耳板</text>
+  <path d="M238 107L184 151" class="line"/>
+  <text x="22" y="172" class="small">扳手从车尾进</text><path d="M26 196H126" class="line"/>
+  <text x="231" y="215">两颗螺钉防转</text>
+  <path d="M223 209L182 233" class="line"/>
+  <text x="246" y="335" text-anchor="middle" style="fill:white">后轮</text>
+  <path d="M30 495H460" stroke="#5e6a70" stroke-width="2"/>
+  <text x="25" y="447" class="note">4 mm</text><path d="M72 453L96 489" class="line"/>
+  <text x="30" y="528">前轮抬起约 7 mm，后脚才接地</text>
+  <text x="520" y="43" class="head">横剖面 · 每侧装两组</text>
+  <text x="520" y="78">车内</text><text x="948" y="78">车外</text>
+  <text x="520" y="122" class="small">5.5 mm 薄开口扳手</text>
+  <text x="817" y="122" class="small">2.5 mm 内六角</text>
+  <path d="M598 131L639 207 M906 131V207" class="line"/>
+  <rect x="669.2" y="174" width="93.5" height="190" fill="#9aa8b3"/>
+  <rect x="762.7" y="174" width="85" height="190" fill="#208452"/>
+  <path d="M669.2 239H847.7V299H669.2Z" fill="#fafbfd"/>
+  <g class="metal">
+    <path d="M619 229L626 222H653L660 229V309L653 316H626L619 309Z"/>
+    <rect x="660" y="209.5" width="9.2" height="119"/>
+    <rect x="847.7" y="209.5" width="9.3" height="119"/>
+    <path d="M585 244H857V294H585Z"/>
+    <path d="M857 221H908V248H883V290H908V317H857Z"/>
+  </g>
+  <path d="M994 269H921" class="line"/>
+  <text x="921" y="250" class="small note">往内穿</text>
+  <text x="577" y="355">普通母</text>
+  <text x="698" y="347">耳板</text><text x="789" y="347" style="fill:white">后脚</text>
+  <path d="M701 394L665 338 M814 394L853 338" class="line"/>
+  <text x="758" y="402" text-anchor="middle">两面各一片平垫</text>
+  <text x="520" y="459" class="note">每车四颗 M3×16、四颗普通母、八片平垫</text>
+  <text x="520" y="490">两脚不接触平地。倒车、地毯和门槛易刮碰。</text>
+  <text x="520" y="528" class="small">局部剖面示意，未画螺纹。请按 STL 原尺寸试配。</text>
+</svg>

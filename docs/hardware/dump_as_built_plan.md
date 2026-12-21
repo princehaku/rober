@@ -1,3 +1,5 @@
+> 2026-12-21 [M2.5 低位后卸试装版](cad/m25_low/README.md)将 Orange Pi 向车头移 30 mm，前塔降 8 mm，新增缓坡斗和固定双脚。[整车查看件](cad/m25_low/M25-low-VIEW-ONLY.stl) · [X2D PETG 分件](cad/m25_low/M25-low-X2D-PETG.zip) · [挂袋试算](cad/m25_low/stability/README.md)。500 g 在后低 5° 时接近抬头，先在平地做有防护的空斗试验。
+
 > 2026-12-21 [M2.5 整车后卸稳定性仿真](cad/m25_40_stability/README.md)及 [500 g 与 250 g 对照图](cad/m25_40_stability/comparison.png)。假设后低 5°、500 g 袋重心越唇且上移各 25 mm，接近后翻临界。仅为布局评估，未改打印版或核定载重。
 
 > 2026-12-21 [M2.5 三段套筒与一体中框](cad/m25_40_stack/README.md)更正四柱螺纹。按对边 4、柱肩高 40、外牙向上 6 mm 选型，先量尺寸并试单柱和四孔样板。[整车查看件](cad/m25_40_stack/M25-40-stack-VIEW-ONLY.stl)与 [X2D PETG 包](cad/m25_40_stack/M25-40-stack-X2D-PETG.zip)已更新，下面的 M3 柱版仅存档。
