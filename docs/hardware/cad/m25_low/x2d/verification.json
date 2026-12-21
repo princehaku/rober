@@ -1,0 +1,264 @@
+{
+  "source_sha256": "35a63326d7619ad88969fb09b96891509dec66f70f0659d365cdba4f67fc2fe4",
+  "inputs": {
+    "contract": "x2d-v6-offline-2",
+    "tool_exe_sha256": "e8b885eed963125292b0bbfa55027b1fa9128877713910d37fc97ca761293778",
+    "tool_dll_sha256": "9f918a948a0590cee425e3f913cc897401656b3c7c4faa89e4d1ec1726cb36bc",
+    "profiles_sha256": {
+      "machine.json": "03ceac1870f00c6161afe20c8856241f7fac9cfc11496b9d2dc8db02063d4959",
+      "process.json": "e415098901f50c607fef6bfd138fb51c89bdfc5796005ad913397ab7abfd4090",
+      "filament.json": "705620ab6461c2d2ba53e41caf7bdfbb6832da4ddada5af26aa0c9c78e3cc136"
+    },
+    "orientation": "exported STL, translation only",
+    "bed": "Textured PEI Plate"
+  },
+  "projects": {
+    "M25-low-X2D-Fit.3mf": {
+      "sha256": "9192cc133820ff033c8f1a5b7eb564d336bf87e9abf24bc03e4a7af97e9f0568",
+      "max_vertex_error_mm": 1.9455322259887e-06,
+      "plates": [
+        {
+          "plate": 1,
+          "label": "白色 先试 AF4 单柱",
+          "pieces": {
+            "coupon": 1
+          },
+          "first_layer_bbox_mm": [
+            116.33476,
+            116.33498000000002,
+            139.66522,
+            139.66522
+          ],
+          "min_gap_mm": null,
+          "seconds": 2375,
+          "physical_nozzle": 0,
+          "outside": false,
+          "warnings": "",
+          "model_g": 7.53509,
+          "support_g": 0.17492,
+          "adhesion_g": 0.06493,
+          "total_g": 7.77493
+        },
+        {
+          "plate": 2,
+          "label": "白色 再试四孔",
+          "pieces": {
+            "mount_coupon": 1
+          },
+          "first_layer_bbox_mm": [
+            85.33481,
+            71.3348,
+            170.66520000000003,
+            184.66519000000002
+          ],
+          "min_gap_mm": null,
+          "seconds": 1709,
+          "physical_nozzle": 0,
+          "outside": false,
+          "warnings": "",
+          "model_g": 10.99141,
+          "support_g": 0,
+          "adhesion_g": 0.42413,
+          "total_g": 11.41553
+        },
+        {
+          "plate": 3,
+          "label": "白色 铰链与传动",
+          "pieces": {
+            "hinge_coupon": 1,
+            "shaft_coupon": 1,
+            "thread_coupon": 1,
+            "male_coupon": 1
+          },
+          "first_layer_bbox_mm": [
+            74.3293,
+            92.3293,
+            165.65683,
+            164.6707
+          ],
+          "min_gap_mm": 29.000003337860107,
+          "seconds": 1909,
+          "physical_nozzle": 0,
+          "outside": false,
+          "warnings": "",
+          "model_g": 7.71816,
+          "support_g": 0.04907,
+          "adhesion_g": 0.31337,
+          "total_g": 8.0806
+        },
+        {
+          "plate": 4,
+          "label": "白色 仅备选 AF4.5 单柱",
+          "pieces": {
+            "coupon_af45": 1
+          },
+          "first_layer_bbox_mm": [
+            116.33477,
+            116.33499,
+            139.66523,
+            139.66523
+          ],
+          "min_gap_mm": null,
+          "seconds": 2373,
+          "physical_nozzle": 0,
+          "outside": false,
+          "warnings": "",
+          "model_g": 7.47427,
+          "support_g": 0.19997,
+          "adhesion_g": 0.06493,
+          "total_g": 7.73917
+        }
+      ],
+      "total_g": 35.01
+    },
+    "M25-low-X2D-PETG.3mf": {
+      "sha256": "6fa9a4c1c99a6195c147d39aeca173d1de5dcfb4c9774f4d602793b019989120",
+      "max_vertex_error_mm": 4.28637694938061e-06,
+      "plates": [
+        {
+          "plate": 1,
+          "label": "绿色 底条与防倾脚",
+          "pieces": {
+            "skid": 2,
+            "bottom": 2
+          },
+          "first_layer_bbox_mm": [
+            32.1004,
+            66.31978000000001,
+            223.91107000000002,
+            189.67106
+          ],
+          "min_gap_mm": 19.75,
+          "seconds": 2729,
+          "physical_nozzle": 0,
+          "outside": false,
+          "warnings": "",
+          "model_g": 18.57904,
+          "support_g": 0,
+          "adhesion_g": 0.99914,
+          "total_g": 19.57818
+        },
+        {
+          "plate": 2,
+          "label": "橙色 主板中框",
+          "pieces": {
+            "middle": 1
+          },
+          "first_layer_bbox_mm": [
+            87.33477,
+            73.33476,
+            168.66523,
+            182.66522
+          ],
+          "min_gap_mm": null,
+          "seconds": 2030,
+          "physical_nozzle": 0,
+          "outside": false,
+          "warnings": "",
+          "model_g": 11.50291,
+          "support_g": 0,
+          "adhesion_g": 0.61414,
+          "total_g": 12.11705
+        },
+        {
+          "plate": 3,
+          "label": "灰色 转轴与丝杆",
+          "pieces": {
+            "rear_barrel": 2,
+            "lower_sleeve": 1,
+            "rear_nut_cap": 2,
+            "screw": 1,
+            "washer": 2,
+            "upper_sleeve": 1
+          },
+          "first_layer_bbox_mm": [
+            75.33691,
+            75.34161,
+            180.66309,
+            180.66309
+          ],
+          "min_gap_mm": 25.00260639190674,
+          "seconds": 4289,
+          "physical_nozzle": 0,
+          "outside": false,
+          "warnings": "",
+          "model_g": 9.14152,
+          "support_g": 1.0998,
+          "adhesion_g": 0.32493,
+          "total_g": 10.56626
+        },
+        {
+          "plate": 4,
+          "label": "黑色 驱动",
+          "pieces": {
+            "lower_shell": 1,
+            "upper_shell": 1,
+            "slider": 1,
+            "input_gear": 1,
+            "shaft_cap": 1
+          },
+          "first_layer_bbox_mm": [
+            44.293220000000005,
+            51.32470000000001,
+            211.70678,
+            196.57070000000002
+          ],
+          "min_gap_mm": 25.002599716186523,
+          "seconds": 10826,
+          "physical_nozzle": 0,
+          "outside": false,
+          "warnings": "",
+          "model_g": 45.41666,
+          "support_g": 6.767,
+          "adhesion_g": 0.82259,
+          "total_g": 53.00625
+        },
+        {
+          "plate": 5,
+          "label": "橙色 后卸斗",
+          "pieces": {
+            "bucket": 1
+          },
+          "first_layer_bbox_mm": [
+            94.18521000000001,
+            39.520880000000005,
+            165.1707,
+            216.47971
+          ],
+          "min_gap_mm": null,
+          "seconds": 22576,
+          "physical_nozzle": 0,
+          "outside": false,
+          "warnings": "",
+          "model_g": 188.13594,
+          "support_g": 12.40742,
+          "adhesion_g": 0.18616,
+          "total_g": 200.72952
+        },
+        {
+          "plate": 6,
+          "label": "灰色 一体上盖",
+          "pieces": {
+            "upper": 1
+          },
+          "first_layer_bbox_mm": [
+            30.889670000000002,
+            2.11897,
+            225.11098,
+            253.88187000000002
+          ],
+          "min_gap_mm": null,
+          "seconds": 54582,
+          "physical_nozzle": 0,
+          "outside": false,
+          "warnings": "",
+          "model_g": 300.22879,
+          "support_g": 207.64705,
+          "adhesion_g": 0.06854,
+          "total_g": 507.9444
+        }
+      ],
+      "total_g": 803.942
+    }
+  }
+}

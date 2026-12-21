@@ -1,5 +1,7 @@
 # WAVE ROVER · M2.5 低位后卸试装版
 
+**拓竹 X2D 可编辑工程**　[先打试样 4 盘](x2d/M25-low-X2D-Fit.3mf) · [正式件 6 盘](x2d/M25-low-X2D-PETG.3mf) · [选盘与换色说明](x2d/README.md)
+
 [整车查看 STL](M25-low-VIEW-ONLY.stl) · [X2D PETG 分件包](M25-low-X2D-PETG.zip) · [安装顺序和五金](PRINT_GUIDE.txt) · [数量表](print_quantities.json) · [可编辑上盖与中框](stack.scad)
 
 **先空斗，再在有独立防倾保护的水平地面逐步试轻载。** 固定后脚在车头抬起后才接地。500 g 袋子挂在出口时，车尾低 5° 就已接近抬头，暂不安排坡上卸料。此版只做了离线验证，250 g 和 500 g 均为试算工况。
