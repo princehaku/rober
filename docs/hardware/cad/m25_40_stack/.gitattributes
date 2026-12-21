@@ -1,0 +1,2 @@
+# 只冻结本批导出、切片和打包字节，便于比对 Git 回读结果。
+* -text whitespace=cr-at-eol

@@ -1,3 +1,5 @@
+> 2026-12-21 [M2.5 三段套筒与一体中框](cad/m25_40_stack/README.md)更正四柱螺纹。按对边 4、柱肩高 40、外牙向上 6 mm 选型，先量尺寸并试单柱和四孔样板。[整车查看件](cad/m25_40_stack/M25-40-stack-VIEW-ONLY.stl)与 [X2D PETG 包](cad/m25_40_stack/M25-40-stack-X2D-PETG.zip)已更新，下面的 M3 柱版仅存档。
+
 > 2026-12-21 [三段套筒与一体中框](cad/m3_40_stack/README.md)沿用 4 根完整 M3×40+6 铜柱。下段两根同款底条，中段四闭环与 Orange Pi 安装框一体，上段随新盖打印。取消扎带，软环按柱肩坐实后的实缝选厚。[爆炸图](cad/m3_40_stack/exploded.png)和 [A4 软环及板位纸样](cad/m3_40_stack/board-fit.svg)已附。旧长套筒上盖不能混用。
 
 > 2026-12-21 [Orange Pi Zero 3 四孔安装框](cad/m3_40_opi/README.md)沿用加固上盖，补打一件约 8.26 g。四角用 M2.5×14，框用四条扎带锁在套筒双挡环间。[手册与孔距参考](cad/m3_40_opi/HOLE_REFERENCE.md)及 [A4 试配纸样](cad/m3_40_opi/board-fit.svg)已附，螺头间隙、扎带和原车板针待试装。

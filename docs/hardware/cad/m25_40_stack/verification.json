@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "wall_head_spacer_min_mm": {
+      "demo": [
+        0.35,
+        0.47,
+        0.95
+      ],
+      "derived": [
+        0.361,
+        0.422,
+        0.939
+      ],
+      "hand": [
+        0.4,
+        0.42,
+        0.9
+      ]
+    },
+    "plug_gaps_mm": [
+      0.67,
+      1.72,
+      2.21
+    ],
+    "tip_nominal_gap_mm": [
+      2.2,
+      2.6
+    ],
+    "movement_min_z_mm": 42.7,
+    "hardware": {
+      "full_thread_required_mm": 5.0,
+      "shoulder_nominal_mm2": 7.251,
+      "thread_radial_clearance_mm": 0.1983,
+      "socket_radial_clearance_mm": 0.5448
+    },
+    "dxf": {
+      "upper": {
+        "holes": [
+          "302",
+          "303",
+          "311",
+          "32E"
+        ],
+        "diameter_mm": 2.6
+      },
+      "lower": {
+        "holes": [
+          "2DFB",
+          "2DFC",
+          "2DFD",
+          "2E2F"
+        ],
+        "diameter_mm": 2.05
+      }
+    },
+    "rail_land_mm2": [
+      249.157,
+      249.157
+    ],
+    "control_tool_min_gap_mm": 3.21,
+    "post_body_radial_min_mm": 0.3873,
+    "pillar_pitch_mm": [
+      58,
+      86
+    ],
+    "section_mm": {
+      "area_mm2": 190.0,
+      "Iy_mm4": 2816.886,
+      "min_W_mm3": 319.527
+    },
+    "stack_mm": [
+      8,
+      9,
+      1,
+      22
+    ],
+    "vehicle_faces": 626042
+  },
+  "view_sha256": "cb919fb4bcdd8524a55326e008163db83b8ec898dffe30ae0d85e27ed575e182",
+  "zip_sha256": "74765a5ac571ba5acbf2d0d5433c82382317fe0e57cf0124935027da2304e991"
+}
