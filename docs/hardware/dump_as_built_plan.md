@@ -1,3 +1,5 @@
+> 2026-12-21 [M2.5 整车后卸稳定性仿真](cad/m25_40_stability/README.md)及 [500 g 与 250 g 对照图](cad/m25_40_stability/comparison.png)。假设后低 5°、500 g 袋重心越唇且上移各 25 mm，接近后翻临界。仅为布局评估，未改打印版或核定载重。
+
 > 2026-12-21 [M2.5 三段套筒与一体中框](cad/m25_40_stack/README.md)更正四柱螺纹。按对边 4、柱肩高 40、外牙向上 6 mm 选型，先量尺寸并试单柱和四孔样板。[整车查看件](cad/m25_40_stack/M25-40-stack-VIEW-ONLY.stl)与 [X2D PETG 包](cad/m25_40_stack/M25-40-stack-X2D-PETG.zip)已更新，下面的 M3 柱版仅存档。
 
 > 2026-12-21 [三段套筒与一体中框](cad/m3_40_stack/README.md)沿用 4 根完整 M3×40+6 铜柱。下段两根同款底条，中段四闭环与 Orange Pi 安装框一体，上段随新盖打印。取消扎带，软环按柱肩坐实后的实缝选厚。[爆炸图](cad/m3_40_stack/exploded.png)和 [A4 软环及板位纸样](cad/m3_40_stack/board-fit.svg)已附。旧长套筒上盖不能混用。
