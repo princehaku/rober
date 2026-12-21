@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "wall_head_spacer_min_mm": {
+      "demo": [
+        0.35,
+        0.47,
+        0.95
+      ],
+      "derived": [
+        0.361,
+        0.422,
+        0.939
+      ],
+      "hand": [
+        0.4,
+        0.42,
+        0.9
+      ]
+    },
+    "ring_radial_gap_mm": 0.3455,
+    "plug_gaps_mm": [
+      0.67,
+      1.72,
+      2.21
+    ],
+    "chassis_top_mm": 2.0,
+    "tip_nominal_gap_mm": [
+      2.2,
+      2.6
+    ],
+    "axial_play_estimate_mm": 1.0,
+    "movement_min_z_mm": 42.7,
+    "latch_tool_ceiling_mm": 38.5
+  },
+  "view_sha256": "b29b3737caae8536226de2ad8ec04e4da6f5d125e0c9fe07109d0629fa7762fe",
+  "zip_sha256": "6a762eef85e54f39311e8e7c1ecf2aa0a7af4e11e07da9106a2913bc6d7d9a94",
+  "frame_sha256": "c32fb9575bddbf6a33a58cdb2fd685d0ec0d342ce5b793cb164c40225f228c41"
+}

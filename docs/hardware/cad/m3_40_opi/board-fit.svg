@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <style>
+    text{font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#203638;font-size:4px}
+    .h{font-size:7px;font-weight:bold}.k{font-size:5px;font-weight:bold}
+    .slot{stroke:#a83725;stroke-width:.18;fill:#f6e5d9}
+    .safe{fill:#146243}
+    .pcb{stroke-width:.2;stroke:#173d36;fill:#edf8f3}
+    .mark{stroke:#102929;stroke-width:.2;fill:none}
+    .hint{fill:#516563;font-size:3.5px}
+  </style>
+  <text x="18" y="22" class="h">Orange Pi Zero 3   /   四角穿杆试配</text>
+  <text x="18" y="33">A4 实际大小 100% 打印，关闭适合页面。先量下方横、竖两条校验线。</text>
+  <text x="18" y="42">请在断电时对准板边。主板正面朝上，四个接口朝左，26 针排针朝上。</text>
+  <text x="105" y="63" text-anchor="middle" class="k">26 针侧</text>
+  <text x="72" y="94" text-anchor="end">车尾</text>
+  <text x="72" y="101" text-anchor="end">四口朝左</text>
+  <text x="137" y="94">车头</text>
+  <text x="137" y="101">背面 TF 抽出</text>
+  <!-- 以纸上 (130, 98) 为车体 XY 零点。水平向右为正 X，竖直向上为正 Y。 -->
+  <rect class="pcb" x="80" y="70.5" width="50" height="55"/>
+  <text x="105" y="99" text-anchor="middle">50 × 55 mm</text>
+  <path class="mark" d="M78 70.5h-4 M78 125.5h-4 M80 68v-4 M130 68v-4 M132 70.5h4 M132 125.5h4 M80 128v4 M130 128v4"/>
+  <!-- 红边是实际槽口。绿区为留加工余量的杆中心范围，轴头和元件另核。 -->
+  <rect class="slot" x="79.8" y="71.4" width="5.4" height="3.4" rx="1.7"/>
+  <rect class="slot" x="124.8" y="71.4" width="5.4" height="3.4" rx="1.7"/>
+  <rect class="slot" x="79.8" y="121.2" width="5.4" height="3.4" rx="1.7"/>
+  <rect class="slot" x="124.8" y="121.2" width="5.4" height="3.4" rx="1.7"/>
+  <rect class="safe" x="81.5" y="72.9" width="2" height=".4"/>
+  <rect class="safe" x="126.5" y="72.9" width="2" height=".4"/>
+  <rect class="safe" x="81.5" y="122.7" width="2" height=".4"/>
+  <rect class="safe" x="126.5" y="122.7" width="2" height=".4"/>
+  <text x="105" y="137" text-anchor="middle" class="k">13 针侧</text>
+  <text x="18" y="158" class="k">透过实板四孔检查</text>
+  <text x="18" y="169">1   红色外轮廓是打印框的四个 5.4 × 3.4 mm 槽口。无需扩主板孔。</text>
+  <text x="18" y="179">2   绿色细条是 M2.5 螺杆中心的建议试配区，四孔中心应同时落入。</text>
+  <text x="18" y="189">3   取下纸样，另试 Ø4.5 螺头与板面绝缘垫。先检查 HDMI 焊耳和天线侧。</text>
+  <text x="18" y="199">4   再将四根螺杆穿过隔柱和框，确认无顶碰、无拉偏，再依次轻锁。</text>
+  <text x="18" y="212" class="hint">厂家手册仅标四孔 Ø3。此纸样用于核对小框，不能用于在板或车壳上钻孔。</text>
+  <text x="18" y="219" class="hint">四孔不合或头部挤碰时请停装。打印机缩放、纸张变形会影响读数。</text>
+  <g class="mark">
+    <path d="M25 253H75 M25 250v6 M75 250v6"/>
+    <path d="M175 230V280 M172 230h6 M172 280h6"/>
+  </g>
+  <text x="50" y="247" text-anchor="middle">50 mm</text>
+  <text x="167" y="256" text-anchor="end">50 mm</text>
+</svg>
