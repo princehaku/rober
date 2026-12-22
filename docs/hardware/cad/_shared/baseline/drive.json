@@ -1,0 +1,58 @@
+{
+  "lower_shell": {
+    "sha256": "cb5eaf039708d6eed7232c23cbf449d2591823aa02dfd2bbec16fb02da68949c",
+    "native_print_min_mm": [
+      -23.8,
+      -8.0,
+      0.0
+    ]
+  },
+  "upper_shell": {
+    "sha256": "01e6f6b7c8c761f10d6d561d6f884439de1005a642a67b4c5ae4e09948ad4e82",
+    "native_print_min_mm": [
+      -23.8,
+      -75.8,
+      0.0
+    ]
+  },
+  "slider": {
+    "sha256": "b2c5bc07864dd50cc6998a55b58e5c58d2811458ddb228e83c6b14f50c7f0dd9",
+    "native_print_min_mm": [
+      -10.0,
+      -8.5,
+      0.0
+    ]
+  },
+  "input_gear": {
+    "sha256": "b4ef5358cc5aa48a661ea2e561e6cd0903a0e29fcc3a896d1f7a5cb07fc02926",
+    "native_print_min_mm": [
+      -10.9974,
+      -10.9974,
+      -1.90735e-07
+    ]
+  },
+  "shaft_cap": {
+    "sha256": "aca794c18b95efb496a5cd6306bf4ddd39e8bc67b7176d83cdfbf0186a977ea2",
+    "native_print_min_mm": [
+      1.02361,
+      0.299999,
+      -5.72205e-07
+    ]
+  },
+  "screw": {
+    "sha256": "c0ef68ceb8ec049d85d2da700d88b4c970285a1d35d398db33e00e9f76f3cbc1",
+    "native_print_min_mm": [
+      -10.9974,
+      -10.9974,
+      0.0
+    ]
+  },
+  "washer": {
+    "sha256": "0f7fe3f669ee2ed058bc6f26b23a206422ce7732c0d9dfa86c7e008e381439af",
+    "native_print_min_mm": [
+      -6.0,
+      -6.0,
+      0.0
+    ]
+  }
+}

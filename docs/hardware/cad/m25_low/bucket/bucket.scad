@@ -1,6 +1,6 @@
 // 固定调用原斗的铰耳、止挡、托面保护岛和运动销耳，防止重新描孔带来同轴误差。
 // 后轴是局部 XZ 零点，局部 +X 向相机，车面坐标的组合变换见 check.py。
-include <../../x2d_upright_v7/upright_dump.scad>
+include <../../_shared/upright_dump.scad>
 part="none";
 
 // 让后壁与舌板共线，袋子从坡脚滑过出口时没有第二个凸台或反坡。

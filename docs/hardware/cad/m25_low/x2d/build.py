@@ -14,12 +14,12 @@ from zipfile import ZipFile
 import numpy as np
 import trimesh
 
-# 导入旧版只读工具，沿用同一套配置校验、离线进程、耗材统计逻辑。
+# 导入共享切片工具，沿用同一套配置校验、离线进程、耗材统计逻辑。
 # 任何临时设置、Studio 数据目录和切片工件均在系统临时目录内。
 HERE = Path(__file__).resolve().parent
 KIT = HERE.parent / "M25-low-X2D-PETG.zip"
 EXE = HERE.parents[4] / "tools/bambu-studio/2.9.2.65/bambu-studio.exe"
-sys.path.insert(0, str(HERE.parents[1] / "x2d_upright_v7"))
+sys.path.insert(0, str(HERE.parents[1] / "_shared"))
 import slice_compare as slicer
 
 # 按原数量表的耗材颜色分盘，主喷嘴每盘只用一色，避免盘中换料。

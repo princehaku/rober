@@ -12,14 +12,14 @@ HERE = Path(__file__).resolve().parent
 CAD = HERE.parent.parent
 VENDOR = CAD.parents[1] / 'vendor'
 # 复用原车冻结切片协议，禁止默认输出回到历史批次。
-spec = importlib.util.spec_from_file_location('skid_v11', CAD/'x2d_m3_posts_v11/build.py')
+spec = importlib.util.spec_from_file_location('skid_v11', CAD/'_shared/build.py')
 v11 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(v11)
 v11.ROOT = HERE
 # 以同一张单件打印两份，防止把查看件导入切片器作为同一件。
 v11.PARTS = {'skid': (2, '绿色', [32.5, 114.02, 5])}
 # 工具目录未安装额外图库，使用历史脚本按共边检查连通性。
-components = v11.load('skid_parts', CAD/'x2d_lightweight_v6/export.py').components
+components = v11.components
 
 
 def triangles(mesh):
@@ -132,7 +132,7 @@ def motion(car, bucket, meshes):
     assert np.isclose(level, -88.52225)
     print('PASS bucket lower bound', round(float(floor), 3), 'mm, 144 mm discharge channel')
     for sy in (-1, 1):
-        # 与 m25_40_stability/simulate.py 一致，从厂家轮毂两侧最外圆分别拟合轴心。
+        # 与 _shared/reference.py 一致，从厂家轮毂两侧最外圆分别拟合轴心。
         axle = []
         for sx in (-1, 1):
             q = np.unique(pts[(sx*(pts[:, 0]+22) > 0) & (sy*pts[:, 1] > 86)], axis=0)[:, [0, 2]]
@@ -174,7 +174,7 @@ def run():
     assert np.allclose(part.extents, v11.PARTS['skid'][2])
     report = HERE/'slicing.json'
     # 复用上轮已验切片的前提是单件哈希及完整配置都一致。
-    prior = json.loads((CAD/'m25_40_stack/slicing.json').read_bytes())
+    prior = json.loads((CAD/'_shared/baseline/slicing.json').read_bytes())
     if (not report.exists() or
             json.loads(report.read_text())['parts']['skid']['record']['stl_sha256'] != v11.sha(HERE/'skid.stl')):
         v11.slice_parts(['skid'])
@@ -191,7 +191,7 @@ def run():
     upper = trimesh.load_mesh(HERE.parent/'upper.stl').apply_transform(
         [[0, 1, 0, -116], [-1, 0, 0, 94], [0, 0, 1, 1], [0, 0, 0, 1]])
     fit(upper, meshes)
-    # 厂家车模对齐四柱孔中心，采用 m25_40_stack 的 Z0 壳面坐标。
+    # 厂家车模对齐四柱孔中心，采用共享基线的 Z0 壳面坐标。
     car = trimesh.load_mesh(VENDOR/'waveshare_wave_rover/WAVE ROVER_MODEL_STL.stl', process=False)
     car.apply_transform([[0, 1, 0, -22.641541], [-1, 0, 0, 0], [0, 0, 1, -52.7359], [0, 0, 0, 1]])
     motion(car, trimesh.load_mesh(HERE.parent/'bucket/world.stl'), meshes)

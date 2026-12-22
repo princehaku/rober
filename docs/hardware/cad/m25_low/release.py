@@ -17,11 +17,12 @@ from PIL import Image
 # 柱距、底口与工具井均与已发布的对边 4 版一致，未按螺纹值推断柱身。
 # 零件下方绝缘距离的依据见本地 Orange Pi 机械参考及板孔交叉核对。
 ROOT = Path(__file__).resolve().parent
-PREV = ROOT.parent/'m25_40_stack'
-spec = importlib.util.spec_from_file_location('stack_reference', PREV/'release.py')
+SHARED = ROOT.parent/'_shared'
+PREV = SHARED/'parts'
+spec = importlib.util.spec_from_file_location('stack_reference', SHARED/'foundation.py')
 old = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(old)
-base, opi, braced, v11 = old.base, old.opi, old.braced, old.v11
+geom, refs, v11 = old.geom, old.refs, old.v11
 # 当前目录只导出两种改过的主件。子件在各自的子目录生成。
 PARTS = {'middle': (1, '橙色', [72, 100, 9]), 'upper': (1, '灰色', [188, 244, 126])}
 v11.ROOT, v11.PARTS = ROOT, PARTS
@@ -61,7 +62,7 @@ def export(names):
                 target.write_bytes(fresh.read_bytes())
         # 封闭性和正向体积只能排除开口及反面，另按共边连接数排除独立碎块。
         m = trimesh.load_mesh(target)
-        assert m.is_volume and m.is_watertight and base.MESH.components(m) == 1
+        assert m.is_volume and m.is_watertight and v11.components(m) == 1
         assert np.allclose(m.bounds, [[0, 0, 0], PARTS[name][2]], atol=.001), m.bounds
         print('PASS solid', name, m.extents, m.volume, flush=True)
         v11.slice_parts([name])
@@ -118,7 +119,7 @@ def board_service(middle, upper, devices, car):
     # 三组试配资料仍是旧板坐标系。退回 30 后测量杆、头、隔柱，套柱位置另在整车系核对。
     local = middle.copy().apply_translation([-DX, 0, 0])
     # 从独立模块实例调用原板孔资料，以便将宽松的三角外接框筛选细化为真实相交检测。
-    fast = v11.load('board_slot_reference', PREV.parent/'m3_40_opi/release.py')
+    fast = v11.load('board_slot_reference', SHARED/'geometry.py')
     fast.empty = exact_empty
     seating = fast.fasteners(local)
     # 正控防漏判。把槽内探针偏到实体座上，必须发现真实侧壁。
@@ -140,22 +141,22 @@ def board_service(middle, upper, devices, car):
         for y in [-25, 25]:
             roof = hi[((lo[:, :2] < [x+4, y+4]) & (hi[:, :2] > [x-4, y-4])).all(1), 2].max()
             # 检查实际装配中的螺丝位置以及下端长度，不能只把板框的槽移过去。
-            assert abs(base.COMMON.vertical_intervals(devices, x, y)[0][0]-4.6) < .001
+            assert abs(geom.vertical_intervals(devices, x, y)[0][0]-4.6) < .001
             assert roof < 2.001
             tips.append(round(4.2-roof, 3))
     # 插拔服务盒按板背 TF、车尾四口直拔 130 含卡扣、散热器顶面分别验。
     # 线材只能在所有几何叠合之后插入。此处检查裸插头尺寸，不推算线缆弯曲半径。
     for m in [car, upper, middle]:
-        opi.empty(m, [17.7, -21.55, 13], [67, -9.95, 16.4])
-        opi.empty(m, [-182, -23, 15], [-21, 23, 38.5])
-        opi.empty(m, [2, -10, 32.2], [22, 10, 39.99])
+        geom.empty(m, [17.7, -21.55, 13], [67, -9.95, 16.4])
+        geom.empty(m, [-182, -23, 15], [-21, 23, 38.5])
+        geom.empty(m, [2, -10, 32.2], [22, 10, 39.99])
     # 车顶罩下的垂直接近范围覆盖插头端面最外点和紧固组件最宽垫片。
-    opi.empty(upper, [-53, -29, 0], [32, 29, 39.99])
+    geom.empty(upper, [-53, -29, 0], [32, 29, 39.99])
     # 额外检查滑入带板中框时，柱套、斜撑和开关没有扫过 PCB 元器件。
     # 按接头中心距减相邻两个半宽，宽头 HDMI 可能与供电线挤在一起。
-    gaps = np.diff(opi.XPORT)-np.convolve(opi.WIDTH, [.5, .5], 'valid')
+    gaps = np.diff(geom.XPORT)-np.convolve(geom.WIDTH, [.5, .5], 'valid')
     assert min(gaps) > .65
-    assert all(not base.COMMON.vertical_intervals(middle, x, y) for x, y in base.POSTS)
+    assert all(not geom.vertical_intervals(middle, x, y) for x, y in geom.POSTS)
     print('PASS board +30 / tips / four plugs / TF / latch', tips, gaps)
     return dict(board_shift_mm=DX, board_pcb_xy=[[-20, -27.5], [30, 27.5]], tip_budget_min_mm=tips,
                 hole_head_spacer_mm=seating, plug_gaps_mm=gaps.round(3).tolist(), top_clearance_mm=6.5,
@@ -173,8 +174,8 @@ def main_parts():
     rails = [trimesh.load_mesh(PREV/'bottom.stl').apply_translation([-39, y-7, 0]) for y in (-43, 43)]
     coupon = trimesh.load_mesh(PREV/'coupon.stl').apply_translation([-11, -11, 18])
     # 脚垫测试必须加载新纸样，防止回读旧图通过但新板位的标注发生错位。
-    braced.ROOT = ROOT
-    braced.footprint(car, upper)
+    geom.ROOT = ROOT
+    geom.footprint(car, upper)
     # 只读取旧模块几何定义，输出显式重定向到临时路径，全程不写历史目录。
     with tempfile.TemporaryDirectory() as directory:
         # 软环、四垫、铜柱和紧固件沿用冻结版脚本，只有主板从本批独立入口导出。
@@ -187,14 +188,14 @@ def main_parts():
             return trimesh.load_mesh(out)
         foam, devices, posts, nut, washer, pads = map(part, ['soft', 'board', 'posts', 'nut', 'washer', 'pads'])
     # 前垫为 10 乘 12，后垫为 18 乘 16，名义厚度各一毫米。
-    assert base.MESH.components(pads) == 4 and abs(pads.volume-816) < .001
+    assert v11.components(pads) == 4 and abs(pads.volume-816) < .001
     facts = board_service(middle, upper, devices, car)
     # 各种底部避让检查直接读新版三角形，不按上版通过状态推断。
     facts.update(rail_land_mm2=old.verify_foundation(rails, car), dxf=old.dxf_check(),
                  control_clearance_mm=old.clearance(upper, car),
                  hardware=old.hardware(posts, nut, washer, upper),
                  sleeve_clearance_mm=old.interfaces(rails, middle, upper, coupon, foam),
-                 frame_section=braced.section(upper, [190, 2816.886, 319.527]))
+                 frame_section=geom.section(upper, [190, 2816.886, 319.527]))
     return dict(car=car, bottom_left=rails[0], bottom_right=rails[1], middle=middle, upper=upper,
                 devices=devices, foam=trimesh.util.concatenate([foam, pads]), posts=posts,
                 caps=trimesh.util.concatenate([nut, washer])), facts
@@ -204,15 +205,14 @@ def main_parts():
 def groups(new):
     # 按冻结摘要复用整车中不变的原厂壳、摄像头、转轴、传动和雷达示意。
     # 臂、脚、板、斗、套筒、母垫从实际新件或与其配套的真实网格重新装配。
-    # 面序取决于旧件导出工具，整车文件摘要变动即拒绝复用。
-    assert v11.sha(old.VIEW) == 'cb919fb4bcdd8524a55326e008163db83b8ec898dffe30ae0d85e27ed575e182'
-    before = trimesh.load_mesh(old.VIEW, process=False)
+    # 继承机构按原面序提取，厂家车模及面组的独立指纹都须吻合。
+    before = refs.frozen_triangles()
     # 厂家原车包括天线、轮组及中心元件，按实座标校验，避免用删减模型夸大净空。
-    assert np.allclose(before.triangles[:546006], new['car'].triangles+[0, 0, G], atol=.00002)
+    assert np.allclose(before[:546006], new['car'].triangles+[0, 0, G], atol=.00002)
 
     def group(start, end, dz=0):
         # 面序不可合并，旧件路面 Z0 先退回车面 Z0，便于验证模块之间的真实间隙。
-        vertices = before.triangles[start:end].reshape(-1, 3)-[0, 0, G-dz]
+        vertices = before[start:end].reshape(-1, 3)-[0, 0, G-dz]
         return trimesh.Trimesh(vertices, np.arange(len(vertices)).reshape(-1, 3), process=False)
 
     # 前段仍以完整原车开头，其余运动组分开，供独立计算载荷力矩。
@@ -241,7 +241,7 @@ def groups(new):
                                                [0, 1, 0, -84.52], [0, 0, 0, 1]]) for s in (-1, 1)]
     correspond(skid, trimesh.util.concatenate(installed))
     # 最外侧是头部，越障参考面由脚尖决定，两处均在原轮外。
-    assert base.MESH.components(skid) == 2
+    assert v11.components(skid) == 2
     assert np.allclose(fix.extents[1], 205.1) and abs(skid.bounds[0, 2]+G-4) < .005
     return dict(car=body, camera=group(546006, 546234), axle=group(546234, 549714),
                 bucket=bucket, drive=group(553384, 594474), radar=group(594474, 594566, -8),
@@ -295,7 +295,7 @@ def clearance(parts):
     # 车面 Z50 是梁顶。前掌沿 X 的根部截面由旧 24 延展至 56，肩上部不增重。
     # 在梁顶上方 0.01 毫米检查立柱根部截线，以避开共面三角化的重复边。
     width = []
-    for deck in [trimesh.load_mesh(PREV/'upper.stl').apply_transform(UPPER), top]:
+    for deck in [refs.upper_mesh().apply_transform(UPPER), top]:
         for sign in [-1, 1]:
             edges = trimesh.intersections.mesh_plane(deck, [0, 0, 1], [0, 0, 50.01])
             sector = edges[(edges[:, :, 0].min(1) > 70) & ((sign*edges[:, :, 1]).min(1) > 39)]
@@ -321,7 +321,7 @@ def clearance(parts):
     assert abs(max(front)-(low_r-107)) < .001 and np.max(p[:, 0]) <= 167.001
     # 上半部全角度 X 不超过 60，在平斗上沿处实达到与黑色圆柱的最小距离。
     # 驱动包络沿用原始安装 Z50 基准，仅该部分需再下移 10，斗使用本版绝对坐标。
-    drive = base.V10.motion_and_chassis()['drive_continuous_lower_z_mm']
+    drive = old.drive_bounds()
     zmin = min(77 + min(0., p[:, 0].min())*np.sin(np.radians(40)) + min(0., p[:, 1].min()),
                min(drive.values())-10)
     # 转动件均高于板口服务区，侧脚及其最高的硬件也不进入斗内。
@@ -346,7 +346,7 @@ def paper():
     assert [float(rect.get(k)) for k in ('x', 'y', 'width', 'height')] == [77.5, 100, 55, 50]
     # 两个套柱纵列同时对正纸样十字。主板实际四孔中心未获厂家公差，槽尺寸用于试配。
     marks = [e.get('d') for e in pcb.iterfind('.//{*}path') if 'h6 M' in e.get('d')]
-    for x, y in base.POSTS:
+    for x, y in geom.POSTS:
         assert f'M{x+97} {98-y}h6 M{x+100} {95-y}v6' in marks
     # 红框表示真实槽，绿框仅指螺杆中心的首选范围。螺头与焊耳还需要实配。
     for cls, width, height in [('slot', 5.4, 3.4), ('safe', 2, .4)]:
@@ -362,30 +362,29 @@ def paper():
 
 def package():
     # 从上版按白名单继承下条、试件与驱动。上盖中框和斗即使同名也绝不继承。
-    assert v11.sha(old.ZIP) == '74765a5ac571ba5acbf2d0d5433c82382317fe0e57cf0124935027da2304e991'
     replacements = {**PARTS, 'bucket': (1, '橙色', [65, 170, 183.298]),
                     'skid': (2, '绿色', [32.5, 114.02, 5])}
-    with zipfile.ZipFile(old.ZIP) as archive:
-        previous = json.loads(archive.read('print_quantities.json'))
-        rows = [r for r in previous['parts'] if r['id'] not in replacements]
-        files = {r['path']: archive.read(r['path']) for r in rows}
-        # 柱顶样件和软垫尺寸保持不动。上盖爆炸图与主板图都要新做。
-        files['shoulder.png'] = archive.read('shoulder.png')
+    # 清单只取未替换的白名单。每个继承件与原包对应条目逐字节校验。
+    previous = refs.read(refs.KIT/'print_quantities.json')
+    rows = [r for r in previous['parts'] if r['id'] not in replacements]
+    files = {r['path']: (PREV/(r['id']+'.stl')).read_bytes() for r in rows}
+    assert all(hashlib.sha256(files[r['path']]).hexdigest() == r['sha256'] for r in rows)
+    files['shoulder.png'] = (refs.KIT/'shoulder.png').read_bytes()
     # 同名旧文件不能因为仍在仓库中就进入新包，逐件以打印网格字节校验。
     old_hash = {r['sha256'] for r in previous['parts'] if r['id'] in replacements}
     # 追溯所有装机打印件的实切数据，不能把支撑和试件的质量计为防倾配重。
-    records = {v['id']: v['candidate'] for v in base.read(
-        PREV.parent/'x2d_upright_v7/exports/slicing_comparison.json')['parts']}
-    records.update({k: v['record'] for k, v in base.read(PREV/'slicing.json')['parts'].items()})
+    records = {v['id']: v['candidate'] for v in refs.read(
+        refs.KIT/'slicing_comparison.json')['parts']}
+    records.update({k: v['record'] for k, v in refs.read(refs.KIT/'slicing.json')['parts'].items()})
     for name, (count, color, size) in replacements.items():
         # 斗和防倾脚的装机网格另行导出。此处只允许切片坐标的单个模型进入压缩包。
         folder = ROOT if name in PARTS else ROOT/name
-        src, meta = folder/(name+'.stl'), base.read(folder/'slicing.json')
-        assert meta['inputs'] == base.read(PREV/'slicing.json')['inputs']
+        src, meta = folder/(name+'.stl'), refs.read(folder/'slicing.json')
+        assert meta['inputs'] == refs.read(refs.KIT/'slicing.json')['inputs']
         rec = records[name] = meta['parts'][name]['record']
         assert rec['stl_sha256'] == v11.sha(src) and not rec['warning_message']
         solid = trimesh.load_mesh(src)
-        assert solid.is_volume and solid.is_watertight and base.MESH.components(solid) == 1
+        assert solid.is_volume and solid.is_watertight and v11.components(solid) == 1
         assert np.allclose(solid.bounds, [[0, 0, 0], size], atol=.001)
         path = '01_parts/'+name+'.stl'
         rows.append(dict(id=name, path=path, quantity=count, kind='装机', PETG_color=color,

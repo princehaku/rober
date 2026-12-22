@@ -32,7 +32,7 @@
 
 原始输入来自[制造包](../M25-low-X2D-PETG.zip)、[本地打印参考](../../../../vendor/bambu_x2d/PRINT_REFERENCE.md)和[离线切片预设](../../../../vendor/bambu_x2d/SLICING_REFERENCE.md)。[逐盘结果](verification.json)记录数量、首层范围、模型用量、支撑、附着和估时。多件同盘的估算与原逐件切片加总略有差别。
 
-在仓库根目录用以下命令重建两个工程及验证报告。需要本机已归档的切片器和 Python 依赖。重新生成会改变 Studio 分配的 UUID 和文件摘要。
+在仓库根目录用以下命令重建两个工程及验证报告。需要本机已归档的切片器和 Python 依赖。重新生成会覆盖同名工程，并改变 Studio 分配的 UUID 和文件摘要。请先另存个人修改。
 
 ```powershell
 $env:PYTHONPATH='E:/rober/tools/cad-python'

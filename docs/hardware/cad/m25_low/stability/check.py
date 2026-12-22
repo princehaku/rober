@@ -16,12 +16,12 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
 KIT = HERE.parent
-BASE = KIT.parent/'m25_40_stability'
+BASE = KIT.parent/'_shared'
 VIEW = KIT/'M25-low-VIEW-ONLY.stl'
 ZIP = KIT/'M25-low-X2D-PETG.zip'
 # 旧程序的入口带有写文件逻辑，只导入其厂家车轮拟合、冻结网格分组和通用质量参数。
 # 本版直接求各质量块的法向力矩，再用旧档中每个工况的最低轮压独立对照。
-spec = importlib.util.spec_from_file_location('frozen_m25', BASE/'simulate.py')
+spec = importlib.util.spec_from_file_location('frozen_m25', BASE/'reference.py')
 old = importlib.util.module_from_spec(spec)
 sys.modules[spec.name] = old
 spec.loader.exec_module(old)
@@ -46,7 +46,7 @@ def build_data():
     # 旧档对厂家 WAVE ROVER_MODEL_STL.stl 重新拟合四轮轮心，并验证 58×86 柱位。
     # 旧车 STL 及切片来源若已变化，应冻结新对照后再比较，禁止自动吞下版本差异。
     src, _ = old.source_data()
-    assert np.isclose(src['model_g'], old.read(BASE/'results.json')['geometry']['model_g'])
+    assert np.isclose(src['model_g'], old.read(old.KIT/'results.json')['geometry']['model_g'])
     # 采用左右平均轴线，胎面花纹的最低点随滚动变化，取另一接触线的效果另测。
     support = dict(rear=src['rear'], front=src['front'], pitch=src['wheelbase'],
                    radius=float(np.mean(np.asarray(src['axle_xz'])[:, 1])))
@@ -247,7 +247,7 @@ def touchdown(axle, foot, worst):
 
 def summary(axle, versions, foot):
     p = old.Inputs()
-    reference = old.read(BASE/'results.json')
+    reference = old.read(old.KIT/'results.json')
     rows = []
     # 表格含新旧版、每度与每个工况。空斗只算一次，不按名义载重重复计数。
     report = dict(axles=axle, assumptions=dict(**asdict(p), steel_g_cm3=STEEL))
@@ -425,14 +425,14 @@ def verify_package(solid, model):
     v = old.read(KIT/'verification.json')
     groups = v['groups']
     assert digest(VIEW) == v['view_sha256'] and digest(ZIP) == v['zip_sha256']
-    before = trimesh.load_mesh(old.KIT/'M25-40-stack-VIEW-ONLY.stl', process=False)
+    before = old.frozen_triangles()
     after = trimesh.load_mesh(VIEW, process=False)
     # 半开区间须连续且合计面数精确匹配，保证没有夹带第二个底座或旧斗。
     positions = sorted(groups.values())
     assert positions[0][0] == 0 and positions[-1][1] == len(after.faces)
     assert all(a[1] == b[0] for a, b in zip(positions, positions[1:]))
     # 厂家原车、相机和后轴沿用冻结分组。车向和轴位必须在同一参照系内。
-    assert np.max(abs(before.triangles[:549714]-after.triangles[:549714])) < .001
+    assert np.max(abs(before[:549714]-after.triangles[:549714])) < .001
     assert np.allclose(after.bounds[:, 2], [0, G+167], atol=.001)
 
     # 只消掉整车导出时的地面平移，保留各组局部世界坐标。
@@ -444,12 +444,12 @@ def verify_package(solid, model):
     for k, mesh in solid.items():
         actual = installed('skid_hardware' if k == 'hardware' else k)
         assert np.max(abs(actual-mesh.triangles)) < .001, k
-    assert np.max(abs(installed('drive')-before.triangles[553384:594474]+[0, 0, G])) < .001
-    assert np.max(abs(installed('radar')-before.triangles[594474:594566]+[0, 0, G+8])) < .001
+    assert np.max(abs(installed('drive')-before[553384:594474]+[0, 0, G])) < .001
+    assert np.max(abs(installed('radar')-before[594474:594566]+[0, 0, G+8])) < .001
     # 左右两根下条沿用旧件原放置。样车各四块矩形垫和圆环不得混入打印件。
     for i, label in enumerate(('bottom_left', 'bottom_right')):
         rail_start = 594566+i*1628
-        assert np.max(abs(installed(label)-before.triangles[rail_start:rail_start+1628]+[0, 0, G])) < .001
+        assert np.max(abs(installed(label)-before[rail_start:rail_start+1628]+[0, 0, G])) < .001
     pad = installed('foam')
     for x, y, w, depth in [(37, 58, 10, 12), (-78, 56, 18, 16)]:
         for sign in (-1, 1):

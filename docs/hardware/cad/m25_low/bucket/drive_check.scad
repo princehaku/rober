@@ -1,6 +1,6 @@
 // 只生成干涉检查网格，不能把这些实心运动包络用于打印。
 // 取 V7 同一驱动源，保持丝杆轴为局部 Z，横轴为局部 X。
-use <../../x2d_upright_v7/drive_v7.scad>
+use <../../_shared/drive_v7.scad>
 probe = "housing";
 if(probe=="housing"){
     // 填满内部空腔，包含下铰、N20 机身、电机尾部和全部壳耳。

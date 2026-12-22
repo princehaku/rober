@@ -1,2 +1,0 @@
-# 一体制造文件保留原字节，避免ASCII网格和证据换行漂移。
-* -text whitespace=cr-at-eol

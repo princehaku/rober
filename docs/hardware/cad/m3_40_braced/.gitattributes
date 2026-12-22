@@ -1,2 +1,0 @@
-# 冻结切片、试装包和图纸的实际字节，以便从 Git 回读验证。
-* -text whitespace=cr-at-eol

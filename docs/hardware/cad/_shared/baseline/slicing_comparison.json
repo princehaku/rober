@@ -1,0 +1,1020 @@
+{
+  "inputs": {
+    "contract": "x2d-v6-offline-2",
+    "tool_exe_sha256": "e8b885eed963125292b0bbfa55027b1fa9128877713910d37fc97ca761293778",
+    "tool_dll_sha256": "9f918a948a0590cee425e3f913cc897401656b3c7c4faa89e4d1ec1726cb36bc",
+    "profiles_sha256": {
+      "machine.json": "03ceac1870f00c6161afe20c8856241f7fac9cfc11496b9d2dc8db02063d4959",
+      "process.json": "e415098901f50c607fef6bfd138fb51c89bdfc5796005ad913397ab7abfd4090",
+      "filament.json": "705620ab6461c2d2ba53e41caf7bdfbb6832da4ddada5af26aa0c9c78e3cc136"
+    },
+    "orientation": "exported STL, translation only",
+    "bed": "Textured PEI Plate"
+  },
+  "parts": [
+    {
+      "id": "bucket",
+      "candidate": {
+        "cache_key": "9d1a7ff8512ff995a110067cafcd62045e860e6b0d745a5115c2f69944e87208",
+        "stl_sha256": "35c2e2cbd3901dddd0a076c7a4e3ee2e9bb6cbf0468f25e693e495bc3ffcab15",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 191.85012566364256,
+          "support_g": 12.55777358824589,
+          "adhesion_g": 0.18615527902728726,
+          "other_toolpath_g": 0,
+          "total_g": 204.59405517578125,
+          "feature_g": {
+            "Support": 12.177901955900696,
+            "Brim": 0.18615527902728726,
+            "Outer wall": 45.72990424679253,
+            "Inner wall": 94.60153337572139,
+            "Bottom surface": 1.570658692020482,
+            "Internal solid infill": 22.76076669507869,
+            "Support transition": 0.16036627345620222,
+            "Sparse infill": 1.4346168443935545,
+            "Support interface": 0.2195053588889927,
+            "Floating vertical shell": 0.11484770325498021,
+            "Bridge": 4.20915098119047,
+            "Overhang wall": 0.6202886667591091,
+            "Gap infill": 16.91262036343438,
+            "Top surface": 3.895738094996952
+          },
+          "role_sum_g": 204.5940545309157
+        },
+        "estimated_seconds": 22571.130859375,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            32.5,
+            85.0,
+            91.6490021
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            105.74999,
+            43.0,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_mm": [
+            65.0,
+            170.0,
+            183.29800415039062
+          ],
+          "extents_mm": [
+            65.0,
+            170.0,
+            183.29800415039062
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "c7848b2d320e2c73b720ccc8b705ef033cec8fe7c54afd0a6aea24664d63fdf9",
+          "result.json": "fb2f47ab1c950e62754f7ffa357c2c44e75a82ed938ad20e6673697b68a5b63b",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        },
+        "cache_reused": true
+      }
+    },
+    {
+      "id": "lower_shell",
+      "candidate": {
+        "cache_key": "38b3b84b9eb73b30178920e0f229d518e0a288e615a25d789ccae4b4b3588f28",
+        "stl_sha256": "cb5eaf039708d6eed7232c23cbf449d2591823aa02dfd2bbec16fb02da68949c",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 14.422488734411862,
+          "support_g": 2.113699811695497,
+          "adhesion_g": 0.3353350285717919,
+          "other_toolpath_g": 0,
+          "total_g": 16.871524810791016,
+          "feature_g": {
+            "Support": 1.7204191720993907,
+            "Brim": 0.3353350285717919,
+            "Outer wall": 2.9132994093249405,
+            "Inner wall": 8.477733383368124,
+            "Gap infill": 0.8940635094459188,
+            "Bottom surface": 0.012055985444547975,
+            "Internal solid infill": 1.2158880533676522,
+            "Sparse infill": 0.14740407834178437,
+            "Support transition": 0.14640259232996328,
+            "Support interface": 0.24687804726614318,
+            "Overhang wall": 0.06945034386647415,
+            "Bridge": 0.18601225759958054,
+            "Top surface": 0.4560364687322252,
+            "Floating vertical shell": 0.05054524492061407
+          },
+          "role_sum_g": 16.871523574679152
+        },
+        "estimated_seconds": 2853.936767578125,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            32.0499992,
+            41.9000015,
+            5.1500001
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            106.19999,
+            86.09908,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_mm": [
+            64.0999984741211,
+            83.80000305175781,
+            10.300000190734863
+          ],
+          "extents_mm": [
+            64.0999984741211,
+            83.80000305175781,
+            10.300000190734863
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "9f1a8450ddf944515b453b1eb8be6be8c589515f091cad267d7b4734dfb5a8b8",
+          "result.json": "9d8f320c6ee1f3b16bec954c0d82f5e39b1f7271d9ca1fc7977d97b66b21a112",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        },
+        "cache_reused": true
+      }
+    },
+    {
+      "id": "upper_shell",
+      "candidate": {
+        "cache_key": "7a442b3a83c4f7cadf23223ba5e9c55fc459cdef371680136e80f1c5653f7924",
+        "stl_sha256": "01e6f6b7c8c761f10d6d561d6f884439de1005a642a67b4c5ae4e09948ad4e82",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 14.262140330998774,
+          "support_g": 2.3857666755084654,
+          "adhesion_g": 0.33277215912217173,
+          "other_toolpath_g": 0,
+          "total_g": 16.980680465698242,
+          "feature_g": {
+            "Support": 1.9459810088625853,
+            "Brim": 0.33277215912217173,
+            "Outer wall": 3.000714979585329,
+            "Inner wall": 8.11030149943273,
+            "Gap infill": 1.0091734593811592,
+            "Bottom surface": 0.011954813516191945,
+            "Internal solid infill": 1.2072589615253748,
+            "Sparse infill": 0.14230131084656683,
+            "Support transition": 0.1671778445964187,
+            "Support interface": 0.27260782204946127,
+            "Overhang wall": 0.07536673283263444,
+            "Bridge": 0.18494277378808532,
+            "Top surface": 0.4620181979021157,
+            "Floating vertical shell": 0.0581076021885882
+          },
+          "role_sum_g": 16.98067916562941
+        },
+        "estimated_seconds": 3092.091552734375,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            32.0499992,
+            41.9000015,
+            5.6500001
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            106.19999,
+            86.10091,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_mm": [
+            64.0999984741211,
+            83.80000305175781,
+            11.300000190734863
+          ],
+          "extents_mm": [
+            64.0999984741211,
+            83.80000305175781,
+            11.300000190734863
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "bb3c564081712eed63a39f66900e64bfbb8fa900e588e9b61cbbb2b2e0984f63",
+          "result.json": "edd66bcf54f47178d39c0e6a226af6be561420cec7c7016496b9fdc7ff36f648",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        },
+        "cache_reused": true
+      }
+    },
+    {
+      "id": "slider",
+      "candidate": {
+        "cache_key": "7ea6523031de4ac7303416a10b4009b830b2f973813f4a9706fc2f620212ffa4",
+        "stl_sha256": "b2c5bc07864dd50cc6998a55b58e5c58d2811458ddb228e83c6b14f50c7f0dd9",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 14.531181964760354,
+          "support_g": 0.9510855906061181,
+          "adhesion_g": 0.0957813768218427,
+          "other_toolpath_g": 0,
+          "total_g": 15.578049659729004,
+          "feature_g": {
+            "Support transition": 0.012145213464695293,
+            "Support": 0.9111495603357289,
+            "Support interface": 0.027790816805693896,
+            "Brim": 0.0957813768218427,
+            "Outer wall": 2.9253926622072806,
+            "Inner wall": 9.938479619442486,
+            "Bottom surface": 0.0006853542827885599,
+            "Gap infill": 0.4100108170060232,
+            "Internal solid infill": 0.7704411575133348,
+            "Top surface": 0.10092556615729294,
+            "Overhang wall": 0.007345320265869776,
+            "Bridge": 0.10816189444237334,
+            "Sparse infill": 0.0926106510309313,
+            "Floating vertical shell": 0.17712892241197256
+          },
+          "role_sum_g": 15.578048932188313
+        },
+        "estimated_seconds": 5270.68359375,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            10.0,
+            8.5,
+            35.3234482
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            128.24999,
+            119.50001,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_mm": [
+            20.0,
+            17.0,
+            70.64689636230469
+          ],
+          "extents_mm": [
+            20.0,
+            17.0,
+            70.64689636230469
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "55067c05c0b78d87874c13fb727972f8e9433fe5029c32a2a82e82af8169122b",
+          "result.json": "bf10bf8c87f94f54db6805a410aff33a785c88b85238907323b8681fc3206423",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        },
+        "cache_reused": true
+      }
+    },
+    {
+      "id": "input_gear",
+      "candidate": {
+        "cache_key": "98a68e2e82cf83eaf92a8c401f3a39f019c607671b2ff7ef5fa88c4449c297f5",
+        "stl_sha256": "b4ef5358cc5aa48a661ea2e561e6cd0903a0e29fcc3a896d1f7a5cb07fc02926",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 1.7790464412099107,
+          "support_g": 1.4042988676744985,
+          "adhesion_g": 0,
+          "other_toolpath_g": 0,
+          "total_g": 3.1833455562591553,
+          "feature_g": {
+            "Support": 1.1728438882728827,
+            "Outer wall": 0.4012496701376917,
+            "Inner wall": 0.9928010799171736,
+            "Internal solid infill": 0.1631070796457599,
+            "Support transition": 0.08155572393908718,
+            "Support interface": 0.14989925546252864,
+            "Gap infill": 0.019435671175212565,
+            "Top surface": 0.07360242514360688,
+            "Overhang wall": 0.0598268529348848,
+            "Bridge": 0.018781841478795823,
+            "Sparse infill": 0.03318326225882198,
+            "Floating vertical shell": 0.017058558517963503
+          },
+          "role_sum_g": 3.1833453088844093
+        },
+        "estimated_seconds": 1399.104248046875,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            10.9974003,
+            10.9974003,
+            7.9000001
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            127.25258,
+            117.0026,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_mm": [
+            21.994800567626953,
+            21.994800567626953,
+            15.800000190734863
+          ],
+          "extents_mm": [
+            21.994800567626953,
+            21.994800567626953,
+            15.800000190734863
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "322f04e9e9ef092dde005d84f0e392aa9a0a7b1976e5a751c1886f6c32066ab1",
+          "result.json": "9f2e447e0dad347447175c2d6bba247b981ea8a1b998e824b2583751cbb68d7c",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        },
+        "cache_reused": true
+      }
+    },
+    {
+      "id": "shaft_cap",
+      "candidate": {
+        "cache_key": "360b78f75328d096a6d90a086de32ecad45b2bd0f8f7435a0a378f2e421dc19b",
+        "stl_sha256": "aca794c18b95efb496a5cd6306bf4ddd39e8bc67b7176d83cdfbf0186a977ea2",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 0.42093680487396534,
+          "support_g": 0,
+          "adhesion_g": 0.05870317860379269,
+          "other_toolpath_g": 0,
+          "total_g": 0.47964000701904297,
+          "feature_g": {
+            "Brim": 0.05870317860379269,
+            "Outer wall": 0.10525375134957406,
+            "Inner wall": 0.2708110122675092,
+            "Gap infill": 0.009196962056095815,
+            "Internal solid infill": 0.009406576117804452,
+            "Top surface": 0.023398543839954957,
+            "Overhang wall": 0.0014046769183343351,
+            "Bridge": 0.0014652823246925316
+          },
+          "role_sum_g": 0.47963998347775805
+        },
+        "estimated_seconds": 581.8017578125,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            7.23819494,
+            2.99999547,
+            2.80000019
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            131.10553,
+            125.00001,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_mm": [
+            14.47638988494873,
+            5.999990940093994,
+            5.600000381469727
+          ],
+          "extents_mm": [
+            14.47638988494873,
+            5.999990940093994,
+            5.600000381469727
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "2b7e777eb6d02f164a41db265b45f8e3df7e005e9b0ca213086beb15063b0276",
+          "result.json": "d4958e7529633d3ca830d34dbecabeb69ca80c0d8bd8136a4f3d8335d66e27c6",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        },
+        "cache_reused": true
+      }
+    },
+    {
+      "id": "screw",
+      "candidate": {
+        "cache_key": "f340f5e5a84e4c57143cd9c9b48114aa5b999b0dd6bde2385e9201a2aef85f69",
+        "stl_sha256": "c0ef68ceb8ec049d85d2da700d88b4c970285a1d35d398db33e00e9f76f3cbc1",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 5.912613560923944,
+          "support_g": 1.0062016256269175,
+          "adhesion_g": 0,
+          "other_toolpath_g": 0,
+          "total_g": 6.918815612792969,
+          "feature_g": {
+            "Support": 0.7508594407495041,
+            "Outer wall": 0.9890989876728296,
+            "Inner wall": 3.4010738357811756,
+            "Internal solid infill": 1.2158838073235478,
+            "Support transition": 0.08997110841096882,
+            "Support interface": 0.16537107646644467,
+            "Overhang wall": 0.06669695228003153,
+            "Bridge": 0.09737119959095171,
+            "Sparse infill": 0.04999344247078827,
+            "Floating vertical shell": 0.005833423097375535,
+            "Gap infill": 0.0015815445104784684,
+            "Top surface": 0.08508036819676568
+          },
+          "role_sum_g": 6.918815186550861
+        },
+        "estimated_seconds": 3569.639404296875,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            34.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            138.24998,
+            128.0,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            -10.9974,
+            -10.9974,
+            0.0
+          ],
+          "max_mm": [
+            10.9974,
+            10.9974,
+            68.0
+          ],
+          "extents_mm": [
+            21.9948,
+            21.9948,
+            68.0
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "c4e724d88ed7428d9082b9e023ad7c1b17ed76cd4482d81773c6f9692de4f0cf",
+          "result.json": "d7512fac8ee75ff2c9830a2ea6c988770c1fbc5be8649001e4b0e8cfffba085e",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        },
+        "cache_reused": true
+      }
+    },
+    {
+      "id": "washer",
+      "candidate": {
+        "cache_key": "5a6f8992806ead66e731a7722fb6f12599e7ba41eadaf46e5109536080ceea71",
+        "stl_sha256": "0f7fe3f669ee2ed058bc6f26b23a206422ce7732c0d9dfa86c7e008e381439af",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 0.03602243004539267,
+          "support_g": 0,
+          "adhesion_g": 0.057955997031453224,
+          "other_toolpath_g": 0,
+          "total_g": 0.09397842735052109,
+          "feature_g": {
+            "Brim": 0.057955997031453224,
+            "Outer wall": 0.011598909489236638,
+            "Inner wall": 0.006355564332698434,
+            "Gap infill": 0.004772859033186903,
+            "Top surface": 0.0132950971902707
+          },
+          "role_sum_g": 0.0939784270768459
+        },
+        "estimated_seconds": 348.9990539550781,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.25
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            138.24998,
+            128.0,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            -6.0,
+            -6.0,
+            0.0
+          ],
+          "max_mm": [
+            6.0,
+            6.0,
+            0.5
+          ],
+          "extents_mm": [
+            12.0,
+            12.0,
+            0.5
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "ea6cd41022ec3a5590cdc3ba928e856d2e04736f5043f9f08e2556f6cb744bd7",
+          "result.json": "044bee1bc15f4dc8a26c67f2d3e52a7955e8efd4c489810fab421b6b915aea12",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        },
+        "cache_reused": true
+      }
+    },
+    {
+      "id": "rear_barrel",
+      "candidate": {
+        "cache_key": "46e8b26673d088880359a6f1d2113828d5791648f03c38db85f878591d656bf6",
+        "stl_sha256": "2b9c4f9f42ce39b7c7c3778fae00cc3df1434fff620506d9e68212ec67dec3ec",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 0.6934678010177064,
+          "support_g": 0,
+          "adhesion_g": 0.056913669573915804,
+          "other_toolpath_g": 0,
+          "total_g": 0.7503814697265625,
+          "feature_g": {
+            "Brim": 0.056913669573915804,
+            "Outer wall": 0.2036774200285684,
+            "Inner wall": 0.44024998225912526,
+            "Gap infill": 0.026002529659009642,
+            "Top surface": 0.02353786907100322
+          },
+          "role_sum_g": 0.7503814705916223
+        },
+        "estimated_seconds": 757.5118408203125,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            6.0,
+            6.0,
+            6.125
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            132.24998,
+            122.0,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_mm": [
+            12.0,
+            12.0,
+            12.25
+          ],
+          "extents_mm": [
+            12.0,
+            12.0,
+            12.25
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "9f6e4cf26f54b7fd0d11665bfb2aef5427f010ebde7454e0e03800b04ad2e84a",
+          "result.json": "82355a40d4f69a9b58cc156aacbfb8378d686fea6ef73f26a3aebb4f8370da4b",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        },
+        "cache_reused": true
+      }
+    },
+    {
+      "id": "rear_nut_cap",
+      "candidate": {
+        "cache_key": "f895535a448c351456b18901abff62ae1c7defd1e6859346da1a74afc78abb01",
+        "stl_sha256": "8090082f7eaae7de02e9a3bfd87af8ef87124deda32675fec1e2ea0fccca67df",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 0.5533953578500084,
+          "support_g": 0.0467992870696568,
+          "adhesion_g": 0,
+          "other_toolpath_g": 0,
+          "total_g": 0.6001946330070496,
+          "feature_g": {
+            "Support": 0.0354723076849568,
+            "Outer wall": 0.1480329205269067,
+            "Inner wall": 0.3016686947927346,
+            "Gap infill": 0.053961844156977516,
+            "Support transition": 0.0036399289369102874,
+            "Top surface": 0.038741089602082765,
+            "Support interface": 0.0076870504477897115,
+            "Overhang wall": 0.010990808771306879
+          },
+          "role_sum_g": 0.6001946449196652
+        },
+        "estimated_seconds": 664.4017333984375,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            5.69999981,
+            5.69999981,
+            3.05000019
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            132.54999,
+            122.30001,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_mm": [
+            11.399999618530273,
+            11.399999618530273,
+            6.100000381469727
+          ],
+          "extents_mm": [
+            11.399999618530273,
+            11.399999618530273,
+            6.100000381469727
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "5298f11965ab9e6c549c7aac765056c535e82e9fc848282998196cdef0724771",
+          "result.json": "fa3e760103671e0fbff34a0d26049c5c72313df3e5bf590147ae96b0af993605",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        },
+        "cache_reused": true
+      }
+    },
+    {
+      "id": "lower_sleeve",
+      "candidate": {
+        "cache_key": "7c4d3ca5632c26e7817f9511490bdd45c4ef400bc9adcad85435f15fac4b34b6",
+        "stl_sha256": "c0edf9acb5481508e11cdaa2885d2750c46e873b0b58796346baf039972aef56",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 0.3095883612533327,
+          "support_g": 0,
+          "adhesion_g": 0.04759598545838058,
+          "other_toolpath_g": 0,
+          "total_g": 0.35718435049057007,
+          "feature_g": {
+            "Brim": 0.04759598545838058,
+            "Outer wall": 0.17710475967183456,
+            "Inner wall": 0.011903922081215748,
+            "Gap infill": 0.11168207882639948,
+            "Top surface": 0.008897600673882946
+          },
+          "role_sum_g": 0.3571843467117133
+        },
+        "estimated_seconds": 509.1258850097656,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            4.5,
+            4.5,
+            6.5
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            133.74999,
+            123.50001,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_mm": [
+            9.0,
+            9.0,
+            13.0
+          ],
+          "extents_mm": [
+            9.0,
+            9.0,
+            13.0
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "3d399a0da35c2875c7779c34d6976c7c2edf88b898600680a7d23be3f94a6b36",
+          "result.json": "55f349c299961be36692819a543098c6d22f116dafc3bba7662efa24d491fc2c",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        },
+        "cache_reused": true
+      }
+    },
+    {
+      "id": "upper_sleeve",
+      "candidate": {
+        "cache_key": "786e939bf47293bd8f0725bf76855c627dc93c51ac86c13f3a35b81bc25ed6f6",
+        "stl_sha256": "0407139afa577d77bc674e3d6a5e2e4b3ecaccb3187727da134382202685d498",
+        "resolved_sha256": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2",
+        "derivation_script_sha256": "e4cf481926e920ac0dcd3c5b529803cf593b12b6afb6e23db55b1a3a6ec2c4c9",
+        "mass": {
+          "model_g": 0.3535465560703893,
+          "support_g": 0,
+          "adhesion_g": 0.04759598545838058,
+          "other_toolpath_g": 0,
+          "total_g": 0.40114256739616394,
+          "feature_g": {
+            "Brim": 0.04759598545838058,
+            "Outer wall": 0.2038408163585038,
+            "Inner wall": 0.011903616610417582,
+            "Gap infill": 0.12890507227502168,
+            "Top surface": 0.00889705082644623
+          },
+          "role_sum_g": 0.4011425415287699
+        },
+        "estimated_seconds": 535.3406982421875,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            4.5,
+            4.5,
+            7.5
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            133.74999,
+            123.50001,
+            0.0
+          ]
+        ],
+        "bounds": {
+          "min_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_mm": [
+            9.0,
+            9.0,
+            15.0
+          ],
+          "extents_mm": [
+            9.0,
+            9.0,
+            15.0
+          ]
+        },
+        "warning_message": "",
+        "artifacts_sha256": {
+          "sliced.3mf": "576075dd79bdbb20b9a5e9a4186be18ec5e35f48bd67244f7d178894db3018d9",
+          "result.json": "a3cd4a641fc44b70456b451b208dc3cd59bbdd162f4b95d95cb0d8ec0ee85229",
+          "resolved.json": "1fc25ae9b566f81018f6dd67436510e2e879631f6c52d90fc4a63cecb4c559a2"
+        },
+        "cache_reused": true
+      }
+    }
+  ]
+}

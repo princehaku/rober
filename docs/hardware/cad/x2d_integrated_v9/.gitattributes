@@ -1,2 +1,0 @@
-# 保留制造文件与验证字节，不受系统换行转换影响。
-* -text whitespace=cr-at-eol

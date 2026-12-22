@@ -227,15 +227,9 @@ architecture sources.
 
 ## 翻斗机械与打印来源
 
-默认打印与试装入口：[v5 翻斗减件版](../hardware/cad/x2d_structural_v5_reduced/README.md)。完整装机 25 个打印件，优先减少装配零件。
+当前[低位后卸版](../hardware/cad/m25_low/README.md)按 M2.5 四柱设计，正式件 16 类、21 件。试装及打印请用 [X2D 工程](../hardware/cad/m25_low/x2d/README.md)。[切片参考](bambu_x2d/SLICING_REFERENCE.md)记录离线验证条件，[共享输入](../hardware/cad/_shared/README.md)供模型重建及复核。
 
-用户指定直立支撑样机：[v7延长底座/四点固定](../hardware/cad/x2d_upright_v7/README.md)。32类/35装机实体；CAD与离线切片已核，真实雷达防脱、PETG打印、N20带载与整车防翻待验；独立交付，保留上方25件默认入口。
-
-减料加固与离线切片参考：[v6模型与比较](../hardware/cad/x2d_lightweight_v6/README.md)；[X2D离线切片来源](bambu_x2d/SLICING_REFERENCE.md)。固定同配置实切已归档，实际PETG打印、承载及防翻仍待实物验证。
-
-冻结基线结构重设计入口：`docs/hardware/cad/x2d_structural_v5/README.md`。以下机械来源随本次发布补齐，既有底盘、固件、软件及HIL资料保持。
-
-- `docs/vendor/bambu_x2d/PRINT_REFERENCE.md`：X2D范围与PETG打印资料；实际打印仍待验证，当前离线切片见上方v6入口。
+- `docs/vendor/bambu_x2d/PRINT_REFERENCE.md`：X2D范围与PETG打印资料；实际打印仍待验证，离线切片见上方参考。
 - `docs/vendor/bambu_x2d/FASTENER_REFERENCE.md`：M3圆柱头、普通螺母、平垫与长度公差来源。
 - `docs/vendor/orangepizero3/MECHANICAL_REFERENCE.md`：50×55 PCB、Ø3孔与未给孔距的证据边界。
 - `docs/vendor/n20_reference/REFERENCE.md`：用户N20尺寸图与3V60RPM版本；持续扭矩未知。

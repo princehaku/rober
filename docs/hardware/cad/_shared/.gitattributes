@@ -1,0 +1,4 @@
+* -text whitespace=cr-at-eol
+*.npz binary
+*.stl binary
+*.png binary

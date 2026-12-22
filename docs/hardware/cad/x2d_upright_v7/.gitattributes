@@ -1,2 +1,0 @@
-# 保留制造源与验证证据的原字节，正常CR行尾不作尾空格。
-* -text whitespace=cr-at-eol

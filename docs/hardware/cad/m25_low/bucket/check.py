@@ -8,7 +8,6 @@ import importlib.util
 import io
 import json
 import subprocess
-import zipfile
 
 import numpy as np
 import trimesh
@@ -18,16 +17,16 @@ HERE = Path(__file__).resolve().parent
 CAD = HERE.parents[1]
 # 基线机械接口来自 V7 的 upright_dump、drive_v7 及其前代主斗，
 # 只读引用可以让铰孔、上驱动耳与原配件同步。
-V7 = CAD/'x2d_upright_v7'
+V7 = CAD/'_shared'
 # 上一版已经固定官方 X2D 0.4 主喷嘴、PETG 和支撑。复用其工具校验及解析器，
 # 将输出重定向到本目录，历史对照数据一律只读。
-spec = importlib.util.spec_from_file_location('bucket_v11', CAD/'x2d_m3_posts_v11/build.py')
+spec = importlib.util.spec_from_file_location('bucket_v11', V7/'build.py')
 v11 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(v11)
 v11.ROOT = HERE
 v11.PARTS = {'bucket': ('bucket', None)}
 # 以面邻接识别独立实体。单看封闭性会漏掉坡壁夹层藏着的独立腔。
-components = v11.load('piece_math', CAD/'x2d_lightweight_v6/export.py').components
+components = v11.components
 # 打印时前墙贴床，回车面只交换轴和刚性平移。Z=0 为四柱底面，非轮胎接地面。
 TO_CAR = [[0,0,-1,60], [0,1,0,-85], [1,0,0,62], [0,0,0,1]]
 PIN = np.array([-107., 0., 77.])
@@ -88,14 +87,15 @@ def build(tmp, rebuild):
 
 def baseline(job, data):
     # 旧版 ZIP 的实际打印方向和底壁台阶用于对照，不能拿插图或总车的包围盒估算。
-    old = json.loads((V7/'exports/slicing_comparison.json').read_text('utf8'))
+    old = json.loads((V7/'baseline/slicing_comparison.json').read_text('utf8'))
     # 卸除支撑后留在小车上的质量取 model_g，整次打印消耗另取 total_g。
     record = next(v['candidate'] for v in old['parts'] if v['id']=='bucket')
     assert data['resolved_sha256']==record['resolved_sha256']
     # 对照旧版时必须保持同一机型、喷头、支撑和耗材，避免误把设置差当减重。
     assert job['inputs']==old['inputs']
-    with zipfile.ZipFile(CAD/'m25_40_stack/M25-40-stack-X2D-PETG.zip') as z:
-        buf = z.read('01_parts/bucket.stl')
+    # 对照用的旧斗只保留字节数据，随下方切片指纹一并校验。
+    with np.load(V7/'baseline/geometry.npz', allow_pickle=False) as baseline:
+        buf = baseline['bucket_stl'].tobytes()
     # 先比对实际字节，防止前代发布包换件后沿用过期工艺报告。
     assert sha256(buf).hexdigest()==record['stl_sha256']
     mesh = trimesh.load_mesh(io.BytesIO(buf), file_type='stl')

@@ -1,6 +1,6 @@
 // 冻结版 M2.5 套筒、铜柱、小五金、前后脚都沿用车面 Z0 的毫米坐标。
 // 父文件仅提供模块和参数，禁止触发其旧整车或旧切片姿态。
-include <../m25_40_stack/stack.scad>
+include <../_shared/stack.scad>
 use <skid/skid.scad>
 stack_view="none";
 low_view="vehicle";
@@ -78,7 +78,7 @@ module printed_low_upper(){
 }
 // 底条窄面朝下，不能绕 X 轴翻转后压到车面中央异件。
 module printed_low_bottom(){
-    color("#20845a")for(y=[-43,43])translate([-39,y-7,0])import("../m25_40_stack/bottom.stl");
+    color("#20845a")for(y=[-43,43])translate([-39,y-7,0])import("../_shared/parts/bottom.stl");
 }
 // 四孔和四口的形状均不旋转，TF 朝车头，网口朝车尾。
 module board(plug=true){

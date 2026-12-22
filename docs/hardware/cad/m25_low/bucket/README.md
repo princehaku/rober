@@ -33,4 +33,4 @@ $env:PYTHONPATH='E:/rober/tools/cad-python'
 python -B docs/hardware/cad/m25_low/bucket/check.py
 ```
 
-数据见 [几何与装配](geometry.json) 和 [离线切片记录](slicing.json)。历史接口取自 [V7 斗体](../../x2d_upright_v7/upright_dump.scad)、[推杆机构](../../x2d_upright_v7/drive_v7.scad) 与 [M2.5 装配包](../../m25_40_stack/)。车尾尺寸来自 [厂商原车 STL](../../../../vendor/waveshare_wave_rover/WAVE%20ROVER_MODEL_STL.stl)。电机边界及工艺见 [N20 资料](../../../../vendor/n20_reference/REFERENCE.md) 和 [X2D 切片资料](../../../../vendor/bambu_x2d/SLICING_REFERENCE.md)。
+数据见 [几何与装配](geometry.json) 和 [离线切片记录](slicing.json)。共享接口取自 [斗体母件](../../_shared/upright_dump.scad)、[推杆机构](../../_shared/drive_v7.scad) 与 [M2.5 装配基线](../../_shared/README.md)。车尾尺寸来自 [厂商原车 STL](../../../../vendor/waveshare_wave_rover/WAVE%20ROVER_MODEL_STL.stl)。电机边界及工艺见 [N20 资料](../../../../vendor/n20_reference/REFERENCE.md) 和 [X2D 切片资料](../../../../vendor/bambu_x2d/SLICING_REFERENCE.md)。
